@@ -6,7 +6,8 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente 10 → L10-H1 APROBADO (27/11/2026). Siguiente: lente 11 (Tokenomics).
+- Fase 2: lente 11 → L11-H1 APROBADO. Siguiente: lente 6 (Protection gap).
+- Fase 2: lente 10 → L10-H1 APROBADO (27/11/2026).
 - Fase 2: lente 2 → SIN TWIST VERIFICABLE (Valeria: pasar a la siguiente, 27/11/2026). Apartado corto: veredicto matizada, por qué no hay twist, dato que faltaría (uso de IA por puesto de trabajo; serie de pluriempleo del registro de la Seguridad Social). Siguiente: lente 10 (Trusted autonomy).
 - Fase 2: lente 12 → L12-H1 APROBADO (27/11/2026).
 - Fase 2: lente 3 → L3-H1 APROBADO (27/11/2026).
@@ -256,3 +257,10 @@ Centro (diapositiva 13): sin dato clave.
 - EIOPA: "High implementation costs" 4.º de 7 retos (gráfico 5), tras privacidad, cumplimiento y talento; imprevisibilidad del pago por token citada por "some insurers"/"several undertakings" (no cuantificado). Encuesta 8/05-22/07/2025, 347 entidades. Dependencia de terceros alta: estrategia dominante comprar soluciones "off-the-shelf" o construir sobre modelos de terceros.
 - Epoch: versión 2025 (12/03/2025; 9×-900× al año, mediana 50×) superada por "The plunging price of thought" (22/09/2026): coste de un rendimiento dado cae ~47 %/trimestre = 13×/año desde 2023; 75×/año cuando el nivel es nuevo (SOTA) y 4,7×/año dos años después; el ahorro supone cambiar siempre al modelo más barato, "cosa que los usuarios reales no hacen tan a menudo". URL: https://epoch.ai/publications/the-plunging-price-of-thought (abierta 27/11/2026).
 - Reformulación propia del nicho: el ahorro de la IA no llega solo, se captura cambiando de modelo; las aseguradoras dependen de terceros y les cuesta prever la factura → hipótesis: IA diseñada para cambiar de modelo y prever el gasto.
+
+### DECISIONES DE VALERIA · lente 11
+- L11-H1 APROBADO como nicho diferencial.
+- Epoch: SUSTITUIR por la versión de 22/09/2026 ("The plunging price of thought"): ~13×/año desde 2023; 75×/año en nivel nuevo, 4,7×/año dos años después.
+
+#### Texto aprobado L11-H1 (nicho diferencial)
+El coste de alcanzar un mismo rendimiento con IA cae unas 13 veces al año desde 2023, pero 75 veces cuando el nivel es nuevo y solo 4,7 dos años después, y ese ahorro supone ir cambiando al modelo más barato, cosa que los usuarios reales no hacen tan a menudo (Epoch AI, 2026); entre las empresas españolas (≥10, sin financiero) que se plantean la IA y no la usan, el coste ya es el quinto freno (47 % en 2025 frente al 62-67 % de 2021-2023; Eurostat, cálculo propio). Matiza que la IA "se gestione por coste": el ahorro se captura cambiando de modelo, y las aseguradoras europeas dependen mucho de terceros y señalan además la dificultad de prever la factura con pago por uso (EIOPA 2026, cualitativo) → hipótesis: diseñar la IA para poder cambiar de modelo y prever el gasto. Confianza: media-baja.
