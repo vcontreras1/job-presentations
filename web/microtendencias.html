@@ -1,0 +1,533 @@
+<title>Microtendencias Enfoque B</title>
+<meta name="claude:search" content="Informe interactivo de una sola página con quince lentes de tendencias para una aseguradora española: matriz de conocimiento 2x2 pulsable, tarjetas filtrables por familia, veredicto y confianza, y una sección por lente con su gráfico, microtendencia, giro y fuentes. Parecido a un informe de tendencias o a un radar de innovación con datos verificados.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: informe de tendencias para colegas, tono de mesa de gráficos de prensa económica
+   IDEA la diapositiva del paso 3 de Santalucía Impulsa: fondo claro, tinta marino, titulares que afirman
+   PICTURE la matriz 2x2 de conocimiento, pulsable, con cada punto etiquetado por lente
+   COLOUR blanco, marino #14234b, familias: azul Previsión, verde Protección, morado Transversal, gris nuevas y recuperadas
+   TYPE Source Sans 3 en todo (un solo tipo)
+   LAYOUT titular y cifras arriba, matriz a todo el ancho; en móvil, titular, matriz apilada, tarjetas */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1522);--band:light-dark(#f3f5f9,#131c2c);--card:light-dark(#ffffff,#121a29);--ink:light-dark(#14234b,#e7ecf6);--ink2:light-dark(#4b5778,#a7b2c8);--rule:light-dark(#dde2ec,#28334a);--ctx:light-dark(#c3c9d5,#4c5870);--pre:light-dark(#1d5fc4,#4f8fe8);--pro:light-dark(#157a43,#2fa56b);--tra:light-dark(#6d3fd1,#8c6fe8);--nue:light-dark(#5f6877,#8a93a3);--hi:light-dark(#fff4c2,#3a3416)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.tint{background:var(--band)}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--rule);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:21}
+nav.top .wrap{display:flex;gap:4px 18px;overflow-x:auto;white-space:nowrap;padding-block:10px;font-size:15px;font-weight:600}
+nav.top a{text-decoration:none;color:var(--ink2);flex:none}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink);text-decoration:underline}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);font-weight:700;max-width:22ch}
+h2{font-size:clamp(26px,3vw,34px);font-weight:700}
+h3{font-size:clamp(21px,2.3vw,27px);font-weight:700;max-width:34ch}
+p{margin:0}
+.dek{font-size:18px;color:var(--ink2);max-width:62ch;margin-top:14px}
+.head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fig1{border-top:2px solid var(--ink);padding-top:6px}
+.fig1 b{display:block;font-size:40px;line-height:1;font-weight:700}
+.fig1 span{font-size:14px;color:var(--ink2)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-size:14px;color:var(--ink2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.src{font-size:13px;color:var(--ink2);white-space:normal}
+.src::before{content:"· "}
+/* matriz */
+.mx{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto;gap:10px;margin-top:22px}
+.mx .ax{font-size:13px;font-weight:600;color:var(--ink2)}
+.mx .axc{text-align:center;align-self:end}
+.mx .axr{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;justify-self:center}
+.q{border:1px solid var(--rule);border-radius:10px;padding:16px;background:var(--card)}
+.q h4{margin:0 0 2px;font-size:18px;letter-spacing:-.01em}
+.q .qd{font-size:14px;color:var(--ink2);margin-bottom:10px}
+.q ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.q li a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;text-decoration:none;padding:8px 10px;border-radius:8px;border:1px solid transparent;min-height:44px}
+.q li a:hover,.q li a:focus-visible{border-color:var(--rule);background:var(--band);outline:none}
+.q.dd{border-style:solid;border-width:1px 1px 1px 1px;background:repeating-linear-gradient(135deg,transparent 0 9px,color-mix(in srgb,var(--ink) 4%,transparent) 9px 10px),var(--card)}
+.weak{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--ink2);border-radius:999px;padding:0 7px;margin-left:4px;color:var(--ink2);white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;border-radius:6px;padding:2px 8px;color:light-dark(#fff,#0b1220);white-space:nowrap}
+.f-pre{background:var(--pre)}.f-pro{background:var(--pro)}.f-tra{background:var(--tra)}.f-nue,.f-rec{background:var(--nue)}
+/* filtros y tarjetas */
+.filters{display:flex;flex-wrap:wrap;gap:10px 26px;margin:18px 0 8px}
+.fg{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.fg>span{font-size:14px;font-weight:700;margin-right:4px}
+.chip{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:disabled{opacity:.45;cursor:not-allowed}
+.chip:focus-visible{outline:2px solid var(--pre);outline-offset:2px}
+.count{font-size:14px;color:var(--ink2);margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:8px;text-decoration:none;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px;min-height:190px}
+.card:hover,.card:focus-visible{border-color:var(--ink);outline:none}
+.card .nm{font-size:18px;font-weight:700;line-height:1.15}
+.card .cl{font-size:15px;color:var(--ink2);flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;font-weight:600}
+.more{font-size:13px;font-weight:700;color:var(--ink)}
+.empty{padding:20px;border:1px dashed var(--rule);border-radius:10px;color:var(--ink2)}
+/* secciones */
+.fam{padding-top:clamp(36px,5vw,64px);padding-bottom:0}
+.fam h2{display:flex;align-items:center;gap:12px}
+.fam h2 i{width:16px;height:16px;border-radius:4px;display:inline-block}
+.fam p{color:var(--ink2);margin-top:6px;max-width:70ch}
+.lens{border-top:1px solid var(--rule);transition:background .6s}
+.lens.flash{background:var(--hi)}
+.lh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:12px}
+.lh .nm{font-size:15px;font-weight:700;color:var(--ink2)}
+.hasdet{font-size:13px;font-weight:700;border:1px solid var(--ink);border-radius:999px;padding:1px 9px;text-decoration:none;white-space:nowrap}
+.verd{font-size:14px;font-weight:700;white-space:nowrap}
+.vi{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid currentColor;vertical-align:-1px;margin-right:5px}
+.vi.m{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.conf{font-size:14px;color:var(--ink2)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;margin-top:18px;align-items:start}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.vs>div{padding:12px 14px}
+.vs>div+div{border-left:1px solid var(--rule)}
+.vs .vh{font-size:13px;font-weight:700;margin-bottom:4px}
+.vs .vfoot{grid-column:1/-1;border-left:0;border-top:1px solid var(--rule);background:var(--band);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.boxes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.box{border-radius:10px;padding:12px 14px;border:1px solid var(--rule);background:var(--card)}
+.box.tw{border:2px solid var(--ink)}
+.box .bh{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;margin-bottom:4px}
+.kind{font-weight:600;color:var(--ink2)}
+.chart{border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card)}
+.ct{font-size:16px;font-weight:700;line-height:1.25}
+.cn{font-size:13px;color:var(--ink2);margin-top:8px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.trio>div{border-top:2px solid var(--ink);padding-top:8px}
+.trio h4{margin:0 0 4px;font-size:15px}
+.ind{display:block;margin-top:6px;font-size:14px}
+.ind b{font-weight:700}
+details{margin-top:16px;border:1px solid var(--rule);border-radius:10px;background:var(--card)}
+summary{cursor:pointer;padding:12px 14px;font-weight:700;list-style:none;display:flex;gap:8px;align-items:center;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"⊕";font-weight:700;width:1.1em}
+details[open] summary::before{content:"⊖"}
+.det{padding:0 14px 14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;font-size:15px}
+.det h5{margin:4px 0 6px;font-size:14px}
+.det ul{margin:0;padding-left:18px}
+.det li{margin-bottom:4px}
+.det a{overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--rule)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.short .grid2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+/* gráficos HTML */
+.hb{display:grid;gap:6px;margin-top:12px}
+.hb-r{display:grid;grid-template-columns:minmax(6.5em,38%) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px}
+.hb-g{font-size:13px;font-weight:700;color:var(--ink2);margin-top:6px}
+.hb-t{height:16px;position:relative}
+.hb-t i{position:absolute;left:0;top:0;bottom:0;background:var(--ctx);border-radius:0 4px 4px 0;min-width:2px}
+.hb-r.acc .hb-t i{background:var(--c)}
+.hb-r.acc{font-weight:700}
+.hb-v{font-variant-numeric:tabular-nums;white-space:nowrap;min-width:4.2em;text-align:right}
+.hb-r:hover .hb-t i{filter:brightness(1.12)}
+.pr{display:grid;grid-template-columns:minmax(6.5em,38%) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.pr .two{display:grid;gap:3px}
+.pr .row{display:grid;grid-template-columns:minmax(0,1fr) 3.6em;gap:8px;align-items:center}
+.pr .bar{height:12px;position:relative}
+.pr .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--ctx)}
+.pr .a .bar i{background:var(--c)}
+.pr .v{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.pr .a .v{font-weight:700}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink2);margin-top:8px}
+.lg span{display:inline-flex;align-items:center;gap:6px}
+.db{display:grid;gap:12px;margin-top:12px}
+.db-r{display:grid;grid-template-columns:minmax(6.5em,38%) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.db-r.acc{font-weight:700}
+.db-t{position:relative;height:28px}
+.db-t .ln{position:absolute;top:13px;height:2px;background:var(--ctx)}
+.db-r.acc .db-t .ln{background:var(--c)}
+.db-t .dt{position:absolute;top:7px;width:14px;height:14px;margin-left:-7px;border-radius:50%;box-shadow:0 0 0 2px var(--card)}
+.db-t .d0{background:var(--card);border:2px solid var(--ink2)}
+.db-t .d1{background:var(--ink2)}
+.db-r.acc .d1{background:var(--c)}
+.db-r.acc .d0{border-color:var(--c)}
+.db-t .lb{position:absolute;top:6px;font-size:12px;line-height:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.db-ax{display:grid;grid-template-columns:minmax(6.5em,38%) minmax(0,1fr);gap:10px;font-size:12px;color:var(--ink2)}
+.db-ax div{position:relative;height:16px;border-top:1px solid var(--rule)}
+.db-ax div span{position:absolute;transform:translateX(-50%);top:2px}
+.svgfig{position:relative;height:300px;margin-top:10px}
+.svgfig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.svgfig text{font-size:13px;fill:var(--ink2)}
+.svgfig text.k,.svgfig text.an{paint-order:stroke;stroke:var(--card);stroke-width:3px;stroke-linejoin:round}
+.svgfig text.k{fill:var(--ink);font-weight:700}
+.sm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.sm .st{font-size:13px;font-weight:700;margin-top:8px}
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;max-width:260px;line-height:1.3}
+#tip b{font-size:15px}
+footer .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:14px;font-size:15px}
+footer ul{margin:0;padding-left:18px}
+footer li{margin-bottom:6px}
+@media (max-width:900px){.head,.grid2,.short .grid2{grid-template-columns:minmax(0,1fr)}.trio{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.mx{grid-template-columns:minmax(0,1fr)}.mx .ax{display:none}.mx .q{order:var(--o)}.boxes,.vs,.det,.sm,footer .cols{grid-template-columns:minmax(0,1fr)}.vs>div+div{border-left:0;border-top:1px solid var(--rule)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.fig1 b{font-size:32px}.hb-r,.pr,.db-r,.db-ax{grid-template-columns:minmax(5.5em,34%) minmax(0,1fr) auto}.pr,.db-r,.db-ax{grid-template-columns:minmax(5.5em,34%) minmax(0,1fr)}table{font-size:13px}th,td{padding:5px 4px}}
+@media print{nav.top{display:none}}
+</style>
+
+<nav class="top" aria-label="Secciones"><div class="wrap">
+<a href="#matriz">Matriz</a><a href="#lentes">Lentes</a><a href="#f-pre">Previsión</a><a href="#f-pro">Protección</a><a href="#f-tra">Transversal</a><a href="#f-nue">Nuevas</a><a href="#f-rec">Recuperadas</a><a href="#fuentes">Fuentes</a>
+</div></nav>
+
+<header class="band"><div class="wrap">
+<div class="head">
+<div>
+<h1>En 14 de las 15 lentes los datos matizan el relato; el diferencial está en 12 nichos con giro</h1>
+<p class="dek">Enfoque B, paso 4: de macrotendencia a microtendencia. Cada giro es un nicho que da un diferencial en la conversación, no el centro de la lente. Datos a 10 de diciembre de 2026.</p>
+</div>
+<div class="figs" aria-label="Cifras clave">
+<div class="fig1"><b>15</b><span>lentes revisadas con datos</span></div>
+<div class="fig1"><b>12</b><span>con giro verificable</span></div>
+<div class="fig1"><b>3</b><span>sin twist verificable</span></div>
+<div class="fig1"><b>124</b><span>cifras con fuente en el Excel</span></div>
+</div>
+</div>
+<div class="legend" aria-label="Cómo leer">
+<span><i class="sw f-pre"></i>Previsión</span><span><i class="sw f-pro"></i>Protección</span><span><i class="sw f-tra"></i>Transversal</span><span><i class="sw f-nue"></i>Nuevas y recuperadas</span>
+<span class="verd" style="font-weight:400"><i class="vi m"></i>Matizada: los datos corrigen parte del relato</span><span class="verd" style="font-weight:400"><i class="vi"></i>Sin datos suficientes</span><span><b class="hasdet" style="border-color:var(--ink2)">⊕ Hay detalle</b> fuentes y matices desplegables</span>
+</div>
+</div></header>
+
+<section id="matriz" class="band tint"><div class="wrap">
+<h2>Lo que sabemos, lo que no y lo que nadie mira</h2>
+<p class="dek" style="margin-top:8px">Matriz global aprobada: tres puntos por cuadrante, cada uno con su lente. Pulsa un punto para ir a su sección.</p>
+<div class="mx" id="mx"></div>
+</div></section>
+
+<section id="lentes" class="band"><div class="wrap">
+<h2>Las 15 lentes de un vistazo</h2>
+<div class="filters" id="filters"></div>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<main id="secs"></main>
+
+<footer id="fuentes" class="band tint"><div class="wrap">
+<h2>Fuentes y método</h2>
+<div class="cols">
+<ul>
+<li>Documento de trabajo elaborado con fuentes públicas; no es una publicación de Santalucía.</li>
+<li>Cada cifra lleva su fuente al lado. URL, fechas de publicación y de consulta y nivel de confianza de las 124 cifras: <b>dataset_tendencias_enfoqueB_paso4.xlsx</b>.</li>
+<li>«Ficha»: dato que acompaña al relato en las diapositivas 13 y 14 del paso 3.</li>
+<li>«Solo buscador» o «a confirmar»: cifra vista en un buscador sin abrir la fuente; nunca es el dato principal.</li>
+<li>Los cálculos propios van marcados. Cada hallazgo pasó una revisión independiente de abogado del diablo antes de aprobarse.</li>
+</ul>
+<ul>
+<li>Hecho, interpretación y especulación van separados y etiquetados. Las propuestas para Santalucía son hipótesis.</li>
+<li>Confianza en el filtro: el nivel más bajo de la etiqueta aprobada. Ninguna lente llega a «alta» en conjunto.</li>
+<li>Fuera de alcance: lentes 4 (Wellness burnout) y 5 (Synthetic care). Confianza y Asequibilidad son condiciones transversales (lentes 10 y B).</li>
+</ul>
+</div>
+</div></footer>
+<div id="tip" hidden></div>
+
+<script>
+{
+const fmt=(v,d=0)=>{const p=Math.abs(v).toFixed(d).split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.');return (v<0?'−':'')+p.join(',')};
+const S=(t)=>`<span class="src">${t}</span>`;
+const FAM={pre:['Previsión','var(--pre)'],pro:['Protección','var(--pro)'],tra:['Transversal','var(--tra)'],nue:['Nueva','var(--nue)'],rec:['Recuperada','var(--nue)']};
+const VERD={m:'<i class="vi m" aria-hidden="true"></i>Matizada',s:'<i class="vi" aria-hidden="true"></i>Sin datos suficientes'};
+
+const L=[
+{id:'l1',n:'1',nm:'Longevity planning',fam:'pre',v:'m',cf:'media',cfl:'alta en el tiempo de espera; media en la transferencia',
+card:'El hueco no es el ahorro, es la espera: 293 días de media de la solicitud a la resolución.',
+claim:'El hueco no es el ahorro, es la espera: 293 días de media de la solicitud a la resolución de dependencia',
+dice:'«La jubilación depende más del ahorro propio y el cuidado se desplaza al domicilio». Ficha: 54 % de cuentas de planes de empleo sin aportaciones (OCDE), a confirmar.',
+datos:`El cuidado va a casa con dinero público: 93 % del aumento del gasto a domicilio ${S('Eurostat, 2014-2024, cálculo propio')}.`,
+micro:`Teleasistencia +21,8 % y ayuda a domicilio +13,6 % en el año a junio; transferencia estatal por persona: ≈151 → ≈295 €/mes (jun.-sept.) ${S('Ministerio de Derechos Sociales, 2026')}.`,
+giro:`El cuello de botella es el tiempo: 293 días hasta resolver → «puente de dependencia» ${S('Ministerio, sept. 2026')}.`,giroK:'Interpretación e hipótesis',
+hacia:`Objetivo: espera cero en 2028 ${S('Ministerio')} o 20 años hasta la plena atención ${S('Observatorio, mar. 2026')}.`,
+error:'Que el plazo baje a 3 meses en todas las comunidades.',ind:'tiempo medio de tramitación (SAAD, trimestral).',
+importa:'«Puente de dependencia» mientras se espera; la reforma (máx. 3 meses) puede estrecharlo (hipótesis).',
+chart:{t:'hbar',title:'Días de media de la solicitud a la resolución, sept. 2026',unit:'días',rows:[['Región de Murcia',529],['Asturias',413],['Andalucía',402],['España (media)',293,1],['Castilla y León',120],['Aragón',109],['Ceuta',75]],note:'Los tres territorios más lentos y los tres más rápidos que cita el Ministerio.',src:'Ministerio de Derechos Sociales, Panel del SAAD, 3.er trimestre de 2026'},
+det:[`Domicilio y centros de día +72 % frente a internamiento +38 % en gasto de cuidados de larga duración, 2014-2024 ${S('Eurostat, cuentas de salud')}.`,`Pago de los hogares a domicilio: 285 → 426 M€, pero su peso baja del 15 % al 11 % ${S('Eurostat')}.`,`Detallamos ambos: 341 días a dic. 2025 ${S('Observatorio de la Dependencia')} y 293 a sept. 2026 ${S('Ministerio')}; −48 días en 2026.`,`148.907 personas con derecho esperan su prestación (8,3 %); con plan aprobado y sin prestación efectiva, 24.113 → 41.580 ${S('Observatorio, dic. 2025, una sola fuente')}.`,`Peso del bolsillo, perímetros distintos: hogares 13,0 % del gasto sanitario en cuidados de larga duración ${S('Eurostat, 2024')}; copago 20 % del coste del sistema ${S('Observatorio, 2025')}.`,'La reforma de 2026 baja el plazo legal a 3 meses (vista en notas del Ministerio, no en el BOE).','El 54 % de la OCDE solo se ha visto en prensa; los datos de aportaciones se trabajan en la lente A.'],
+links:[['Ministerio, Panel del SAAD 3T 2026','https://www.dsca.gob.es/es/comunicacion/notas-prensa/gobiernos-autonomicos-recibieron-mas-700-millones-euros-adicionales'],['Observatorio de la Dependencia, XXVI Dictamen','https://blogs.uned.es/catedraunedfuenlabrada/wp-content/uploads/sites/313/2026/07/XXVI-DICTAMEN-OBSERVATORIO-DE-LA-DEPENDENCIA.pdf'],['Eurostat, cuentas de salud (hlth_sha11_hc)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hc?geo=ES&geo=EU27_2020&icha11_hc=HC3&icha11_hc=HC31&icha11_hc=HC34&unit=MIO_EUR&sinceTimePeriod=2014']]},
+
+{id:'l2',n:'2',nm:'Agentic workforce',fam:'pre',v:'m',cf:'media',cfl:'media',short:1,
+card:'Sin twist verificable: el pluriempleo apenas gana peso (2,2 % → 2,6 % de los ocupados).',
+claim:'Sin twist verificable: el pluriempleo apenas gana peso (del 2,2 % al 2,6 % de los ocupados, 2014-2025)',
+dice:'«Los puestos pasan a supervisar agentes y las rentas se diversifican». Ficha: 30 % de puestos supervisará agentes en 2029 (IDC), previsión no verificable.',
+datos:`El segundo empleo sube un 51 % desde 2014 (577.800 personas en 2025), pero solo del 2,2 % al 2,6 % de los ocupados ${S('Eurostat, EPA')}. El 33,6 % de las empresas de 10 o más empleados usa IA ${S('INE, 1T 2026')}.`,
+notw:'Ningún dato publicado une la IA con puestos que supervisan agentes ni con rentas más diversas.',
+falta:'Uso de IA por puesto de trabajo; serie de pluriempleo del registro de la Seguridad Social.',
+det:['El «+51 % frente a +7 % en la UE» refleja sobre todo más empleo en España (+28 % frente a +11 %).','Rupturas de serie en 2021; solo 2014-2019 es comparable sin salvedad.','Seguridad Social: unas 823.000 personas en pluriempleo o pluriactividad a fin de 2025 (prensa; perímetro distinto de la EPA).'],
+links:[['Eurostat, segundo empleo (lfsa_e2ged)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_e2ged?geo=ES&geo=EU27_2020&sex=T&age=Y15-74&isced11=TOTAL&sinceTimePeriod=2014'],['INE, uso de TIC en empresas 1T 2026','https://www.ine.es/dyngs/Prensa/ETICCE20251T2026.pdf']]},
+
+{id:'l3',n:'3',nm:'Living benefits',fam:'pre',v:'m',cf:'media',cfl:'alta en la serie; media en los desgloses',
+card:'Decesos no pierde al hogar tradicional (42,6 %): pierde a las familias con hijos (27,4 % → 21,9 %).',
+claim:'Decesos no pierde al hogar tradicional (42,6 %): pierde a las familias con hijos menores de 16, del 27,4 % al 21,9 %',
+dice:'«El cliente descuenta las promesas a largo plazo». Ficha: 25 % de menores de 40 descarta Vida sin beneficios inmediatos (Capgemini-LIMRA), no verificado.',
+datos:`Hogares que pagan decesos: 40,5 % → 38,4 % (2021-2025); con sustentador español, 43,3 % → 42,6 % ${S('INE, EPF, cálculo propio')}.`,
+micro:`Crecen los hogares de nuevos residentes (8 % → 12 %), que lo pagan mucho menos (~14 %) ${S('INE, EPF, cálculo propio')}.`,
+giro:'El hogar tradicional sigue fiel; la erosión está en dos nichos: familias jóvenes con hijos y nuevos residentes.',giroK:'Interpretación',
+hacia:'Si los nuevos residentes siguen ganando peso, la media seguirá bajando aunque el hogar tradicional no cambie.',haciaK:'Especulación',
+error:'Que caiga también en hogares sin hijos con sustentador español.',ind:'decesos por nacionalidad y tipo de hogar (EPF, anual).',
+importa:'Su núcleo: servicios en vida para familias jóvenes y oferta para nuevos residentes (hipótesis).',
+chart:{t:'db',title:'Hogares que pagan un seguro de decesos, % (2021 → 2025)',dom:[10,50],a:'2021',b:'2025',rows:[['Todos los hogares',40.5,38.4],['Sustentador español',43.3,42.6],['Familias con hijos menores de 16, sustentador español',27.4,21.9,1],['Sustentador extranjero',15.8,13.9]],note:'Eje desde el 10 %. Margen aproximado de ±2 puntos por grupo; cambio en la encuesta en 2024.',src:'INE, microdatos de la Encuesta de Presupuestos Familiares, ponderados (cálculo propio)'},
+det:[`Serie publicada: hogares con gasto en seguro de enterramiento, 41,12 % (2016) → 37,82 % (2025) ${S('INE, tabla 73827')}; con microdatos ponderados (cálculo propio), 38,4 % en 2025.`,`Detallamos ambos: personas aseguradas ~21,3 M (2016) → 22,27 M (2024) → 21,80 M (2025), 44,4 % ${S('UNESPA')}; las dos fuentes solo coinciden en la bajada desde 2022.`,`Gasto medio del hogar que paga: 321,77 → 392,41 € (+22 % nominal, −4 % real) ${S('INE; real con IPC, cálculo propio')}.`,'Las tablas por tipo de hogar de UNESPA son la EPF sin ponderar; aquí se usa el cálculo ponderado.'],
+links:[['INE, EPF (tabla 73827)','https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/73827'],['UNESPA, el seguro de decesos 2025','https://www.unespa.es/main-files/uploads/2026/10/2026-10-NdP-El-seguro-de-decesos-Datos-2025-FINAL.pdf']]},
+
+{id:'l6',n:'6',nm:'Protection gap',fam:'pro',v:'m',cf:'media',cfl:'media',
+card:'Las inundaciones de 2024, año de la DANA, costaron al CCS 4.955 M€: 6,4 veces su máximo desde 1987.',
+claim:'El CCS pagó 4.955 M€ por inundaciones en 2024, año de la DANA: 6,4 veces el máximo previo desde 1987',
+dice:'«El clima entra en la rutina del seguro». Ficha: 60 % de pérdidas sin asegurar, sin fuente.',
+datos:`Ya es rutina: el CCS cubre la inundación con recargo en pólizas de daños y automóvil ${S('CCS')}.`,
+micro:`Picos sobre una base que crece: mediana anual de 130 a 280 M€; expedientes, de ~9.500 a 40.300 al año ${S('CCS, 1987-2023, cálculo propio')}.`,
+giro:`En la DANA los coches fueron el 63 % de los expedientes, pero solo el 24 % del dinero ${S('CCS, a 31-12-2025')}.`,giroK:'Hecho e interpretación',
+hacia:'Otro pico así probaría la respuesta (peritos, reparadores, asistencia) más que el balance.',haciaK:'Especulación',
+error:'Que cambie el reparto entre el CCS y las aseguradoras.',ind:'indemnizaciones anuales del CCS por inundación.',
+importa:'Hogar: acompañar al cliente ante el CCS en los picos y vigilar el clima ordinario que paga su póliza (hipótesis).',
+chart:{t:'hbar',title:'Indemnizaciones del CCS por inundación, M€ de 2025',unit:'M€',rows:[{g:'Mediana anual por periodo'},['1987-1995',130],['1996-2005',166],['2006-2015',231],['2016-2023',280],{g:'Años extremos'},['Máximo previo desde 1987 (2019)',779],['2024 (año de la DANA)',4955,1]],note:'Euros actualizados a 31-12-2025, sin ajustar por bienes asegurados.',src:'Consorcio de Compensación de Seguros, estadística de riesgos extraordinarios 1971-2025 (medianas: cálculo propio)'},
+det:[`No son la misma cifra: la DANA como evento suma 5.164,5 M€ (todas las coberturas, a 31-12-2025); 4.955 M€ son las inundaciones de 2024 (bienes, euros de 2025) ${S('CCS')}.`,`2024 = 36,7 % de todo lo indemnizado por inundación desde 1987 (4.955 de 13.505 M€) ${S('CCS')}.`,`DANA: viviendas 1.130 M€, comercios 1.401 M€, industria 1.272 M€ ${S('CCS, a 31-12-2025')}.`,'La serie no es homogénea antes de 1987; las cifras de 2024 y 2025 pueden moverse por pagos y reservas.','Brecha de protección de la DANA sin cifra fiable: las pérdidas totales solo se han visto en buscador.'],
+links:[['CCS, estadística de riesgos extraordinarios (Excel)','https://www.consorseguros.es/documents/10184/48069/Estadistica_RREE+2020_EXCEL.xlsx/d34260f4-2f89-4867-93cc-468b5cafddd9'],['Banco de España, Revista de Estabilidad Financiera 48','https://www.bde.es/f/webbe/GAP/Secciones/Publicaciones/InformesBoletinesRevistas/RevistaEstabilidadFinanciera/25/1_REF48_DANA.pdf']]},
+
+{id:'l7',n:'7',nm:'Predict & prevent',fam:'pro',v:'m',cf:'media',cfl:'alta en recuentos; media en la magnitud de la tasa',
+card:'Las caídas ya causan 2,4 veces las muertes de tráfico; el 86 %, de 65 años o más.',
+claim:'Las caídas ya causan 2,4 veces las muertes de tráfico: 4.450 en 2024',
+dice:'«El seguro pasa del producto al sistema». Ficha: 95 % cree que sus riesgos se pueden prevenir; no localizado.',
+datos:`Las muertes por caídas casi se triplicaron desde 2000; las de tráfico, estancadas desde 2013 ${S('INE')}.`,
+micro:`El 86 % tiene 65 años o más; la tasa ajustada por edad sube un 38 % (2012-2023) ${S('INE; Eurostat')}.`,
+giro:`Las caídas son ya la primera causa externa de muerte; no consta dónde ocurren ${S('INE, 2024')}.`,giroK:'Hecho',
+hacia:`Con el doble de mayores de 80 que en 2000 (2,95 M en 2024), el recuento seguirá subiendo ${S('INE')}.`,haciaK:'Especulación',
+error:'Que el dato definitivo de 2025 baje o la tasa por edad se aplane.',ind:'defunciones por caídas (INE, anual).',
+importa:'Prevenir caídas de clientes mayores: valor en retrasar la dependencia y en el vínculo, no en decesos (hipótesis).',
+chart:{t:'line',title:'Muertes por caídas accidentales y por accidentes de tráfico, España',x0:2000,series:[['Caídas',[1503,1485,1590,1624,1668,1763,1647,1740,1845,1920,1982,2112,2407,2672,2749,2783,3019,3057,3143,3297,3605,3655,3788,4158,4450],1],['Tráfico',[6098,5744,5496,5514,4888,4522,4144,3811,3030,2588,2336,2116,1914,1807,1873,1880,1890,1943,1896,1842,1463,1599,1815,1827,1853]]],ann:[2012,'Desde 2012, más muertes por caídas'],note:'Datos definitivos hasta 2024. 2025 provisional: 4.814 caídas y 1.774 de tráfico (2,7 veces).',src:'INE, defunciones según la causa de muerte (tabla 9936)'},
+det:[`Causas externas de muerte en 2024: caídas 4.450; suicidio 3.953; ahogamiento y sofocación 3.654; otros accidentes 2.062; tráfico 1.853 ${S('INE, tabla 9936')}. Las caídas de 65 o más (3.817) no superan al suicidio.`,`Detallamos ambos: 2024 definitivo (4.450 y 1.853; 2,4 veces) y 2025 provisional (4.814 y 1.774; 2,7 veces) ${S('INE')}; el INE avisa de posible infravaloración en el provisional.`,`Tasa estandarizada por caídas: 5,27 (2012) → 7,29 (2023) por 100.000 ${S('Eurostat')}.`,'Se mantiene el dato del INE (causa básica) y no el de la DGT a 30 días, por homogeneidad con las caídas.','En decesos la muerte es segura: prevenir una caída mortal no evita el siniestro.'],
+links:[['INE, defunciones según la causa de muerte (tabla 9936)','https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/9936'],['Eurostat, tasas estandarizadas (hlth_cd_asdr2)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_cd_asdr2?geo=ES&geo=EU27_2020&sex=T&age=TOTAL&age=Y_GE65&unit=RT&icd10=W00-W19&icd10=V_Y85&sinceTimePeriod=2011']]},
+
+{id:'l8',n:'8',nm:'Zero-day era',fam:'pro',v:'m',cf:'media',cfl:'alta en cifras; media en la comparación',
+card:'La estafa informática es el 88 % del ciberdelito: 5,8 veces los robos en casa.',
+claim:'La estafa informática es el 88 % del ciberdelito: 430.493 casos en 2025, 5,8 veces los robos en domicilios',
+dice:'«El riesgo digital se vuelve sistémico». La ficha no da dato.',
+datos:`Seis veces las de 2016, aunque casi estables desde 2023; el robo con fuerza en domicilios baja un 8,3 % ${S('Interior, 2025 provisional')}.`,
+micro:`El fraude online es ≈4 de cada 10 incidentes gestionados por INCIBE (45.445; +19 %) ${S('INCIBE, 2025')}.`,
+giro:'El riesgo digital más frecuente no es el ataque masivo sino la estafa individual, mientras baja el robo en casa.',giroK:'Interpretación',
+hacia:'Si la estafa se mantiene y el robo sigue bajando, el riesgo digital del hogar pesará más que el físico.',haciaK:'Especulación',
+error:'Que las estafas informáticas caigan en 2026.',ind:'estafas informáticas del Balance de Criminalidad (trimestral).',
+importa:'Hogar: pasar de la asistencia digital a indemnizar estafa y suplantación, a contrastar con condicionados (hipótesis).',
+chart:{t:'hbar',title:'Infracciones registradas en España',unit:'',rows:[{g:'Estafas informáticas'},['2016',70178],['2023',427448],['2024',412850],['2025',430493,1],{g:'Robos con fuerza en domicilios'},['2024',81094],['2025',74353]],note:'2025, datos provisionales. No distingue víctimas particulares de empresas.',src:'Ministerio del Interior, Balance de Criminalidad, 4.º trimestre de 2025'},
+det:[`88 % de la cibercriminalidad y 17,4 % de todos los delitos registrados ${S('Interior')}.`,`INCIBE gestionó 122.223 incidentes (+26 %); aseguradoras y fondos de pensiones, 6 % de los incidentes en operadores esenciales ${S('INCIBE')}.`,'Según buscador, Santalucía ya ofrece asistencia digital en hogar sin indemnización, y otras aseguradoras indemnizan el fraude (de 600 a 5.000 €): la propuesta no es una novedad de mercado.'],
+links:[['Interior, Balance de Criminalidad 4T 2025','https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/dam/jcr:7d3776cd-9ca4-4c02-8ca4-96b2571dbee4/Balance%20de%20Criminalidad%20Cuarto%20Trimestre%202025.pdf'],['INCIBE, balance 2025','https://www.incibe.es/incibe/sala-de-prensa/incibe-detecto-mas-de-122000-incidentes-de-ciberseguridad-en-2025']]},
+
+{id:'l9',n:'9',nm:'AI liability',fam:'pro',v:'s',cf:'baja',cfl:'baja',short:1,
+card:'Sin datos suficientes: no hay series públicas de siniestros ni primas por IA.',
+claim:'Sin datos suficientes: no hay series públicas de siniestros ni de primas por IA',
+dice:'«La IA pasa a ser un riesgo asegurable». La ficha no da dato.',
+datos:`El monitor de la OCDE cuenta incidentes de IA publicados en medios, no siniestros ${S('OECD.AI')}.`,
+notw:'En España y la UE no hay datos públicos de siniestralidad ni de primas de responsabilidad por IA.',
+falta:'Siniestros y primas de responsabilidad civil ligados a la IA.',
+det:['El informe de la OCDE sobre incidentes de IA en medios (2026) no se pudo abrir: el sitio devuelve error 403.','El marco legal (nueva directiva de responsabilidad por productos con software) no se ha verificado en fuente.'],
+links:[['OECD.AI, monitor de incidentes','https://oecd.ai']]},
+
+{id:'l10',n:'10',nm:'Trusted autonomy',fam:'tra',v:'m',cf:'baja',cfl:'media-baja',
+card:'No saber usarla frena la IA el doble que en la UE (27,5 % frente a 13,8 %); la privacidad, poco (6,4 %).',
+claim:'Entre quienes no usan IA, la privacidad pesa poco (6,4 %) y no saber usarla, el doble que en la UE (27,5 %)',
+dice:'«La IA opera bajo control». La ficha no da dato.',
+datos:`Entre internautas que no usan IA generativa, la privacidad es el motivo principal de muy pocos ${S('Eurostat, 2025')}.`,
+micro:`En la empresa sí pesa la confianza: entre las que se plantean la IA y no la usan, 54 % cita privacidad y 51 % claridad legal ${S('Eurostat, 2025, cálculo propio')}.`,
+giro:'Para el particular, más que la confianza, frena no saber usarla.',giroK:'Interpretación',
+hacia:`El uso de IA generativa salta al 54,8 % ${S('INE, 2026, posible cambio de pregunta')}: el freno puede caer antes en jóvenes que en mayores.`,haciaK:'Especulación',
+error:'Que la privacidad suba como motivo con la pregunta estable.',ind:'motivos para no usar IA (Eurostat e INE, anual).',
+importa:'Entrada asistida por personas (agentes, red comercial, teléfono) más que mensajes de seguridad (hipótesis).',
+chart:{t:'pair',title:'Motivo principal para no usar IA generativa, % de internautas que no la usan, 2025',a:'España',b:'UE-27',rows:[['No lo necesitaba',35.2,64.3],['No sabía usarla',27.5,13.8],['No sabía usarla, 65 a 74 años',33.1,18.3],['Privacidad o seguridad',6.4,7.3]],d:1,unit:'%',note:'Una sola respuesta por persona. «No lo necesitaba» es el motivo más citado en España y en la UE.',src:'Eurostat, isoc_ai_iaiuxr'},
+det:[`Detallamos ambos: privacidad 6,4 % ${S('Eurostat, 2025')} y 8,5 % ${S('INE, 2026, con pregunta cambiada')}.`,`Empresas que se plantean la IA: 82 % cita falta de conocimientos ${S('Eurostat, 2025')}.`,'«No sabía que existía» (24,7 % en España frente a 8,5 % en la UE) es inestable; se usa solo «no sabía usarla».'],
+links:[['Eurostat, motivos para no usar IA (isoc_ai_iaiuxr)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ai_iaiuxr?geo=ES&geo=EU27_2020&unit=PC_IND_IUAIX'],['EIOPA, informe sobre IA generativa (2026)','https://www.eiopa.europa.eu/document/download/bec886e2-dea0-4bbe-9624-d5f23f85700a_en?filename=EIOPA-BoS-25-679-GenAI-Report.pdf']]},
+
+{id:'l11',n:'11',nm:'Tokenomics',fam:'tra',v:'m',cf:'baja',cfl:'media-baja',
+card:'El coste de un mismo rendimiento de IA cae unas 13 veces al año, pero el ahorro exige cambiar de modelo.',
+claim:'El coste de un mismo rendimiento de IA cae unas 13 veces al año desde 2023, pero el ahorro exige cambiar de modelo',
+dice:'«La IA se gestiona por coste y por retorno». La ficha no da dato.',
+datos:`Entre empresas que se plantean la IA y no la usan, el coste ya es el quinto freno: 47 %, frente al 62-67 % de 2021-2023 ${S('Eurostat, cálculo propio')}.`,
+micro:`Cae 75 veces al año cuando el nivel es nuevo y solo 4,7 dos años después ${S('Epoch AI, 2026')}.`,
+giro:`El ahorro exige cambiar de modelo; las aseguradoras dependen de terceros y a algunas les cuesta prever la factura ${S('EIOPA, cualitativo')}.`,giroK:'Interpretación',
+hacia:'Epoch avisa: apenas tres años de datos; si la caída sigue, ganaría quien pueda cambiar de proveedor.',haciaK:'Especulación',
+error:'Que el coste vuelva a ser el primer freno.',ind:'frenos de las empresas (Eurostat, anual).',
+importa:'Diseñar la IA para poder cambiar de modelo y prever el gasto (hipótesis).',
+chart:{t:'hbar',title:'Frenos de las empresas que se plantearon la IA y no la usan, % (España, 2025)',unit:'%',rows:[['Falta de conocimientos',82],['Privacidad',54],['Falta de claridad legal',51],['Datos',48],['Coste',47,1]],note:'Respuesta múltiple. Empresas de 10 o más empleados, sin sector financiero.',src:'Eurostat, isoc_eb_ai (cálculo propio)'},
+det:[`Coste como freno: 62 % (2021), 67 % (2023), 47 % (2024 y 2025) ${S('Eurostat, cálculo propio')}.`,'El coste nunca fue el primer freno: la falta de conocimientos siempre estuvo por delante.',`EIOPA: «altos costes de implantación» es el 4.º de 7 retos; la dificultad de prever el pago por uso la citan algunas aseguradoras ${S('EIOPA, 2026')}.`],
+links:[['Epoch AI, The plunging price of thought (2026)','https://epoch.ai/publications/the-plunging-price-of-thought'],['Eurostat, IA en empresas (isoc_eb_ai)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=ES&geo=EU27_2020&unit=PC_ENT&size_emp=GE10']]},
+
+{id:'l12',n:'12',nm:'Agentic commerce',fam:'tra',v:'m',cf:'baja',cfl:'baja',
+card:'Quien contrata o renueva seguros online no es el más joven: 16,2 % de 35-44 frente a 6,8 % de 16-24.',
+claim:'Quien contrata o renueva seguros por internet no es el más joven: 16,2 % de los de 35-44 frente al 6,8 % de los de 16-24',
+dice:'«El asistente de IA media la compra». Ficha: 51 % usaría IA para comparar seguros de Vida; sin fuente.',
+datos:`El 38 % de 16 a 74 años usó IA generativa, pero la encuesta mide crear contenido, no comparar ni comprar ${S('Eurostat, 2025')}.`,
+micro:`Los de 65 a 74 duplicaron la contratación online desde 2022 (4,1 % → 8,2 %), aunque apenas usan IA ${S('Eurostat')}.`,
+giro:'Solo los de 25 a 44 superan la media en las dos cosas: ahí podría empezar el asistente.',giroK:'Interpretación',
+hacia:'Si ese grupo compara con asistentes, el producto que una IA no pueda leer quedará fuera.',haciaK:'Especulación',
+error:'El frenazo de 2025 (35-44: 19,7 % → 16,2 %) si continúa.',ind:'compra online de pólizas por edad (Eurostat, anual).',
+importa:'Empezar por 25-44: productos comparables y legibles para asistentes de IA (hipótesis).',
+chart:{t:'sm',title:'Por edad, 2025: % que usó IA generativa y % que contrató o renovó un seguro por internet (últimos 3 meses)',labels:['16-24','25-34','35-44','45-54','55-64','65-74'],p:[['Usó IA generativa',[75.6,57.5,43.7,32.7,19.3,7.3],[1,2]],['Contrató o renovó un seguro',[6.8,15.6,16.2,14.1,12.3,8.2],[1,2]]],unit:'%',d:1,note:'Resaltados: 25-34 y 35-44, los únicos por encima de la media en las dos cosas (IA 38 %; seguro 12,6 %).',src:'Eurostat, isoc_ai_iaiu e isoc_ec_ifi20'},
+det:['Una sola encuesta oficial (TIC-H): confianza baja por la regla de las dos fuentes.','«Seguro» incluye renovar y pólizas en paquete, como el seguro de viaje con el billete.','Total que contrató o renovó por internet: 13,36 % (2024) → 12,58 % (2025).'],
+links:[['Eurostat, uso de IA generativa (isoc_ai_iaiu)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ai_iaiu?geo=ES&geo=EU27_2020&unit=PC_IND'],['Eurostat, compras por internet (isoc_ec_ifi20)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ifi20?geo=ES&geo=EU27_2020&unit=PC_IND']]},
+
+{id:'la',n:'A',nm:'Ciclo y disciplina del capital',fam:'nue',v:'m',cf:'media',cfl:'media-alta',
+card:'Cae el envase, no el ahorro: a fondos va 5,7 veces lo que va a vida y pensiones.',
+claim:'Cae el envase, no el ahorro: 52.899 M€ a fondos en 2025, 5,7 veces lo que fue a vida y pensiones',
+dice:'Hipótesis de partida: «las aportaciones voluntarias están en mínimos históricos».',
+datos:`Las aportaciones a planes individuales caen un 61 % (2019-2025) tras bajar el límite de 8.000 a 1.500 €: mínimo en euros constantes desde 1995 ${S('Inverco e IPCA, cálculo propio')}.`,
+micro:`La tasa de ahorro de los hogares (11,9 % en 2025) supera su media 1999-2019 (8,7 %) ${S('Eurostat; media, cálculo propio')}.`,
+giro:`En 2025, primer año del rescate a 10 años, los pagos por liquidez saltan de 97 a 1.291 M€ (estimación), sin desglose por causa ${S('DGSFP; Inverco')}.`,giroK:'Hecho',
+hacia:'La UE recomienda la adscripción automática a planes; si España la adopta, el envase colectivo recuperaría flujo.',haciaK:'Especulación',
+error:'Que el salto de liquidez sea por paro o enfermedad.',ind:'pagos por liquidez (Inverco, anual).',
+importa:`Retener o pasar a rentas vitalicias los derechos rescatables (hipótesis; rentas de transformación de patrimonio: +22 % ${S('UNESPA, sept. 2026')}).`,
+chart:{t:'col',title:'Adquisición neta de activos financieros de los hogares, M€',cats:['2022','2023','2024','2025'],series:[['Fondos de inversión',[8039,24154,46690,52899],1],['Seguros de vida y pensiones',[-6032,5231,2247,9281]]],src:'BCE, cuentas sectoriales trimestrales (hogares e ISFLSH); suma de trimestres; vida y pensiones = F62 + F63, cálculo propio'},
+det:[`Detallamos ambos: solvencia agregada 237 % frente a 253 % del EEE; en mediana, 244 % frente a 226 % ${S('EIOPA, 2025')}.`,`Detallamos ambos: aportaciones según la OCDE +9 / +10,9 / +3,3 % (2023-2025) con provisiones internas; solo fondos +3,4 / +8,6 / +2,3 % ${S('OCDE')}.`,'Liquidez 2024: 97 M€ (DGSFP) o 138 M€ (estimación de Inverco).','La cara de las aseguradoras no muestra ruptura de ciclo: solvencia estable cerca del 237 % en diez años.'],
+links:[['Inverco, Informe anual 2025','https://www.inverco.es/wp-content/uploads/2025/09/INFORME-ANUAL-2025-def.pdf'],['BCE, cuentas sectoriales (QSA)','https://data-api.ecb.europa.eu/service/data/QSA/Q.N.ES.W0.S1M.S1.N.A.F.F52._Z._Z.XDC._T.S.V.N._T'],['UNESPA, seguro de vida sept. 2026','https://www.unespa.es/notasdeprensa/evolucion-seguro-vida-septiembre-2026/']]},
+
+{id:'lb',n:'B',nm:'Tendencias de consumo (monitor)',fam:'nue',v:'m',cf:'baja',cfl:'media-baja',
+card:'El consumo real cae un 3 %, pero seguros y servicios financieros crecen más de un 9 % real.',
+claim:'El consumo real cae un 3,0 %, pero seguros y servicios financieros crecen entre un 9,1 % y un 9,6 % real en noviembre',
+dice:'Hipótesis de partida: con el consumo a la baja, el hogar recorta gasto.',
+datos:`El consumo real cae un 3,0 % a 27 de noviembre ${S('BBVA Research')}; el INE daba +3,1 % en el 3.er trimestre ${S('INE')}.`,
+micro:`El precio sube más que en la zona euro: salud +8,9 % frente a +4,6 %; decesos y accidentes +6,6 % frente a +1,9 % ${S('Eurostat e INE, oct. 2026')}.`,
+giro:`El hogar no recorta la protección aunque la paga más cara: salud cuesta el doble que en 2015 (zona euro, ×1,45) ${S('Eurostat')}.`,giroK:'Interpretación',
+hacia:`El consumo privado se moderaría al +2,2 % en 2027 ${S('BBVA Research')}; con precios al alza, el freno sería la asequibilidad.`,haciaK:'Previsión y especulación',
+error:'Que seguros pase a negativo en el monitor.',ind:'Monitor Big Data de Consumo de BBVA (semanal).',
+importa:'Vigilar la asequibilidad en las renovaciones de salud y decesos (hipótesis).',
+chart:{t:'col',title:'«Seguros y servicios financieros»: consumo real, variación interanual 2026, %',cats:['ene','feb','mar','abr','may','jun','jul','ago','sep','oct'],series:[['Seguros y servicios financieros',[5.0,4.6,11.0,4.9,11.5,8.6,6.2,12.2,8.0,9.7],1]],d:1,note:'Es la categoría que más crece en 6 de 10 meses; el indicador total es negativo cada mes desde junio.',src:'BBVA Research, Monitor Big Data de Consumo (versión del 3 dic. 2026)'},
+det:[`Detallamos ambos: BBVA −3,0 % real (27 nov.) e INE consumo privado +3,1 % (3T 2026).`,'«Real»: deflactado con el IPC por categoría (Funcas, 2023).',`Precio del seguro de salud: índice 202,2 en España frente a 143,7 en la zona euro (2015 = 100) ${S('Eurostat')}.`,'El monitor de CaixaBank (segunda fuente) no tiene categoría de seguros y su última entrega es de septiembre de 2026.'],
+links:[['BBVA Research, monitor 3 dic. 2026','https://www.bbvaresearch.com/wp-content/uploads/2026/12/bbva-2.pdf'],['Eurostat, IPCA (prc_hicp_minr)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=ES&geo=EA&unit=RCH_A&coicop18=CP121'],['CaixaBank Research, monitor de consumo','https://www.caixabankresearch.com/es/publications/monitor-consumo']]},
+
+{id:'lcb',n:'',nm:'Ciclo blando',fam:'rec',v:'m',cf:'media',cfl:'media',
+card:'En España el ciclo blando es selectivo: el coche se modera (+4,5 %), la salud sigue alta (+8,9 %).',
+claim:'En España el ciclo blando es selectivo: el coche se modera (+4,5 %), la salud sigue alta (+8,9 %)',
+dice:'Contexto 2027 de la ficha: ciclo blando, precios y apetito de suscripción a la baja.',
+datos:`El seguro del coche pasa de +8,8 % a +4,5 % (junio de 2026) ${S('Eurostat e INE')}; primas reales de coche −0,9 % en 2027 en la Europa avanzada ${S('Swiss Re, previsión')}.`,
+micro:`Decesos y accidentes acelera: de +6,0 % en 2025 a +6,6 % ${S('INE, oct. 2026')}.`,
+giro:'El bajo encaje con Santalucía se sostiene para decesos, vida y salud; hogar es la incógnita.',giroK:'Interpretación',
+hacia:`No vida crecería solo +1,1 % real en 2027 y la salud privada seguiría al alza (+2,3 %) ${S('Swiss Re, Europa avanzada')}.`,haciaK:'Previsión',
+error:'Que hogar se abarate mientras su siniestralidad sube.',ind:'prima media de hogar (ICEA) y ratio combinado del ramo.',
+importa:'No reservar respuesta al ciclo blando en el núcleo; vigilar hogar (hipótesis).',
+chart:{t:'pair',title:'Precio de los seguros, variación interanual, octubre de 2026 (%)',a:'España',b:'Zona euro',rows:[['Seguro del coche',4.5,3.4],['Seguro de salud',8.9,4.6],['Decesos y accidentes',6.6,1.9],['Inflación general (IPCA)',4.9,4.0]],d:1,unit:'%',note:'«Decesos y accidentes» es el nombre del INE; Eurostat lo llama «Life and accident insurance». Con el avance de noviembre (4,1 %), el coche quedaría por encima de la inflación si mantiene su +4,5 %.',src:'Eurostat (IPCA) e INE (IPC)'},
+det:['Seguro de hogar: sin índice de precios desde diciembre de 2021; según prensa, primas aún al alza (a confirmar).','Swiss Re no publica cifras de España; su perímetro es la Europa avanzada.',`Ratio combinado no vida de España 93,6 % en 2025, fuera del texto por su perímetro (neto, con reaseguro aceptado y salud) ${S('EIOPA, cálculo propio')}.`],
+links:[['Swiss Re Institute, sigma Europa (jul. 2026)','https://www.swissre.com/dam/jcr:7c2c92d2-8d17-43fc-aac1-e3f1111276dc/2026-07-sri-world-insurance-sigma-europe-en.pdf'],['INE, IPC seguro de vehículo personal (serie IPC292166)','https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC292166']]},
+
+{id:'lgeo',n:'',nm:'Geopolítica y soberanía',fam:'rec',v:'m',cf:'media',cfl:'media',short:1,
+card:'Sin twist verificable: con datos hasta 2024, el rearme aún no recorta el gasto en vejez.',
+claim:'Sin twist verificable: con datos hasta 2024, el rearme aún no recorta el gasto en vejez (10,4 % del PIB)',
+dice:'Definición propia: cómo la fragmentación geopolítica y la autonomía europea cambian el contexto fiscal y financiero de Santalucía.',
+datos:`Según la OTAN, España habría llegado al 2 % del PIB en defensa en 2025 ${S('BBVA Research')}; con el criterio de Eurostat, 0,9 % en 2024, frente al 10,4 % en vejez ${S('Eurostat')}.`,
+notw:'Los caminos hacia Santalucía pasan por otras lentes (A, Ciclo blando, 8 y B); «cañones o mantequilla» es hoy especulación.',
+falta:'Un recorte medible del gasto en vejez o dependencia ligado a defensa, o la adscripción automática a planes en España.',
+det:[`Acuerdos del Consejo de Ministros en defensa: ~4.750 M€ al año en 2025 frente a 730 M€ de media en 2013-2024 ${S('BBVA Research')}.`,`Gasto en vejez: 7,4 % del PIB en 2010 → 10,4 % en 2024 (provisional) ${S('Eurostat')}.`],
+links:[['Eurostat, gasto público por función (gov_10a_exp)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?unit=PC_GDP&sector=S13&na_item=TE&cofog99=GF02&cofog99=GF1002&geo=ES&geo=EU27_2020'],['BBVA Research, gasto en defensa (2026)','https://www.bbvaresearch.com/publicaciones/espana-asi-esta-cambiando-el-gasto-en-defensa/']]},
+
+{id:'lft',n:'',nm:'Frontera tecnológica',fam:'rec',v:'m',cf:'baja',cfl:'baja',
+card:'El riesgo cercano de los GLP-1 es de información: el 72 % no lo declara ante la pregunta estándar.',
+claim:'El riesgo cercano de los GLP-1 es de información: en EE. UU. y R. U., el 72 % de los usuarios no lo declara ante la pregunta estándar',
+dice:`Biotecnología y mortalidad: los GLP-1 podrían bajar la mortalidad hasta un 6,4 % en EE. UU. en 2045 ${S('Swiss Re')}.`,
+datos:`En España la obesidad declarada es menos de la mitad que en EE. UU. (14,7 % frente a 34,2 %) ${S('OCDE')}.`,
+micro:`La mortalidad por cardiopatía isquémica es la mitad que en la UE: 49 frente a 100 por 100.000 ${S('Eurostat, 2023')}.`,
+giro:`Aquí el efecto en mortalidad sería menor; el riesgo cercano es que el 72 % no declara el fármaco ${S('Swiss Re, EE. UU. y R. U.')}.`,giroK:'Interpretación',
+hacia:'Antes de 2030 lo visible será el uso y su declaración, no la mortalidad.',haciaK:'Especulación',
+error:'Que la obesidad suba (17,2 % en 2025, a confirmar).',ind:'obesidad declarada (Encuesta de Salud de España).',
+importa:'Preguntar por GLP-1 en el cuestionario de salud de vida y probar la sensibilidad de las rentas (hipótesis).',
+chart:{t:'hbar',title:'Obesidad adulta declarada, % de la población',unit:'%',d:1,rows:[['EE. UU. (2024)',34.2],['Alemania (2025)',17.9],['España (2023)',14.7,1],['Francia (2019)',14.4],['Italia (2023)',11.8]],note:'Reino Unido (30,0 %, 2024) usa otra definición y no se incluye. Obesidad medida en EE. UU.: 40,8 % (2023).',src:'OCDE, Health Statistics (2026)'},
+det:[`Swiss Re: reducción de la mortalidad acumulada en 2045 hasta −6,4 % en EE. UU. y −5,1 % en Reino Unido (escenario optimista) ${S('Swiss Re, 2025')}.`,`Una pregunta de diseño conductual triplica la declaración ${S('Swiss Re, 25/11/2025')}.`,'GLP-1: no financiados para obesidad sin diabetes (a confirmar en BIFIMED); sí para diabetes tipo 2 con IMC ≥ 30.','Señal a vigilar: obesidad declarada 17,2 % en 2025 (Encuesta de Salud de España, solo buscador); la serie tiene cambios de encuesta.','En decesos, menos mortalidad retrasa el siniestro: no justifica cambiar las bases.'],
+links:[['Swiss Re, nota de prensa sobre GLP-1 (2025)','https://www.swissre.com/press-release/GLP-1-drugs-may-reduce-mortality-by-up-to-6-4-in-the-US-by-2045/3f8ec083-2b76-4eea-88cb-e5af644e045d'],['Swiss Re, declaración de GLP-1 (2025)','https://www.swissre.com/reinsurance/insights/glp-1-disclosure-gap-with-behavioural-science.html'],['OCDE, peso corporal (SDMX)','https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_HEALTH_LVNG@DF_HEALTH_LVNG_BW,1.0/ESP+USA+GBR+FRA+DEU+ITA......?startPeriod=2010&format=csvfilewithlabels']]}
+];
+
+const MX=[
+['CC','Sabemos que lo sabemos','Los datos confirman lo que el sector ya cuenta.',[['l6','El CCS pagó 4.955 M€ por inundación en 2024: 6,4 veces el máximo previo.'],['lcb','El precio del seguro del coche se modera: de +8,8 % a +4,5 %.'],['l8','La estafa informática es el 88 % del ciberdelito: 430.493 casos (2025, prov.).']]],
+['CD','Sabemos que no lo sabemos','Preguntas abiertas sin dato público.',[['l9','No hay series públicas de siniestros ni primas de responsabilidad por IA.'],['lcb','Hogar: sin índice de precios desde 2021; ¿se ablanda o sigue subiendo?'],['l1','¿Acortará la reforma (máx. 3 meses) los 293 días de espera de dependencia?']]],
+['DC','No sabemos que lo sabemos','El dato existe, pero la conversación no lo usa.',[['l7','Las muertes por caídas ya son 2,4 veces las de tráfico (86 %, mayores).'],['l3','La erosión de decesos está en familias con hijos y nuevos residentes.'],['la','Cae el envase, no el ahorro: fondos ×5,7 frente a vida y pensiones.']]],
+['DD','No sabemos que no lo sabemos','Señales débiles: pistas que vigilar, no conclusiones.',[['l12','Contratación online de seguros frena en 2025 (35-44: de 19,7 % a 16,2 %).'],['lft','Obesidad declarada sube al 17,2 % en 2025 (solo buscador, a confirmar).'],['la','Rescates de planes por liquidez: de 97 a 1.291 M€ en 2025, sin causa.']]]
+];
+
+const byId=Object.fromEntries(L.map(l=>[l.id,l]));
+const lname=l=>(l.n?`Lente ${l.n} · `:'')+l.nm;
+const tagF=l=>`<span class="tag f-${l.fam}">${FAM[l.fam][0]}</span>`;
+
+/* matriz */
+const mx=document.getElementById('mx');
+const q=(m,i)=>`<div class="q ${m[0]==='DD'?'dd':''}" style="--o:${i}"><h4>${m[0]} · ${m[1]}</h4><p class="qd">${m[2]}</p><ul>${m[3].map(([id,t])=>{const l=byId[id];return `<li><a href="#${id}" data-go="${id}"><span class="tag f-${l.fam}">${l.n?l.n:l.nm}</span><span>${t}${m[0]==='DD'?' <span class="weak">señal débil, no conclusión</span>':''}</span></a></li>`}).join('')}</ul></div>`;
+mx.innerHTML=`<span></span><span class="ax axc">Lo sabemos</span><span class="ax axc">No lo sabemos</span><span class="ax axr">Somos conscientes</span>${q(MX[0],1)}${q(MX[1],2)}<span class="ax axr">No somos conscientes</span>${q(MX[2],3)}${q(MX[3],4)}`;
+
+/* filtros y tarjetas */
+const groups=[['fam','Familia',[['pre','Previsión'],['pro','Protección'],['tra','Transversal'],['nue','Nuevas'],['rec','Recuperadas']]],['v','Veredicto',[['m',VERD.m],['s',VERD.s]]],['cf','Confianza',[['alta','Alta'],['media','Media'],['baja','Baja']]]];
+const sel={fam:new Set(),v:new Set(),cf:new Set()};
+const fk=(l,k)=>k==='fam'?l.fam:l[k];
+document.getElementById('filters').innerHTML=groups.map(([k,t,opts])=>`<div class="fg" role="group" aria-label="${t}"><span>${t}</span>${opts.map(([v,lab])=>{const n=L.filter(l=>fk(l,k)===v).length;return `<button class="chip" type="button" id="f-${k}-${v}" data-k="${k}" data-v="${v}" aria-pressed="false" ${n?'':'disabled'}>${lab} · ${n}</button>`}).join('')}</div>`).join('');
+const cardsEl=document.getElementById('cards'),countEl=document.getElementById('count');
+const renderCards=()=>{const vis=L.filter(l=>Object.keys(sel).every(k=>!sel[k].size||sel[k].has(fk(l,k))));
+cardsEl.innerHTML=vis.length?vis.map(l=>`<a class="card" href="#${l.id}" data-go="${l.id}"><div class="meta">${tagF(l)}<span>${l.short?'Sin twist':'Con giro'}</span></div><div class="nm">${lname(l)}</div><p class="cl">${l.card}</p><div class="meta"><span>${VERD[l.v]}</span><span>Confianza: ${l.cfl}</span></div><span class="more">⊕ Hay detalle</span></a>`).join(''):'<p class="empty">Ninguna lente cumple esos filtros. Quita alguno para volver a verlas.</p>';
+countEl.textContent=`Mostrando ${vis.length} de ${L.length} lentes`;};
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b||b.disabled)return;const s=sel[b.dataset.k];s.has(b.dataset.v)?s.delete(b.dataset.v):s.add(b.dataset.v);b.setAttribute('aria-pressed',s.has(b.dataset.v));renderCards();});
+renderCards();
+
+/* gráficos */
+const accent=l=>FAM[l.fam][1].replace('var(--nue)','var(--nue)');
+const hbar=(c)=>{const rows=c.rows.filter(r=>Array.isArray(r));const mx=Math.max(...rows.map(r=>r[1]));return `<div class="hb">${c.rows.map(r=>Array.isArray(r)?`<div class="hb-r ${r[2]?'acc':''}" data-tip="${r[0]}|${fmt(r[1],c.d||0)}${c.unit?' '+c.unit:''}"><span>${r[0]}</span><span class="hb-t"><i style="width:${(r[1]/mx*100).toFixed(2)}%"></i></span><span class="hb-v">${fmt(r[1],c.d||0)}</span></div>`:`<div class="hb-g">${r.g}</div>`).join('')}</div>`};
+const pair=(c)=>{const mx=Math.max(...c.rows.flatMap(r=>[r[1],r[2]]));const w=v=>(v/mx*100).toFixed(2);return `<div class="lg"><span><i class="sw" style="background:var(--c)"></i>${c.a}</span><span><i class="sw" style="background:var(--ctx)"></i>${c.b}</span></div><div class="hb">${c.rows.map(r=>`<div class="pr"><span>${r[0]}</span><div class="two"><div class="row a" data-tip="${r[0]}, ${c.a}|${fmt(r[1],c.d)} ${c.unit}"><span class="bar"><i style="width:${w(r[1])}%"></i></span><span class="v">${fmt(r[1],c.d)}</span></div><div class="row" data-tip="${r[0]}, ${c.b}|${fmt(r[2],c.d)} ${c.unit}"><span class="bar"><i style="width:${w(r[2])}%"></i></span><span class="v">${fmt(r[2],c.d)}</span></div></div></div>`).join('')}</div>`};
+const db=(c)=>{const [a,b]=c.dom,p=v=>((v-a)/(b-a)*100).toFixed(2),off=(v,left)=>`left:${p(v)}%;transform:translateX(${left?'calc(-100% - 10px)':'10px'})`;const ticks=[];for(let t=a;t<=b;t+=10)ticks.push(t);return `<div class="lg"><span>○ ${c.a}</span><span>● ${c.b}</span></div><div class="db">${c.rows.map(r=>{const lo=Math.min(r[1],r[2]),hi=Math.max(r[1],r[2]);return `<div class="db-r ${r[3]?'acc':''}" data-tip="${r[0]}|${fmt(r[1],1)} % → ${fmt(r[2],1)} %"><span>${r[0]}</span><div class="db-t"><span class="ln" style="left:${p(lo)}%;width:${(p(hi)-p(lo)).toFixed(2)}%"></span><span class="dt d0" style="left:${p(r[1])}%"></span><span class="dt d1" style="left:${p(r[2])}%"></span><span class="lb" style="${off(r[1],r[1]<r[2])}">${fmt(r[1],1)}</span><span class="lb" style="${off(r[2],r[2]<r[1])}">${fmt(r[2],1)}</span></div></div>`}).join('')}<div class="db-ax"><span></span><div>${ticks.map(t=>`<span style="left:${p(t)}%">${t}</span>`).join('')}</div></div></div>`};
+const sm=(c)=>`<div class="sm">${c.p.map(([t,vals,accIdx])=>`<div><div class="st">${t}</div>${hbar({rows:c.labels.map((lab,i)=>[lab,vals[i],accIdx.includes(i)?1:0]),unit:c.unit,d:c.d})}</div>`).join('')}</div>`;
+const svgShell=(id)=>`<div class="svgfig" id="${id}" role="img"></div>`;
+const charts=[];
+const chartHTML=(l)=>{const c=l.chart,id='c-'+l.id;let body='';
+if(c.t==='hbar')body=hbar(c);else if(c.t==='pair')body=pair(c);else if(c.t==='db')body=db(c);else if(c.t==='sm')body=sm(c);else{body=svgShell(id);charts.push([id,l]);}
+return `<figure class="chart" style="--c:${FAM[l.fam][1]};margin:0" aria-label="${c.title}"><figcaption class="ct">${c.title}</figcaption>${body}${c.note?`<p class="cn">${c.note}</p>`:''}<p class="cn">Fuente: ${c.src}</p></figure>`};
+const table=(c)=>{let h='',rows='';
+if(c.t==='hbar'){let g='';h='<tr><th></th><th class="n">Valor</th></tr>';rows=c.rows.map(r=>Array.isArray(r)?`<tr><td>${g?g+', ':''}${r[0]}</td><td class="n">${fmt(r[1],c.d||0)}${c.unit?' '+c.unit:''}</td></tr>`:(g=r.g,'')).join('');}
+else if(c.t==='pair'){h=`<tr><th></th><th class="n">${c.a}</th><th class="n">${c.b}</th></tr>`;rows=c.rows.map(r=>`<tr><td>${r[0]}</td><td class="n">${fmt(r[1],c.d)}</td><td class="n">${fmt(r[2],c.d)}</td></tr>`).join('');}
+else if(c.t==='db'){h=`<tr><th></th><th class="n">${c.a}</th><th class="n">${c.b}</th></tr>`;rows=c.rows.map(r=>`<tr><td>${r[0]}</td><td class="n">${fmt(r[1],1)} %</td><td class="n">${fmt(r[2],1)} %</td></tr>`).join('');}
+else if(c.t==='sm'){h=`<tr><th>Edad</th>${c.p.map(p=>`<th class="n">${p[0]}</th>`).join('')}</tr>`;rows=c.labels.map((lab,i)=>`<tr><td>${lab}</td>${c.p.map(p=>`<td class="n">${fmt(p[1][i],1)} %</td>`).join('')}</tr>`).join('');}
+else if(c.t==='line'){h=`<tr><th>Año</th>${c.series.map(s=>`<th class="n">${s[0]}</th>`).join('')}</tr>`;rows=c.series[0][1].map((_,i)=>`<tr><td>${c.x0+i}</td>${c.series.map(s=>`<td class="n">${fmt(s[1][i])}</td>`).join('')}</tr>`).join('');}
+else if(c.t==='col'){h=`<tr><th></th>${c.series.map(s=>`<th class="n">${s[0]}</th>`).join('')}</tr>`;rows=c.cats.map((cat,i)=>`<tr><td>${cat}</td>${c.series.map(s=>`<td class="n">${fmt(s[1][i],c.d||0)}</td>`).join('')}</tr>`).join('');}
+return `<div class="scroll"><table><thead>${h}</thead><tbody>${rows}</tbody></table></div>`};
+
+/* secciones */
+const famHead={pre:['Previsión','Cómo se financia y se protege una vida más larga.'],pro:['Protección','Riesgos que cambian de forma y de tamaño.'],tra:['Transversal','La IA como palanca y como condición de confianza.'],nue:['Lentes nuevas','Capital, ahorro y consumo: el contexto del hogar y de la aseguradora.'],rec:['Lentes recuperadas','Contexto 2027 y frontera que conviene vigilar.']};
+const sec=(l)=>{const det=`<details id="d-${l.id}"><summary>Hay detalle: fuentes, cifras de verificación y matices</summary><div class="det"><div><h5>Matices y cifras de verificación</h5><ul>${l.det.map(x=>`<li>${x}</li>`).join('')}</ul><h5 style="margin-top:12px">Fuentes abiertas</h5><ul>${l.links.map(([t,u])=>`<li><a href="${u}">${t}</a></li>`).join('')}</ul></div>${l.chart?`<div><h5>Datos del gráfico</h5>${table(l.chart)}</div>`:''}</div></details>`;
+const head=`<div class="lh">${tagF(l)}<span class="nm">${lname(l)}</span><span class="verd">${VERD[l.v]}</span><span class="conf">Confianza: ${l.cfl}</span><a class="hasdet" href="#d-${l.id}" data-open="d-${l.id}">⊕ Hay detalle</a></div><h3>${l.claim}</h3>`;
+const vs=`<div class="vs"><div><div class="vh">Lo que se dice</div><p>${l.dice}</p></div><div><div class="vh">Lo que dicen los datos</div><p>${l.datos}</p></div><div class="vfoot"><span class="verd">Veredicto: ${VERD[l.v]}</span><span class="conf">Confianza: ${l.cfl}</span></div></div>`;
+if(l.short)return `<section class="lens band short" id="${l.id}"><div class="wrap">${head}<div class="grid2">${vs}<div class="boxes" style="margin-top:0"><div class="box tw"><div class="bh">Por qué no hay twist</div><p>${l.notw}</p></div><div class="box"><div class="bh">Dato que faltaría</div><p>${l.falta}</p></div></div></div>${det}</div></section>`;
+return `<section class="lens band" id="${l.id}"><div class="wrap">${head}<div class="grid2"><div>${vs}<div class="boxes"><div class="box"><div class="bh"><span>Microtendencia</span><span class="kind">Hecho</span></div><p>${l.micro}</p></div><div class="box tw"><div class="bh"><span>Giro</span><span class="kind">${l.giroK}</span></div><p>${l.giro}</p></div></div></div>${chartHTML(l)}</div><div class="trio"><div><h4>Hacia 2028-2030 <span class="kind">· ${l.haciaK||'Previsión y especulación'}</span></h4><p>${l.hacia}</p></div><div><h4>Qué nos haría equivocarnos</h4><p>${l.error}</p><span class="ind"><b>Indicador a vigilar:</b> ${l.ind}</span></div><div><h4>Por qué importa a Santalucía</h4><p>${l.importa}</p></div></div>${det}</div></section>`};
+let out='',last='';
+L.forEach(l=>{if(l.fam!==last){out+=`<div class="band fam" id="f-${l.fam}"><div class="wrap"><h2><i style="background:${FAM[l.fam][1]}"></i>${famHead[l.fam][0]}</h2><p>${famHead[l.fam][1]}</p></div></div>`;last=l.fam;}out+=sec(l);});
+document.getElementById('secs').innerHTML=out;
+
+/* SVG: líneas y columnas */
+const nice=(v)=>{const p=10**Math.floor(Math.log10(v)),m=v/p;return (m<=1?1:m<=2?2:m<=2.5?2.5:m<=5?5:10)*p};
+const tip=document.getElementById('tip');
+const showTip=(x,y,html)=>{tip.innerHTML=html;tip.hidden=false;const r=tip.getBoundingClientRect();let lx=x+14,ly=y+14;if(lx+r.width>innerWidth-8)lx=x-r.width-14;if(ly+r.height>innerHeight-8)ly=y-r.height-14;tip.style.left=lx+'px';tip.style.top=ly+'px'};
+const hideTip=()=>{tip.hidden=true};
+const drawLine=(el,l)=>{const c=l.chart,W=el.clientWidth,H=el.clientHeight,m={t:16,r:W<520?74:96,b:28,l:46},iw=W-m.l-m.r,ih=H-m.t-m.b;const n=c.series[0][1].length;const ymax=nice(Math.max(...c.series.flatMap(s=>s[1])));const X=i=>m.l+i/(n-1)*iw,Y=v=>m.t+ih-v/ymax*ih;let g='';const step=ymax/4;for(let v=0;v<=ymax+1;v+=step){g+=`<line x1="${m.l}" x2="${m.l+iw}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)" stroke-width="1"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end">${fmt(v)}</text>`;}
+const xs=W<520?[0,12,24]:[0,5,10,15,20,24];xs.forEach(i=>{g+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle">${c.x0+i}</text>`});
+g+=`<line x1="${m.l}" x2="${m.l+iw}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--ink2)" stroke-width="1"/>`;
+if(c.ann){const i=c.ann[0]-c.x0;g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${m.t}" y2="${Y(0)}" stroke="var(--ink2)" stroke-width="1"/><text class="an" x="${X(i)+6}" y="${m.t+12}">${c.ann[1]}</text>`;}
+c.series.forEach(([nm,vals,acc])=>{const col=acc?FAM[l.fam][1]:'var(--ctx)';g+=`<path d="${vals.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1)).join('')}" fill="none" stroke="${col}" stroke-width="${acc?2.5:2}" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${X(n-1)}" cy="${Y(vals[n-1])}" r="4.5" fill="${col}" stroke="var(--card)" stroke-width="2"/><text class="k" x="${X(n-1)+9}" y="${Y(vals[n-1])+4}">${nm} ${fmt(vals[n-1])}</text>`;});
+g+=`<line class="xh" x1="0" x2="0" y1="${m.t}" y2="${Y(0)}" stroke="var(--ink)" stroke-width="1" visibility="hidden"/><rect class="hit" x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent"/>`;
+el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>`;
+const svg=el.querySelector('svg'),xh=svg.querySelector('.xh'),hit=svg.querySelector('.hit');
+const mv=(e)=>{const r=svg.getBoundingClientRect();const i=Math.max(0,Math.min(n-1,Math.round((e.clientX-r.left-m.l)/iw*(n-1))));xh.setAttribute('x1',X(i));xh.setAttribute('x2',X(i));xh.setAttribute('visibility','visible');showTip(e.clientX,e.clientY,`${c.x0+i}<br>${c.series.map(s=>`<b>${fmt(s[1][i])}</b> ${s[0]}`).join('<br>')}`)};
+hit.addEventListener('pointermove',mv);hit.addEventListener('pointerleave',()=>{xh.setAttribute('visibility','hidden');hideTip()});};
+const drawCol=(el,l)=>{const c=l.chart,W=el.clientWidth,H=el.clientHeight,m={t:22,r:8,b:28,l:52},iw=W-m.l-m.r,ih=H-m.t-m.b;const all=c.series.flatMap(s=>s[1]);const mxv=Math.max(...all),mnv=Math.min(0,...all);const step=nice((mxv-mnv)/4),top=Math.ceil(mxv/step)*step,bot=Math.floor(mnv/step)*step;const Y=v=>m.t+(top-v)/(top-bot)*ih;const nc=c.cats.length,ns=c.series.length,band=iw/nc,bw=Math.min(24,band*0.7/ns);let g='';for(let v=bot;v<=top+1e-9;v+=step){g+=`<line x1="${m.l}" x2="${m.l+iw}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end">${fmt(v,c.d&&step<1?1:0)}</text>`;}
+const lab=[];c.series.forEach(([nm,vals,acc],si)=>{const col=acc?FAM[l.fam][1]:'var(--ctx)';vals.forEach((v,i)=>{const x=m.l+band*i+band/2-(ns*bw+(ns-1)*2)/2+si*(bw+2);const y0=Y(0),y1=Y(v),h=Math.abs(y1-y0),yy=Math.min(y0,y1),rr=Math.min(4,h);const d=v>=0?`M${x},${y0}V${yy+rr}Q${x},${yy} ${x+rr},${yy}H${x+bw-rr}Q${x+bw},${yy} ${x+bw},${yy+rr}V${y0}Z`:`M${x},${y0}V${yy+h-rr}Q${x},${yy+h} ${x+rr},${yy+h}H${x+bw-rr}Q${x+bw},${yy+h} ${x+bw},${yy+h-rr}V${y0}Z`;g+=`<path d="${d}" fill="${col}" data-tip="${c.cats[i]}, ${nm}|${fmt(v,c.d||0)}"/>`;const isMax=v===Math.max(...vals),isLast=i===nc-1;if(acc&&(isLast||isMax)||(!acc&&isLast))lab.push(`<text class="k" x="${x+bw/2}" y="${v>=0?yy-6:yy+h+14}" text-anchor="middle">${fmt(v,c.d||0)}</text>`);if(!acc&&v<0&&i===0)lab.push(`<text x="${x+bw/2}" y="${yy+h+14}" text-anchor="middle">${fmt(v)}</text>`);});});
+c.cats.forEach((cat,i)=>{g+=`<text x="${m.l+band*i+band/2}" y="${H-8}" text-anchor="middle">${cat}</text>`});
+g+=`<line x1="${m.l}" x2="${m.l+iw}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--ink2)"/>`;
+el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}${lab.join('')}</svg>${ns>1?`<div class="lg" style="position:absolute;top:-6px;right:0">${c.series.map(([nm,,acc])=>`<span><i class="sw" style="background:${acc?FAM[l.fam][1]:'var(--ctx)'}"></i>${nm}</span>`).join('')}</div>`:''}`;};
+const draws=charts.map(([id,l])=>{const el=document.getElementById(id);const f=()=>{if(!el.clientWidth)return;(l.chart.t==='line'?drawLine:drawCol)(el,l)};const ro=new ResizeObserver(f);ro.observe(el);return f;});
+
+/* tooltips de barras */
+document.addEventListener('pointermove',e=>{const t=e.target.closest&&e.target.closest('[data-tip]');if(!t){if(!e.target.closest||!e.target.closest('.hit'))hideTip();return;}const [a,b]=t.dataset.tip.split('|');showTip(e.clientX,e.clientY,`<b>${b}</b><br>${a}`)});
+document.addEventListener('scroll',hideTip,{passive:true});
+
+/* navegación: abrir detalle y resaltar sección */
+const flash=id=>{const s=document.getElementById(id);if(!s)return;s.classList.add('flash');setTimeout(()=>s.classList.remove('flash'),1400)};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a)setTimeout(()=>flash(a.dataset.go),350);const o=e.target.closest('[data-open]');if(o){const d=document.getElementById(o.dataset.open);if(d)d.open=true;}});
+const route=()=>{const h=location.hash.slice(1);if(h&&byId[h])flash(h);};
+addEventListener('hashchange',route);route();
+}
+</script>

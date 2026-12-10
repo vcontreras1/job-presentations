@@ -6,7 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Fase 5: web en construcción; filtro de confianza decidido (nivel más bajo). Pendiente: revisión de abogado del diablo antes de enseñarla.
+- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Fase 5: web revisada (abogado del diablo) y corregida; decisiones de Valeria aplicadas (10/12/2026). Siguiente: publicar en privado; luego PDF A4 (preguntar antes por los desplegables).
 - Fase 3: dataset Excel completo, 15 lentes y 124 cifras (dataset_tendencias_enfoqueB_paso4.xlsx, 10/12/2026). Fase 2 cerrada.
 - Fase 2: lente recuperada Frontera tecnológica (definición: biotecnología y mortalidad) → L-FT-H1 APROBADO (10/12/2026).
 - Fase 2: lente recuperada Geopolítica y soberanía → SIN TWIST VERIFICABLE aprobado (10/12/2026).
@@ -547,3 +547,8 @@ Señal a vigilar: obesidad declarada en la ESdE 2025 (17,2 %, a confirmar) y uso
 - Lente B: las primas de salud de ICEA (+7,11 %, solo prensa) salen de la web y se quedan solo en el registro, según la decisión B4.
 - Puntos que el revisor reabre y que ya estaban decididos: L12 año base 2022 (decisión B1 de L12, se mantiene); L9 veredicto «sin datos suficientes» (texto aprobado); etiquetas de confianza de L1, L3, L7 y L8 (las presentadas al decidir el filtro). L7: los definitivos de 2025 del INE aún no están (serie 9936 hasta 2024 a 10/12/2026); se mantiene 2024 definitivo + 2025 provisional.
 - Pendiente de Valeria: L1 «20 años», L7 giro, L10 «no lo necesitaba» (35,2 % ES frente a 64,3 % UE).
+
+### DECISIONES DE VALERIA · revisión de la web (10/12/2026)
+- L1 «Hacia 2028-2030»: CORREGIR → «Objetivo: espera cero en 2028 (Ministerio) o 20 años hasta la plena atención (Observatorio, mar. 2026)». Sustituye a «más de 20 años» de la línea B2 de L1.
+- L7 giro: CORREGIR → «Las caídas son ya la primera causa externa de muerte; no consta dónde ocurren (INE, 2024)» (hecho). En el detalle: causas externas 2024 y caídas de 65+ (3.817) por debajo del suicidio (3.953).
+- L10: DETALLAR AMBOS → el gráfico añade «No lo necesitaba» (ES 35,2 %; UE 64,3 %). Titular: «Entre quienes no usan IA, la privacidad pesa poco (6,4 %) y no saber usarla, el doble que en la UE (27,5 %)». Giro: «Para el particular, más que la confianza, frena no saber usarla».
