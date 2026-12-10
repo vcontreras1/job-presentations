@@ -6,7 +6,8 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente 11 → L11-H1 APROBADO. Siguiente: lente 6 (Protection gap).
+- Fase 2: lente 6 → L6-H1 APROBADO (10/12/2026). Siguiente: lente 8 (Zero-day era).
+- Fase 2: lente 11 → L11-H1 APROBADO.
 - Fase 2: lente 10 → L10-H1 APROBADO (27/11/2026).
 - Fase 2: lente 2 → SIN TWIST VERIFICABLE (Valeria: pasar a la siguiente, 27/11/2026). Apartado corto: veredicto matizada, por qué no hay twist, dato que faltaría (uso de IA por puesto de trabajo; serie de pluriempleo del registro de la Seguridad Social). Siguiente: lente 10 (Trusted autonomy).
 - Fase 2: lente 12 → L12-H1 APROBADO (27/11/2026).
@@ -284,3 +285,12 @@ Centro (diapositiva 13): dato clave "60 % de las pérdidas por catástrofes hast
 - Sin 2024, la base crece: medias 161/179/257/307 M€/año (1987-95, 1996-2005, 2006-15, 2016-23); medianas 130/166/231/280; expedientes/año ~9.500/15.600/28.000/40.300. Sin ajustar por exposición.
 - Inundación extraordinaria la paga el CCS con recargo fijado por norma (RD 300/2004; reparto no leído en fuente primaria → a confirmar). La aseguradora asume el clima ordinario.
 - Segunda fuente magnitud (solo buscador): Swiss Re Institute 4.700 M$ asegurados; Munich Re 11.000 M$ daños / 4.200 M$ asegurados. CRESTA 3.900 M$ no localizado.
+
+### DECISIONES DE VALERIA · lente 6 (10/12/2026)
+- L6-H1 APROBADO como nicho diferencial.
+- B1: DATOS FINALES DEL CCS (31-12-2025): coches 63 % de expedientes y 24 % del dinero; viviendas 1.130 M€ (22 %); comercios 1.401 M€ (27 %); industria 1.272 M€ (25 %).
+- B2: SERIE 1987-2025: 2024 = 36,7 % de lo indemnizado por inundación (4.955 de 13.505 M€, euros de 2025) y ×6,4 el máximo previo (2019, 779 M€), sin ajustar por bienes asegurados.
+- B3: "GOLPES SOBRE UNA BASE QUE CRECE" (mediana anual 130 M€ en 1987-95 → 280 M€ en 2016-23; expedientes ~9.500 → 40.300/año).
+
+#### Texto aprobado L6-H1 (nicho diferencial)
+En España la inundación ya está dentro del seguro corriente (el CCS la cubre con recargo en pólizas de daños y automóvil) y la DANA lo puso a prueba: en 2024 el CCS pagó 4.955 M€ por inundación, el 36,7 % de todo lo pagado desde 1987 y 6,4 veces el máximo previo (2019); en la DANA los coches fueron el 63 % de los expedientes pero el 24 % del dinero, casi igual que viviendas (1.130 M€), comercios (1.401) e industria (1.272). Matiza "el clima entra en la rutina": golpes extremos sobre una base que crece; la inundación extraordinaria la paga el CCS → hipótesis: preparar la respuesta en los picos (acompañar al cliente ante el CCS, reparadores, asistencia) y vigilar el clima ordinario que sí paga su póliza. Confianza: media.
