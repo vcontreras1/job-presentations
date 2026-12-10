@@ -6,7 +6,8 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente A → L-A-H1 APROBADO (10/12/2026). Siguiente: lente B.
+- Fase 2: lente B → candidato L-B-H1 en revisión (10/12/2026).
+- Fase 2: lente A → L-A-H1 APROBADO (10/12/2026).
 - Fase 2: lente 9 → SIN TWIST VERIFICABLE (Valeria: pasar a la lente A, 10/12/2026).
 - Fase 2: lente 8 → L8-H1 APROBADO (10/12/2026).
 - Fase 2: lente 6 → L6-H1 APROBADO (10/12/2026).
@@ -364,6 +365,9 @@ Hipótesis para Santalucía: competir por el flujo que va a fondos, unit-linked 
 | LB-4 | Precios de los seguros (IPCA, ECOICOP v2, interanual oct. 2026) | Seguros ES +6,2 % (zona euro +3,5 %); salud ES +8,9 % (ZE +4,6 %); vida y accidentes ES +6,6 % (ZE +1,9 %); transporte ES +4,5 % (ZE +3,4 %). Seguros ES ≥ +6,2 % interanual desde jun. 2023 | Eurostat prc_hicp_minr | https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=ES&geo=EA&unit=RCH_A&coicop18=CP121 | 10/12/2026 | fuente abierta (API) | pendiente | CC |
 | LB-5 | Precios acumulados (índice 2015=100, oct.) | Seguro de salud ES 100,0 (2015) → 120,6 (2019) → 133,0 (2021) → 202,2 (2026) = ×2,0; ZE 99,3 → 143,7 (+45 %). IPCA general ES 100,2 → 134,1 (+34 %). Oct. 2021 → oct. 2026: seguros ES +37,7 % (ZE +27,1 %); salud ES +52,1 % (ZE +26,9 %); vida y accidentes ES +29,7 % (ZE +13,9 %); general ES +22,4 % | Eurostat prc_hicp_minr (I15) | ídem, unit=I15 | 10/12/2026 | fuente abierta (API) | pendiente | CC (cruce condición transversal Asequibilidad) |
 | LB-6 | Monitor de Consumo CaixaBank | Última entrega 03/09/2026 (datos hasta 3.ª semana de agosto); listado sin entregas posteriores a 09/12/2026 | CaixaBank Research | https://www.caixabankresearch.com/es/publications/monitor-consumo | 10/12/2026 | fuente abierta (listado) | pendiente | — |
+| LB-7 | Monitor CaixaBank, consumo doméstico (nominal, tarjetas + recibos) | 1T 2026 +3,5 % · 2T +1,5 % · jul. +2,4 % · ago. +2,6 % (hasta 21/8); e-commerce +7,4 %; consumo de extranjeros +9,9 %. Sin categoría de seguros. El PDF trae celdas "#DIV/0!" en la última semana | CaixaBank Research, Informe del monitor de consumo (03/09/2026) | https://www.caixabankresearch.com/sites/default/files/content/file/2026/09/03/34454/monitor-de-consumo-2026_08_w3.pdf | 10/12/2026 | fuente abierta (PDF) | pendiente | CC |
+| LB-8 | Primas de salud ene.-sep. 2026 | 10.670 M€ frente a 9.961 (+7,11 %); no vida +5,59 %; seguro directo 71.113 M€ (~+10 %) | ICEA/UNESPA vía prensa (Roams) | — (icea.es fuera de la lista; nota UNESPA no localizada) | 10/12/2026 | solo buscador | no verificado | DC |
+| LB-9 | Contabilidad nacional, gasto de los hogares en seguros (CP125) | Serie de España termina en 2022 y mide el margen de servicio (primas − siniestros): muy volátil (9.811 M€ en 2019; 14.176 en 2022). No sirve como segunda fuente | Eurostat nama_10_co3_p3 | https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_co3_p3?geo=ES&coicop=CP125 | 10/12/2026 | fuente abierta | descartado | — |
 Notas: seguro de hogar ES (CP1213) sin dato en la serie ECOICOP v2 después de dic. 2021.
 
 ### Revisión L-A-H1 (abogado del diablo, 10/12/2026; sin conectores MCP)
@@ -391,3 +395,8 @@ Contradicciones para Valeria: B1 comparador; B2 mínimo histórico; B3 liquidez 
 
 #### Texto aprobado L-A-H1 (nicho diferencial)
 Las aportaciones a planes de pensiones individuales cayeron un 61 % entre 2019 y 2025 (de 4.039 a 1.585 M€) tras bajar el límite de aportación de 8.000 a 1.500 €; en euros constantes es el nivel más bajo desde 1995. En cambio, la tasa de ahorro de los hogares (11,9 % en 2025) supera su media 1999-2019 (8,7 %) y en 2025 destinaron 52.899 M€ a fondos de inversión, casi seis veces lo que fue a seguros de vida y pensiones juntos. Interpretación: cae el envase, no el ahorro. En 2025, primer año del rescate de aportaciones con 10 años de antigüedad, los pagos por liquidez saltaron a 1.291 M€ (97 M€ en 2024; sin desglose por causa) → hipótesis: ofrecer retención o transformación en rentas vitalicias (+22 % a sep. 2026) a los partícipes con derechos ya rescatables. Fuente: Inverco, informes anuales 1995-2025 · Eurostat · BCE (QSA) · Veredicto: matizada · Confianza: media-alta.
+
+### Candidato L-B-H1 (borrador, pendiente de revisión)
+Hecho: con el consumo real a la baja a finales de noviembre (−3,0 %, BBVA), "Seguros y finanzas" es la categoría que más crece en las cinco entregas (+7,2 % a +9,6 % real); a la vez, los precios de los seguros en España suben más que en la zona euro (+6,2 % frente a +3,5 % en oct. 2026) y el seguro de salud cuesta el doble que en 2015 (índice 202,2; IPCA general 134,1).
+Interpretación: el hogar no recorta el seguro, pero cada vez lo paga más caro; no se sabe cuánto del crecimiento es volumen.
+Hipótesis para Santalucía: la asequibilidad del seguro de salud es el riesgo de abandono a vigilar.
