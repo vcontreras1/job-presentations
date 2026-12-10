@@ -318,3 +318,8 @@ Centro (diapositiva 13): sin dato clave.
 
 #### Texto aprobado L8-H1 (nicho diferencial)
 El ciberdelito más registrado en España es la estafa informática: 430.493 en 2025 (provisional), 88 % de la cibercriminalidad y 17,4 % de todos los delitos, más de seis veces las de 2016 aunque casi estable desde 2023, y 5,8 veces los robos con fuerza en domicilios (74.353, −8,3 %); INCIBE: fraude online 45.445 de 122.223 incidentes (≈4 de cada 10; +19 %). Matiza "el riesgo digital se vuelve sistémico": el riesgo digital más frecuente es la estafa mientras baja el robo en casa → hipótesis: pasar en el hogar de la asistencia digital (que, según buscador, Santalucía ya ofrece) a la indemnización por estafa y suplantación, a contrastar con condicionados. Confianza: alta en cifras; media en la comparación.
+
+## Lente 9 · AI liability ("la IA pasa a ser un riesgo asegurable")
+- OECD.AI Incidents and Hazards Monitor (AIM): cuenta incidentes/peligros reportados en medios (no siniestros); total de la base ~19.660 a dic. 2026 (solo buscador). Informe OCDE "Trends in AI incidents and hazards reported by the media" (2026): 14 clusters; patrones de cobertura creciente/intermitente/decreciente (página de oecd.ai abierta; PDF en oecd.org devuelve 403 del sitio, no forzado). Statista: incidentes de generación de contenido ~50/mes (2020) → ~500/mes (ene. 2026) (solo buscador).
+- Sin datos públicos de siniestralidad o primas de responsabilidad por IA en España/UE. Marco regulatorio (nueva Directiva de responsabilidad por productos con software; retirada de la Directiva de responsabilidad por IA) sin verificar en fuente.
+- Propuesta a Valeria: "sin twist verificable" (10/12/2026).
