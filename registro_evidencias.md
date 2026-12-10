@@ -6,7 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente B → candidato L-B-H1 en revisión (10/12/2026).
+- Fase 2: lente B → L-B-H1 revisado; pendiente de decisión de Valeria (10/12/2026).
 - Fase 2: lente A → L-A-H1 APROBADO (10/12/2026).
 - Fase 2: lente 9 → SIN TWIST VERIFICABLE (Valeria: pasar a la lente A, 10/12/2026).
 - Fase 2: lente 8 → L8-H1 APROBADO (10/12/2026).
@@ -409,3 +409,14 @@ Definición del prompt: precio de mercado y apetito de suscripción. (Capital y 
 | CB-2 | Precios de los seguros (IPCA ES, interanual) | Seguros (CP121) 9,5 % (mar.-may. 2025) → 8,8 % (jun.-dic. 2025) → 6,2 % (jun.-oct. 2026); automóvil (CP1214) 10,0 % (jun. 2024-may. 2025) → 8,8 % → 4,5 % (desde jun. 2026); zona euro seguros 10,2 % (nov. 2024) → 3,5 % (oct. 2026) | Eurostat prc_hicp_minr | ídem LB-4 | 10/12/2026 | fuente abierta (API) | pendiente | CC |
 | CB-3 | Reaseguro catastrófico de property | Renovación 1/1/2026: rate-on-line −12 a −15 % (WTW); 1/1/2027: caída esperada ~10 % (KBW, Aon; Moody's 7,5-15 %); recortes más lentos (AM Best, Fitch, Hannover Re) | Brókers y agencias vía prensa especializada | — | 10/12/2026 | solo buscador | no verificado | CD |
 | CB-4 | Encaje con Santalucía (interpretación) | En España los riesgos extraordinarios (inundación, etc.) los cubre el CCS, por lo que el ciclo global del reaseguro catastrófico pesa menos en hogar; el ciclo que importa es el de precios domésticos (auto, salud, hogar). Decesos y vida riesgo, poco cíclicos | elaboración propia | — | 10/12/2026 | interpretación | pendiente | — |
+
+### Revisión L-B-H1 (abogado del diablo, 10/12/2026; sin conectores MCP)
+Verificado con otro método (pypdf + Tabla 1 en imagen de los PDF de BBVA, SDMX-CSV de Eurostat, API del INE tablas 76128 y 76159, Funcas 2023):
+- BBVA, versión revisada a 3 dic.: total 1 nov. −0,8 · 8 nov. −2,0 · 15 nov. −2,1 · 22 nov. −2,5 · 27 nov. −3,0 (las primeras publicaciones eran −0,3 / −1,5 / −4,1 / −2,8). "Seguros y finanzas" 22 nov. 7,2 → 9,1 %. Mensual 2026: 5,0 · 4,6 · 11,0 · 4,9 · 11,5 · 8,6 · 6,2 · 12,2 · 8,0 · 9,7 % → la que más crece en 6 de 10 meses. Indicador total negativo cada mes desde junio (sep. −2,3; oct. −1,3).
+- INE consumo privado 3T 2026 +3,1 % (Tabla 1 de BBVA); comercio minorista real oct. −1,0 %.
+- Deflactor: "IPC oficial a nivel mes-región-COICOP" (Funcas 2023, Ortiz y Rodrigo, BBVA Research) → el +9,6 % ya es real; si se usa el deflactor de toda la división, podría sobrestimar el volumen de seguros hasta ~2,6 pp (servicios financieros pesan 54 % y suben +1,2 %).
+- IPCA/IPC oct. 2026: seguros ES 6,2 / ZE 3,5; salud 8,9 / 4,6 (INE 8,9); subclase 12.1.1 = "Seguro de decesos y accidentes" (INE) 6,6 / 1,9, ×1,55 desde 2015 frente a ×1,21 ZE; IPCA general ES 4,9 % (ZE 4,0 %). Salud 2015=100 → 202,2 (ZE 143,7); relativo al IPCA general ×1,51 ES frente a ×1,07 ZE. Ponderaciones IPC 2026 (‰): salud 3,108; decesos y accidentes 1,963; vehículo 5,258; servicios financieros 12,34.
+- Primas de salud ICEA +7,11 % ene.-sep. (solo prensa) frente a precio +8,7 % medio → volumen implícito ≈ −1,5 % (a confirmar).
+- CaixaBank: nominal, hasta agosto; en real ≈ −1,5/−2 % → misma dirección que BBVA.
+- ¿Twist? A medias: la subida del seguro de salud ya la cuenta la prensa del sector. Diferencial: brecha con la zona euro y decesos y accidentes (+6,6 % frente a +1,9 %).
+Contradicciones para Valeria: B1 consumo BBVA frente a INE; B2 semanas revisadas; B3 real frente a precio; B4 primas ICEA; B5 añadir decesos; B6 año base y comparador zona euro.
