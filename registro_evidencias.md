@@ -6,7 +6,8 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente 6 → L6-H1 APROBADO (10/12/2026). Siguiente: lente 8 (Zero-day era).
+- Fase 2: lente 8 → L8-H1 APROBADO (10/12/2026). Siguiente: lente 9 (AI liability).
+- Fase 2: lente 6 → L6-H1 APROBADO (10/12/2026).
 - Fase 2: lente 11 → L11-H1 APROBADO.
 - Fase 2: lente 10 → L10-H1 APROBADO (27/11/2026).
 - Fase 2: lente 2 → SIN TWIST VERIFICABLE (Valeria: pasar a la siguiente, 27/11/2026). Apartado corto: veredicto matizada, por qué no hay twist, dato que faltaría (uso de IA por puesto de trabajo; serie de pluriempleo del registro de la Seguridad Social). Siguiente: lente 10 (Trusted autonomy).
@@ -309,3 +310,11 @@ Centro (diapositiva 13): sin dato clave.
 - Serie estafas informáticas (Balance): 427.448 (2023) → 412.850 (2024) → 430.493 (2025): casi estable desde 2023 (+0,7 %).
 - Informe sobre la Cibercriminalidad en España 2025 (Interior, julio 2026; solo buscador): 488.426 ciberdelitos (+5,1 %), 429.677 fraudes informáticos (+4 %), 383.285 víctimas (+9,3 %); tramo más victimizado 51-65 años (sin verificar).
 - Coberturas existentes (solo buscador, Kelisto): hogar de Santalucía con garantía de asistencia digital sin indemnización; Línea Directa indemniza fraude digital hasta 5.000 €; Mapfre uso fraudulento de tarjetas hasta 600 €; Mutua Levante hasta 1.000 € → la propuesta no es novedad; formular como "pasar de asistencia a indemnización, a contrastar".
+
+### DECISIONES DE VALERIA · lente 8 (10/12/2026)
+- L8-H1 APROBADO como nicho diferencial.
+- B1: MANTENER el Balance de Criminalidad 2025 (provisional, verificado). El informe consolidado de julio de 2026 no se cita (no abierto).
+- B2: AÑADIR "casi estable desde 2023" (427.448 → 412.850 → 430.493).
+
+#### Texto aprobado L8-H1 (nicho diferencial)
+El ciberdelito más registrado en España es la estafa informática: 430.493 en 2025 (provisional), 88 % de la cibercriminalidad y 17,4 % de todos los delitos, más de seis veces las de 2016 aunque casi estable desde 2023, y 5,8 veces los robos con fuerza en domicilios (74.353, −8,3 %); INCIBE: fraude online 45.445 de 122.223 incidentes (≈4 de cada 10; +19 %). Matiza "el riesgo digital se vuelve sistémico": el riesgo digital más frecuente es la estafa mientras baja el robo en casa → hipótesis: pasar en el hogar de la asistencia digital (que, según buscador, Santalucía ya ofrece) a la indemnización por estafa y suplantación, a contrastar con condicionados. Confianza: alta en cifras; media en la comparación.
