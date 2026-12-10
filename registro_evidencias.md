@@ -6,7 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente B → L-B-H1 revisado; pendiente de decisión de Valeria (10/12/2026).
+- Fase 2: lente B → L-B-H1 APROBADO (10/12/2026). Siguiente: lentes recuperadas (Ciclo blando, Geopolítica y soberanía, Frontera tecnológica).
 - Fase 2: lente A → L-A-H1 APROBADO (10/12/2026).
 - Fase 2: lente 9 → SIN TWIST VERIFICABLE (Valeria: pasar a la lente A, 10/12/2026).
 - Fase 2: lente 8 → L8-H1 APROBADO (10/12/2026).
@@ -420,3 +420,15 @@ Verificado con otro método (pypdf + Tabla 1 en imagen de los PDF de BBVA, SDMX-
 - CaixaBank: nominal, hasta agosto; en real ≈ −1,5/−2 % → misma dirección que BBVA.
 - ¿Twist? A medias: la subida del seguro de salud ya la cuenta la prensa del sector. Diferencial: brecha con la zona euro y decesos y accidentes (+6,6 % frente a +1,9 %).
 Contradicciones para Valeria: B1 consumo BBVA frente a INE; B2 semanas revisadas; B3 real frente a precio; B4 primas ICEA; B5 añadir decesos; B6 año base y comparador zona euro.
+
+### DECISIONES DE VALERIA · lente B (10/12/2026)
+- L-B-H1 APROBADO como nicho diferencial.
+- B1: DETALLAR AMBOS (BBVA −3,0 % real a 27 nov.; INE consumo privado +3,1 % en 3T 2026).
+- B2: SUSTITUIR por la versión revisada del 3 dic. (+9,1 a +9,6 % en noviembre; la que más crece en 6 de 10 meses de 2026).
+- B3: "real" (deflactado con el IPC por categoría, Funcas 2023); matiz del deflactor solo en el registro.
+- B4: primas ICEA de salud en el registro "a confirmar".
+- B5: AÑADIR decesos y accidentes (+6,6 % frente a +1,9 %).
+- B6: AÑADIR comparador zona euro (salud ×2,0 frente a ×1,45 desde 2015).
+
+#### Texto aprobado L-B-H1 (nicho diferencial)
+Según el monitor de BBVA, el consumo real cae un 3,0 % interanual a 27 de noviembre (el INE daba +3,1 % en el tercer trimestre). Aun así, «Seguros y servicios financieros» crece en términos reales todo 2026 (+9,1 % a +9,6 % en noviembre; es la que más crece en 6 de 10 meses), y su precio sube más que en la zona euro (octubre: salud +8,9 % frente a +4,6 %; decesos y accidentes +6,6 % frente a +1,9 %). Interpretación: el hogar no recorta la protección aunque la paga más cara (salud ×2,0 desde 2015; zona euro ×1,45) → hipótesis: vigilar la asequibilidad en las renovaciones de salud y decesos. Fuente: BBVA Research, Monitor Big Data de Consumo (3 dic. 2026) · Eurostat (IPCA) e INE (IPC), oct. 2026 · Veredicto: matizada · Confianza: media-baja.
