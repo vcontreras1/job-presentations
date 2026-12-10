@@ -6,7 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente A → candidato L-A-H1 en revisión (10/12/2026).
+- Fase 2: lente A → L-A-H1 revisado; pendiente de decisión de Valeria (10/12/2026).
 - Fase 2: lente 9 → SIN TWIST VERIFICABLE (Valeria: pasar a la lente A, 10/12/2026).
 - Fase 2: lente 8 → L8-H1 APROBADO (10/12/2026).
 - Fase 2: lente 6 → L6-H1 APROBADO (10/12/2026).
@@ -365,3 +365,17 @@ Hipótesis para Santalucía: competir por el flujo que va a fondos, unit-linked 
 | LB-5 | Precios acumulados (índice 2015=100, oct.) | Seguro de salud ES 100,0 (2015) → 120,6 (2019) → 133,0 (2021) → 202,2 (2026) = ×2,0; ZE 99,3 → 143,7 (+45 %). IPCA general ES 100,2 → 134,1 (+34 %). Oct. 2021 → oct. 2026: seguros ES +37,7 % (ZE +27,1 %); salud ES +52,1 % (ZE +26,9 %); vida y accidentes ES +29,7 % (ZE +13,9 %); general ES +22,4 % | Eurostat prc_hicp_minr (I15) | ídem, unit=I15 | 10/12/2026 | fuente abierta (API) | pendiente | CC (cruce condición transversal Asequibilidad) |
 | LB-6 | Monitor de Consumo CaixaBank | Última entrega 03/09/2026 (datos hasta 3.ª semana de agosto); listado sin entregas posteriores a 09/12/2026 | CaixaBank Research | https://www.caixabankresearch.com/es/publications/monitor-consumo | 10/12/2026 | fuente abierta (listado) | pendiente | — |
 Notas: seguro de hogar ES (CP1213) sin dato en la serie ECOICOP v2 después de dic. 2021.
+
+### Revisión L-A-H1 (abogado del diablo, 10/12/2026; sin conectores MCP)
+Verificado con otro formato (PDF re-leído, SDMX-CSV, jsondata del BCE, .xlsx de EIOPA, sdmx.oecd.org):
+- LA-1/LA-2/LA-3/LA-5, UNESPA, BCE (cifras exactas), Eurostat: OK.
+- Base 2020 inflada (Inverco 2020: adelanto de aportaciones antes de la rebaja). Individual 2019 = 4.039 M€ (Inverco, Informe 2019) → −61 % 2019-2025; −58 % frente a la media 2015-2019.
+- "Mínimo histórico" (Inverco 1995-2025 + IPCA): nominal, 2023 (1.548) es el mínimo desde 1995 (1.136); en euros constantes, 2025 es el mínimo de toda la serie 1995-2025. Total de aportaciones: mínimo nominal desde 1996 (2023). Cuentas individuales 2025 (7.236.371): mínimo desde 2003 (2004: 7.244.482). Neto individual: 2021 primer negativo desde 1995; cinco años seguidos.
+- Tasa de ahorro: 2016-2019 es un valle; media 1999-2019 = 8,69 %.
+- "16 veces": aritmética OK (15,8) pero F63 (saldo 204.476 M€) > patrimonio de planes (137.988 M€) e incluye rendimientos imputados → comparador alternativo: fondos frente a vida + pensiones = 52.899 / 9.281 = 5,7.
+- Liquidez: 1.291 (2025) es estimación de Inverco; 97 (2024) es DGSFP; Inverco 2024 estimaba 138 para 2024 → salto ×9 a ×13. Inverco no atribuye el salto a la liquidez a 10 años (vigente desde 1/1/2025 según OCU y Portal Cliente Bancario del BdE).
+- OCDE +9 / +10,9 / +3,3 %: reproducido en sdmx.oecd.org = fondos de pensiones + provisiones internas de empresas (2.916 → 3.178 → 3.524 → 3.642 M€); solo fondos: +3,4 / +8,6 / +2,3 %; provisiones internas 47 → 212 → 302 M€. Explica la diferencia con Inverco (perímetro).
+- Solvencia: ES por debajo del EEE en agregado desde 2017 (no 2020); en mediana ES 244 % > EEE 226 %. Entidades 173 → 131 = las que reportan a EIOPA (Solvencia II), no el registro DGSFP.
+- 54 % / 68 % y "único país OCDE": no verificables con fuentes permitidas.
+- ¿Twist? A medias: "cae el envase, no el ahorro" es el mensaje de Inverco. Diferencial: salto de pagos por liquidez en 2025; artefacto de provisiones internas en el dato OCDE; mínimo de cuentas individuales desde 2003. Decisión: retención o transformación (rentas vitalicias, +22,24 % a sep. 2026) para partícipes con derechos ya rescatables.
+Contradicciones para Valeria: B1 comparador; B2 mínimo histórico; B3 liquidez 97 frente a 138; B4 OCDE perímetro; B5 solvencia agregado frente a mediana; B6 54 %; B7 base 2020.
