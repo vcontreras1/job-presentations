@@ -6,7 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente recuperada Geopolítica y soberanía → datos en recogida, candidato "sin twist verificable" (10/12/2026).
+- Fase 2: lente recuperada Geopolítica y soberanía → SIN TWIST VERIFICABLE aprobado (10/12/2026). Siguiente: Frontera tecnológica (pendiente de definición).
 - Fase 2: lente recuperada Ciclo blando → L-CB-H1 APROBADO (10/12/2026).
 - Fase 2: lente B → L-B-H1 APROBADO (10/12/2026).
 - Fase 2: lente A → L-A-H1 APROBADO (10/12/2026).
@@ -473,3 +473,9 @@ Contradicciones para Valeria: B1 coche 10 → 4,5 frente a 8,8 → 4,5; B2 "abar
 
 #### Texto aprobado L-CB-H1 (nicho diferencial)
 En España el precio del seguro del coche se modera: pasó de +8,8 % a +4,5 % interanual en junio de 2026, por debajo de la inflación general (4,9 % en octubre), y Swiss Re prevé que las primas reales de coche en la Europa avanzada caigan un 0,9 % en 2027; en cambio, el seguro de salud se modera pero sigue alto (+8,9 %, casi el doble que en la zona euro) y el de decesos y accidentes acelera (+6,6 % en octubre de 2026). Interpretación: el bajo encaje con Santalucía se sostiene para decesos, vida y salud; hogar es la incógnita (sin índice de precios desde 2021; primas aún al alza según la prensa) → señal a vigilar con la prima media de hogar de ICEA y el ratio combinado del ramo. Fuente: Eurostat e INE, IPCA/IPC (oct. 2026) · Swiss Re Institute, sigma Europa (jul. 2026) · Veredicto: matizada · Confianza: media.
+
+### DECISIONES DE VALERIA · Geopolítica y soberanía (10/12/2026)
+- SIN TWIST VERIFICABLE, aprobado. Bajo encaje justificado.
+#### Texto aprobado (versión corta)
+Definición: cómo la fragmentación geopolítica y la búsqueda de autonomía europea (defensa, energía, ahorro) cambian el contexto fiscal y financiero en el que Santalucía vende previsión y protección.
+Hecho: según la OTAN, España habría llegado al 2 % del PIB en defensa en 2025 (BBVA Research: acuerdos del Consejo de Ministros ~4.750 M€/año en 2025 frente a 730 M€ de media 2013-2024); con el criterio de Eurostat seguía en 0,9 % en 2024, mientras el gasto en vejez subía al 10,4 % del PIB (7,4 % en 2010). Interpretación: los caminos hacia Santalucía pasan por otras lentes (ahorro y tipos → A; reaseguro y precios → Ciclo blando; ciberriesgo de Estado → 8; inflación → B); el "cañones o mantequilla" es hoy especulación. Dato que faltaría: recorte medible del gasto en vejez o dependencia ligado a defensa, o adopción en España de la adscripción automática recomendada por la UE (nov. 2025; cruce A). Fuente: Eurostat, COFOG (2026) · BBVA Research (ago. 2026) · Veredicto: matizada · Confianza: media.
