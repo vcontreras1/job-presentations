@@ -7,7 +7,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
 - Fase 2: lente recuperada Geopolítica y soberanía → datos en recogida, candidato "sin twist verificable" (10/12/2026).
-- Fase 2: lente recuperada Ciclo blando → candidato L-CB-H1 en revisión (10/12/2026).
+- Fase 2: lente recuperada Ciclo blando → L-CB-H1 APROBADO (10/12/2026).
 - Fase 2: lente B → L-B-H1 APROBADO (10/12/2026).
 - Fase 2: lente A → L-A-H1 APROBADO (10/12/2026).
 - Fase 2: lente 9 → SIN TWIST VERIFICABLE (Valeria: pasar a la lente A, 10/12/2026).
@@ -463,3 +463,13 @@ Verificado con otro método (Swiss Re PDF re-descargado con pdftotext sin -layou
 - Hogar: sin índice de precios desde dic. 2021 (CP1213 +3,7 %); el IPC ECOICOP v2 no tiene subclase de hogar. Prensa (a confirmar): primas de hogar ICEA +7,4 % (2025), +5,8 % (1S 2026), ~+6 % hasta sept.; prima media de nueva producción de hogar (Codeoscopic) +3 % (oct. 2026); de decesos −1,7 % (dato débil, un solo canal). Autos: primas +6,06 % hasta sept. (ICEA vía prensa).
 - ¿Twist? Poco: "2027, ciclo blando" es el relato habitual. Lo diferencial: en España el ciclo blando es selectivo (llega al coche, no a salud ni a decesos, que siguen por encima de la zona euro). Decisión débil: no reservar respuesta al ciclo blando en el núcleo; vigilar hogar con la prima media de ICEA y el ratio combinado del ramo.
 Contradicciones para Valeria: B1 coche 10 → 4,5 frente a 8,8 → 4,5; B2 "abaratamiento" frente a "se modera"; B3 salud "no se ablanda" frente a "se modera pero sigue alta"; B4 ratio combinado (perímetro); B5 "Europa" frente a "Europa avanzada" y ROE; B6 hipótesis de hogar contraria a los datos de prensa; B7 nombre de la serie de decesos.
+
+### DECISIONES DE VALERIA · Ciclo blando (10/12/2026)
+- L-CB-H1 APROBADO como nicho diferencial ("en España el ciclo blando es selectivo").
+- Redacción (B1, B2, B3, B5, B7): ACEPTAR recomendaciones → coche 8,8 → 4,5 %; "se modera" en vez de "abaratamiento"; salud "se modera pero sigue alta"; Swiss Re = "Europa avanzada", sin ROE; serie "decesos y accidentes (INE)" con nota (Eurostat la llama "Life and accident insurance").
+- B4: ratio combinado FUERA del texto; queda en el registro con el perímetro explicado (neto, con reaseguro aceptado, con salud, probablemente sin decesos; mejora en 25 de 30 países; directo bruto 95,4 → 93,2 → 92,7).
+- B6: hogar "a vigilar" con dos indicadores (prima media de hogar de ICEA; ratio combinado del ramo de hogar).
+- Nota de actualización: "por debajo de la inflación general" vale con el IPCA de octubre (4,9 %); con el avance de noviembre (4,1 %) el coche quedaría por encima → revisar al publicarse el dato definitivo de noviembre.
+
+#### Texto aprobado L-CB-H1 (nicho diferencial)
+En España el precio del seguro del coche se modera: pasó de +8,8 % a +4,5 % interanual en junio de 2026, por debajo de la inflación general (4,9 % en octubre), y Swiss Re prevé que las primas reales de coche en la Europa avanzada caigan un 0,9 % en 2027; en cambio, el seguro de salud se modera pero sigue alto (+8,9 %, casi el doble que en la zona euro) y el de decesos y accidentes acelera (+6,6 % en octubre de 2026). Interpretación: el bajo encaje con Santalucía se sostiene para decesos, vida y salud; hogar es la incógnita (sin índice de precios desde 2021; primas aún al alza según la prensa) → señal a vigilar con la prima media de hogar de ICEA y el ratio combinado del ramo. Fuente: Eurostat e INE, IPCA/IPC (oct. 2026) · Swiss Re Institute, sigma Europa (jul. 2026) · Veredicto: matizada · Confianza: media.
