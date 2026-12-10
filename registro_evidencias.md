@@ -6,6 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
+- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Siguiente: web (fase 5 con revisión antes de enseñarla).
 - Fase 3: dataset Excel completo, 15 lentes y 124 cifras (dataset_tendencias_enfoqueB_paso4.xlsx, 10/12/2026). Fase 2 cerrada.
 - Fase 2: lente recuperada Frontera tecnológica (definición: biotecnología y mortalidad) → L-FT-H1 APROBADO (10/12/2026).
 - Fase 2: lente recuperada Geopolítica y soberanía → SIN TWIST VERIFICABLE aprobado (10/12/2026).
@@ -524,3 +525,10 @@ Hecho: Swiss Re calcula que los GLP-1 podrían reducir hasta un 6,4 % la mortali
 Interpretación: aquí el efecto en mortalidad sería menor y no justifica tocar las bases de decesos; el riesgo cercano es de información: en EE. UU. y R. U., el 72 % de los usuarios no declaró el fármaco ante la pregunta estándar → hipótesis: preguntar por GLP-1 en el cuestionario de salud de vida y probar la sensibilidad de las rentas.
 Fuente: Swiss Re (2025) · OCDE, Health Statistics (2026) · Eurostat, causas de muerte (2026) · Veredicto: matizada · Confianza: baja.
 Señal a vigilar: obesidad declarada en la ESdE 2025 (17,2 %, a confirmar) y uso de GLP-1 sin diabetes en España.
+
+## Fase 4 · Matriz global de conocimiento (APROBADA por Valeria, 10/12/2026)
+- CC · lo sabemos y los datos lo confirman: [6] El CCS pagó 4.955 M€ por inundación en 2024: 6,4 veces el máximo previo · [Ciclo blando] El precio del seguro del coche se modera: de +8,8 % a +4,5 % · [8] La estafa informática es el 88 % del ciberdelito: 430.493 casos (2025, prov.).
+- CD · sabemos que no lo sabemos: [9] No hay series públicas de siniestros ni primas de responsabilidad por IA · [Ciclo blando] Hogar: sin índice de precios desde 2021; ¿se ablanda o sigue subiendo? · [1] ¿Acortará la reforma (máx. 3 meses) los 293 días de espera de dependencia?
+- DC · el dato existe, la conversación no lo usa: [7] Las muertes por caídas ya son 2,4 veces las de tráfico (86 %, mayores) · [3] La erosión de decesos está en familias con hijos y nuevos residentes · [A] Cae el envase, no el ahorro: fondos ×5,7 frente a vida y pensiones.
+- DD · no sabemos que no lo sabemos (señal débil, no conclusión): [12] Contratación online de seguros frena en 2025 (35-44: de 19,7 % a 16,2 %) · [Frontera tecnológica] Obesidad declarada sube al 17,2 % en 2025 (solo buscador, a confirmar) · [A] Rescates de planes por liquidez: de 97 a 1.291 M€ en 2025, sin causa.
+- Fuera de la matriz (siguen en sus secciones): [10] freno = no saber usarla; [Frontera tecnológica] 72 % no declara GLP-1; [B] seguros y finanzas +9 % real con el consumo a la baja.
