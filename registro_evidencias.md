@@ -6,7 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Siguiente: web (fase 5 con revisión antes de enseñarla).
+- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Fase 5: web en construcción; filtro de confianza decidido (nivel más bajo). Pendiente: revisión de abogado del diablo antes de enseñarla.
 - Fase 3: dataset Excel completo, 15 lentes y 124 cifras (dataset_tendencias_enfoqueB_paso4.xlsx, 10/12/2026). Fase 2 cerrada.
 - Fase 2: lente recuperada Frontera tecnológica (definición: biotecnología y mortalidad) → L-FT-H1 APROBADO (10/12/2026).
 - Fase 2: lente recuperada Geopolítica y soberanía → SIN TWIST VERIFICABLE aprobado (10/12/2026).
@@ -532,3 +532,8 @@ Señal a vigilar: obesidad declarada en la ESdE 2025 (17,2 %, a confirmar) y uso
 - DC · el dato existe, la conversación no lo usa: [7] Las muertes por caídas ya son 2,4 veces las de tráfico (86 %, mayores) · [3] La erosión de decesos está en familias con hijos y nuevos residentes · [A] Cae el envase, no el ahorro: fondos ×5,7 frente a vida y pensiones.
 - DD · no sabemos que no lo sabemos (señal débil, no conclusión): [12] Contratación online de seguros frena en 2025 (35-44: de 19,7 % a 16,2 %) · [Frontera tecnológica] Obesidad declarada sube al 17,2 % en 2025 (solo buscador, a confirmar) · [A] Rescates de planes por liquidez: de 97 a 1.291 M€ en 2025, sin causa.
 - Fuera de la matriz (siguen en sus secciones): [10] freno = no saber usarla; [Frontera tecnológica] 72 % no declara GLP-1; [B] seguros y finanzas +9 % real con el consumo a la baja.
+
+## Fase 5 · Web (en curso)
+### DECISIÓN DE VALERIA · filtro de confianza de la web (10/12/2026)
+- El filtro usa el nivel más bajo de la etiqueta aprobada; cada tarjeta muestra siempre la etiqueta completa.
+- Alta: ninguna. Media: 1, 2, 3, 6, 7, 8, A, Ciclo blando, Geopolítica. Baja: 9, 10, 11, 12, B, Frontera tecnológica.
