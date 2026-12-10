@@ -6,7 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente A → L-A-H1 revisado; pendiente de decisión de Valeria (10/12/2026).
+- Fase 2: lente A → L-A-H1 APROBADO (10/12/2026). Siguiente: lente B.
 - Fase 2: lente 9 → SIN TWIST VERIFICABLE (Valeria: pasar a la lente A, 10/12/2026).
 - Fase 2: lente 8 → L8-H1 APROBADO (10/12/2026).
 - Fase 2: lente 6 → L6-H1 APROBADO (10/12/2026).
@@ -379,3 +379,15 @@ Verificado con otro formato (PDF re-leído, SDMX-CSV, jsondata del BCE, .xlsx de
 - 54 % / 68 % y "único país OCDE": no verificables con fuentes permitidas.
 - ¿Twist? A medias: "cae el envase, no el ahorro" es el mensaje de Inverco. Diferencial: salto de pagos por liquidez en 2025; artefacto de provisiones internas en el dato OCDE; mínimo de cuentas individuales desde 2003. Decisión: retención o transformación (rentas vitalicias, +22,24 % a sep. 2026) para partícipes con derechos ya rescatables.
 Contradicciones para Valeria: B1 comparador; B2 mínimo histórico; B3 liquidez 97 frente a 138; B4 OCDE perímetro; B5 solvencia agregado frente a mediana; B6 54 %; B7 base 2020.
+
+### DECISIONES DE VALERIA · lente A (10/12/2026)
+- L-A-H1 APROBADO como nicho diferencial. Cara mejor sostenida: hogares (cara 2); cara 1 (aseguradoras) sin ruptura de ciclo.
+- B7 + B2: SUSTITUIR → −61 % 2019-2025 (4.039 → 1.585 M€) y "nivel más bajo en euros constantes desde 1995".
+- B1: SUSTITUIR → fondos ×5,7 frente a seguros de vida + pensiones (52.899 / 9.281 M€).
+- B3: DETALLAR en el registro (DGSFP 97 / Inverco 138 M€ en 2024); en el texto "sin desglose por causa".
+- B4: DETALLAR AMBOS (OCDE fondos + provisiones internas +9 / +10,9 / +3,3 %; solo fondos +3,4 / +8,6 / +2,3 %).
+- B5: DETALLAR agregado (ES 237 % < EEE 253 %) y mediana (ES 244 % > EEE 226 %).
+- B6: el 54 % solo en la lente 1, marcado "a confirmar".
+
+#### Texto aprobado L-A-H1 (nicho diferencial)
+Las aportaciones a planes de pensiones individuales cayeron un 61 % entre 2019 y 2025 (de 4.039 a 1.585 M€) tras bajar el límite de aportación de 8.000 a 1.500 €; en euros constantes es el nivel más bajo desde 1995. En cambio, la tasa de ahorro de los hogares (11,9 % en 2025) supera su media 1999-2019 (8,7 %) y en 2025 destinaron 52.899 M€ a fondos de inversión, casi seis veces lo que fue a seguros de vida y pensiones juntos. Interpretación: cae el envase, no el ahorro. En 2025, primer año del rescate de aportaciones con 10 años de antigüedad, los pagos por liquidez saltaron a 1.291 M€ (97 M€ en 2024; sin desglose por causa) → hipótesis: ofrecer retención o transformación en rentas vitalicias (+22 % a sep. 2026) a los partícipes con derechos ya rescatables. Fuente: Inverco, informes anuales 1995-2025 · Eurostat · BCE (QSA) · Veredicto: matizada · Confianza: media-alta.
