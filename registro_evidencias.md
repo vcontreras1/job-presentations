@@ -6,8 +6,8 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente recuperada Frontera tecnológica (definición: biotecnología y mortalidad) → L-FT-H1 revisado; pendiente de decisión de Valeria (10/12/2026).
-- Fase 3: dataset Excel generado con las 14 lentes ya cerradas (114 cifras); Frontera se añade cuando se apruebe (10/12/2026).
+- Fase 3: dataset Excel completo, 15 lentes y 124 cifras (dataset_tendencias_enfoqueB_paso4.xlsx, 10/12/2026). Fase 2 cerrada.
+- Fase 2: lente recuperada Frontera tecnológica (definición: biotecnología y mortalidad) → L-FT-H1 APROBADO (10/12/2026).
 - Fase 2: lente recuperada Geopolítica y soberanía → SIN TWIST VERIFICABLE aprobado (10/12/2026).
 - Fase 2: lente recuperada Ciclo blando → L-CB-H1 APROBADO (10/12/2026).
 - Fase 2: lente B → L-B-H1 APROBADO (10/12/2026).
@@ -512,3 +512,15 @@ Resumen: las cifras de Swiss Re y Eurostat están bien. Falla la base del argume
 - B6 Giro y datos escogidos a favor: "llega más tarde" es especulación. El borrador omite: mayores de 65 con 20,8 % (EHIS 2019); sobrepeso + obesidad 53,8 % en 2023 (máximo de la serie OCDE); obesidad femenina al alza (14,3 → 14,7 %, 2020-2023). Recomendación: el giro pasa a ser "el riesgo cercano es de información, no de mortalidad".
 - Cifras verificadas por el revisor (con otro formato: CSV sin etiquetas, SDMX-JSON, relectura del HTML): FT-1, FT-2, FT-3 (con las correcciones de IT y R. U.), FT-4, FT-5 (ES 72,05 → 49,15, −31,8 %; UE 133,79 → 100,39, −25,0 %), FT-10. No verificables: FT-6, FT-7, FT-8 y FT-9.
 - Confianza: el revisor propone "media". Nota de Claude: según la regla de la misión, el giro descansa en una sola fuente (Swiss Re, FT-10), sin segunda fuente independiente → "baja".
+
+### DECISIONES DE VALERIA · Frontera tecnológica (10/12/2026)
+- Obesidad (B1 + B2): comparar declarada con declarada (14,7 % frente a 34,2 %); se quita "baja desde 2011". La ESdE 2025 (17,2 %, sube) pasa a señal a vigilar.
+- Mortalidad y financiación (B3 + B4): aceptar recomendaciones → "la mitad que en la UE (49 frente a 100 por 100.000, 2023)". En el detalle: GLP-1 no financiados para obesidad sin diabetes (a confirmar en BIFIMED); sí para diabetes tipo 2 con IMC ≥30.
+- Giro (B5 + B6): "el riesgo cercano es de información, no de mortalidad" (FT-10).
+- L-FT-H1 APROBADO.
+
+Texto aprobado L-FT-H1:
+Hecho: Swiss Re calcula que los GLP-1 podrían reducir hasta un 6,4 % la mortalidad acumulada de EE. UU. y un 5,1 % la de R. U. en 2045, donde la obesidad medida ronda el 40 % y el 30 %; en España la obesidad declarada es menos de la mitad que en EE. UU. (14,7 %, 2023, frente a 34,2 %, 2024) y la mortalidad por cardiopatía isquémica, la mitad que en la UE (49 frente a 100 por 100.000, 2023).
+Interpretación: aquí el efecto en mortalidad sería menor y no justifica tocar las bases de decesos; el riesgo cercano es de información: en EE. UU. y R. U., el 72 % de los usuarios no declaró el fármaco ante la pregunta estándar → hipótesis: preguntar por GLP-1 en el cuestionario de salud de vida y probar la sensibilidad de las rentas.
+Fuente: Swiss Re (2025) · OCDE, Health Statistics (2026) · Eurostat, causas de muerte (2026) · Veredicto: matizada · Confianza: baja.
+Señal a vigilar: obesidad declarada en la ESdE 2025 (17,2 %, a confirmar) y uso de GLP-1 sin diabetes en España.
