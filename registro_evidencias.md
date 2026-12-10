@@ -537,3 +537,13 @@ Señal a vigilar: obesidad declarada en la ESdE 2025 (17,2 %, a confirmar) y uso
 ### DECISIÓN DE VALERIA · filtro de confianza de la web (10/12/2026)
 - El filtro usa el nivel más bajo de la etiqueta aprobada; cada tarjeta muestra siempre la etiqueta completa.
 - Alta: ninguna. Media: 1, 2, 3, 6, 7, 8, A, Ciclo blando, Geopolítica. Baja: 9, 10, 11, 12, B, Frontera tecnológica.
+
+### Revisión de la web (abogado del diablo, 10/12/2026; sin conectores MCP)
+- Más de 100 cifras contrastadas con otra herramienta o formato; casi todas coinciden. Informe: scratchpad/rev_web/revision_web.md.
+- Errores confirmados también por Claude en la fuente primaria:
+  - L1: el Dictamen del Observatorio (p. 11) dice «se tardaría 20 años», no «más de 20» (la línea B2 de L1 lo arrastra).
+  - L7: las caídas (todas las edades, 4.450) son la primera causa externa de muerte en 2024 (suicidio 3.953; ahogamiento y sofocación 3.654; otros accidentes 2.062; tráfico 1.853), pero las caídas de 65 o más (3.817) no superan al suicidio: el texto aprobado («las caídas de mayores») no se sostiene tal cual.
+- Corregido en la web sin cambiar cifras aprobadas: L6 (los 4.955 M€ son todas las inundaciones de 2024; la DANA como evento suma 5.164,5 M€; ×6,4 desde 1987); L2 (el pluriempleo no crece «al ritmo del empleo»: +50,9 % frente a +28,1 %); L11 (Epoch 2026: «barely three years»; se quita «no está claro que persistan», que era de la versión de 2025); L12 «contrata o renueva»; cálculos propios marcados (L1, L3, L6, L10, A); etiquetas de confianza completas en las tarjetas; aviso de que la web no es una publicación de Santalucía.
+- Lente B: las primas de salud de ICEA (+7,11 %, solo prensa) salen de la web y se quedan solo en el registro, según la decisión B4.
+- Puntos que el revisor reabre y que ya estaban decididos: L12 año base 2022 (decisión B1 de L12, se mantiene); L9 veredicto «sin datos suficientes» (texto aprobado); etiquetas de confianza de L1, L3, L7 y L8 (las presentadas al decidir el filtro). L7: los definitivos de 2025 del INE aún no están (serie 9936 hasta 2024 a 10/12/2026); se mantiene 2024 definitivo + 2025 provisional.
+- Pendiente de Valeria: L1 «20 años», L7 giro, L10 «no lo necesitaba» (35,2 % ES frente a 64,3 % UE).
