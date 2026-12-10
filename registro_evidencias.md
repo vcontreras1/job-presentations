@@ -6,7 +6,8 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 2: lente B → L-B-H1 APROBADO (10/12/2026). Siguiente: lentes recuperadas (Ciclo blando, Geopolítica y soberanía, Frontera tecnológica).
+- Fase 2: lente recuperada Ciclo blando → candidato L-CB-H1 en revisión (10/12/2026).
+- Fase 2: lente B → L-B-H1 APROBADO (10/12/2026).
 - Fase 2: lente A → L-A-H1 APROBADO (10/12/2026).
 - Fase 2: lente 9 → SIN TWIST VERIFICABLE (Valeria: pasar a la lente A, 10/12/2026).
 - Fase 2: lente 8 → L8-H1 APROBADO (10/12/2026).
@@ -408,6 +409,8 @@ Definición del prompt: precio de mercado y apetito de suscripción. (Capital y 
 | CB-1 | Ratio combinado neto no vida, entidades individuales ES (siniestros netos + gastos) / primas netas imputadas; cálculo propio | 2018 93,2 % · 2019 94,7 · 2020 92,0 · 2021 94,6 · 2022 96,4 · 2023 97,2 · 2024 97,2 · 2025 93,6 (siniestralidad 65,8 %; gastos 27,8 %). Primas brutas directas no vida 30.312 M€ (2017) → 44.678 M€ (2025), +7,4 % en 2025. 2017 (84,1 %) atípico; 2016 sin dato de siniestros | EIOPA, Insurance statistics, Solo Annual (SA_Premiums_Claims_Expenses) | https://www.eiopa.europa.eu/assets/insurance-statistics/SA_Premiums_Claims_Expenses.csv | 10/12/2026 | fuente abierta (CSV) | pendiente | CC |
 | CB-2 | Precios de los seguros (IPCA ES, interanual) | Seguros (CP121) 9,5 % (mar.-may. 2025) → 8,8 % (jun.-dic. 2025) → 6,2 % (jun.-oct. 2026); automóvil (CP1214) 10,0 % (jun. 2024-may. 2025) → 8,8 % → 4,5 % (desde jun. 2026); zona euro seguros 10,2 % (nov. 2024) → 3,5 % (oct. 2026) | Eurostat prc_hicp_minr | ídem LB-4 | 10/12/2026 | fuente abierta (API) | pendiente | CC |
 | CB-3 | Reaseguro catastrófico de property | Renovación 1/1/2026: rate-on-line −12 a −15 % (WTW); 1/1/2027: caída esperada ~10 % (KBW, Aon; Moody's 7,5-15 %); recortes más lentos (AM Best, Fitch, Hannover Re) | Brókers y agencias vía prensa especializada | — | 10/12/2026 | solo buscador | no verificado | CD |
+| CB-5 | Ciclo no vida en Europa avanzada (Swiss Re) | Primas reales no vida +2,9 % (2025) → +1,5 % (2026) → +1,1 % (2027); property +2,5 → +0,3 %; motor +3,3 → +1,3 % (2026) y −0,9 % (2027) "as pricing softens"; salud privada +3,2 % (2026) y +2,3 % (2027) real, "strong growth segment"; ROE 12,8 % (2025) → 12,0 → 10,0 % (2027); "underwriting cycle has likely passed its peak" | Swiss Re Institute, sigma World insurance, Europe, jul. 2026 | https://www.swissre.com/dam/jcr:7c2c92d2-8d17-43fc-aac1-e3f1111276dc/2026-07-sri-world-insurance-sigma-europe-en.pdf | 10/12/2026 | fuente abierta (PDF) | pendiente | CC |
+| CB-6 | Ratio combinado neto no vida 2022→2025 (cálculo propio con EIOPA) | FR 100,1 → 98,7 → 97,4 → 95,4 · DE 97,1 → 100,6 → 98,6 → 95,0 · IT 93,7 → 98,1 → 93,9 → 92,6 · ES 96,4 → 97,2 → 97,2 → 93,6 (mejora general en 2025, no solo España). Sin agregado EEE en el fichero | EIOPA, SA_Premiums_Claims_Expenses | ídem CB-1 | 10/12/2026 | fuente abierta | pendiente | CC |
 | CB-4 | Encaje con Santalucía (interpretación) | En España los riesgos extraordinarios (inundación, etc.) los cubre el CCS, por lo que el ciclo global del reaseguro catastrófico pesa menos en hogar; el ciclo que importa es el de precios domésticos (auto, salud, hogar). Decesos y vida riesgo, poco cíclicos | elaboración propia | — | 10/12/2026 | interpretación | pendiente | — |
 
 ### Revisión L-B-H1 (abogado del diablo, 10/12/2026; sin conectores MCP)
@@ -432,3 +435,8 @@ Contradicciones para Valeria: B1 consumo BBVA frente a INE; B2 semanas revisadas
 
 #### Texto aprobado L-B-H1 (nicho diferencial)
 Según el monitor de BBVA, el consumo real cae un 3,0 % interanual a 27 de noviembre (el INE daba +3,1 % en el tercer trimestre). Aun así, «Seguros y servicios financieros» crece en términos reales todo 2026 (+9,1 % a +9,6 % en noviembre; es la que más crece en 6 de 10 meses), y su precio sube más que en la zona euro (octubre: salud +8,9 % frente a +4,6 %; decesos y accidentes +6,6 % frente a +1,9 %). Interpretación: el hogar no recorta la protección aunque la paga más cara (salud ×2,0 desde 2015; zona euro ×1,45) → hipótesis: vigilar la asequibilidad en las renovaciones de salud y decesos. Fuente: BBVA Research, Monitor Big Data de Consumo (3 dic. 2026) · Eurostat (IPCA) e INE (IPC), oct. 2026 · Veredicto: matizada · Confianza: media-baja.
+
+### Candidato L-CB-H1 (borrador, pendiente de revisión)
+Hecho: el ciclo blando europeo se ve en coche y daños (Swiss Re: primas reales de no vida +2,9 % → +1,5 % → +1,1 % 2025-2027; motor se contrae en 2027); en España el precio del seguro del coche pasa de +10 % a +4,5 % (jun. 2026) y el ratio combinado de no vida mejora a 93,6 % en 2025 (igual que FR, DE, IT). Pero salud y decesos no se ablandan: en oct. 2026 salud +8,9 % y decesos y accidentes +6,6 % en España; Swiss Re ve la salud privada como segmento de fuerte crecimiento.
+Interpretación: el bajo encaje con Santalucía está justificado para su núcleo (decesos, vida, salud), no para hogar.
+Hipótesis: la presión del ciclo blando llegará por hogar (competidores con margen para bajar precio); defender hogar con servicio, no con precio.
