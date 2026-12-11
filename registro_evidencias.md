@@ -6,7 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Fase 5: web revisada (abogado del diablo) y corregida; decisiones de Valeria aplicadas (10/12/2026). Siguiente: publicar en privado; luego PDF A4 (preguntar antes por los desplegables).
+- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Fase 5: web publicada en privado (10/12/2026) y reestructurada con «Resumen arriba» (11/12/2026), revisada por abogado del diablo y republicada en el mismo enlace. Siguiente: PDF A4 (preguntar antes por los desplegables).
 - Fase 3: dataset Excel completo, 15 lentes y 124 cifras (dataset_tendencias_enfoqueB_paso4.xlsx, 10/12/2026). Fase 2 cerrada.
 - Fase 2: lente recuperada Frontera tecnológica (definición: biotecnología y mortalidad) → L-FT-H1 APROBADO (10/12/2026).
 - Fase 2: lente recuperada Geopolítica y soberanía → SIN TWIST VERIFICABLE aprobado (10/12/2026).
@@ -552,3 +552,19 @@ Señal a vigilar: obesidad declarada en la ESdE 2025 (17,2 %, a confirmar) y uso
 - L1 «Hacia 2028-2030»: CORREGIR → «Objetivo: espera cero en 2028 (Ministerio) o 20 años hasta la plena atención (Observatorio, mar. 2026)». Sustituye a «más de 20 años» de la línea B2 de L1.
 - L7 giro: CORREGIR → «Las caídas son ya la primera causa externa de muerte; no consta dónde ocurren (INE, 2024)» (hecho). En el detalle: causas externas 2024 y caídas de 65+ (3.817) por debajo del suicidio (3.953).
 - L10: DETALLAR AMBOS → el gráfico añade «No lo necesitaba» (ES 35,2 %; UE 64,3 %). Titular: «Entre quienes no usan IA, la privacidad pesa poco (6,4 %) y no saber usarla, el doble que en la UE (27,5 %)». Giro: «Para el particular, más que la confianza, frena no saber usarla».
+
+### Publicación de la web (10/12/2026)
+- Publicada como página privada de Claude: https://claude.ai/artifact/Baj2uEn3xgsJtGYk5eM51W (versión 1). Copia en web/microtendencias.html.
+
+### DECISIÓN DE VALERIA · estructura del informe (11/12/2026)
+- Motivo: «no entiendo el objetivo o el storytelling, o orden de este informe».
+- Elegido «Resumen arriba»: 1) para qué sirve e idea fuerza; 2) qué significa para Santalucía, área por área (decesos, vida y ahorro, salud, mayores y dependencia, hogar, canal y tecnología); 3) cómo leer cada lente (relato → datos → nicho → giro); 4) las 15 lentes en el orden por familias; 5) matriz 2x2 al final como cierre; 6) fuentes. Los textos de cada lente y de la matriz no cambian.
+
+### Revisión de los textos nuevos (abogado del diablo, 11/12/2026)
+- Informe del revisor (de trabajo, fuera del repositorio): rev_web/revision_estructura.md. Veredicto: publicable con correcciones.
+- Comprobado de forma independiente antes de corregir: 27,4 % → 21,9 % es solo con sustentador español (todas las familias con hijos <16: 25,3 % → 19,8 %); el Excel tiene 124 filas y 123 cifras (la fila de la lente 9 no tiene valor); fechas de consulta del 26/11 al 10/12/2026; hogar sin dato en el IPCA (CP1213) después de dic. 2021; Swiss Re GLP-1, 25/11/2025, fuente única.
+- Corregido: h1 («Los datos matizan el relato en 14 de las 15 lentes; lo que puede servir a Santalucía está en 12 giros concretos»); «Para qué sirve» (10 lentes del paso 3 + 2 nuevas + 3 recuperadas; fechas de consulta); cifra 124 → 123 en cabecera y pie; cada fila de la tabla por área con la salvedad de su lente («Por qué importa») y la base exacta; lente 10 movida a «Canal y tecnología» con 27,5 % frente a 13,8 % (la brecha del tramo 65-74 es menor que la total); Ciclo blando solo en Hogar; fuente de la fila «Incógnita» (Eurostat, IPCA; INE, IPC); pasos de lectura y cierre ajustados a las lentes sin giro y a qué textos llevan etiqueta; quitada la línea de confianza que se había añadido en la leyenda; entradilla de la matriz sin «fila de abajo».
+- Sin cambio: pagos por liquidez de la lente A. Las cifras son un hecho y la causa, sin desglose, es la señal débil de la matriz; la tabla dice «2025 es estimación, sin desglose por causa».
+- Observación del revisor, no aplicada: la lente 6 tiene confianza «media» con todas sus cifras del CCS (una sola fuente). Es una etiqueta aprobada; se señala a Valeria.
+- Republicada en el mismo enlace (versión 2, 11/12/2026). El resultado de la publicación indica que la página está compartida como «cualquiera con el enlace»; Claude no puede cambiarlo. Se avisa a Valeria.
+

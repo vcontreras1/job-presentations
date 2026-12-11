@@ -165,46 +165,80 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .svgfig text.k{fill:var(--ink);font-weight:700}
 .sm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .sm .st{font-size:13px;font-weight:700;margin-top:8px}
+/* resumen por línea de negocio */
+.neg{margin-top:22px}
+.neg-h{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 24px;font-size:13px;font-weight:700;color:var(--ink2);padding-bottom:6px}
+.neg-h>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 180px;gap:0 20px}
+.nl{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 24px;border-top:2px solid var(--ink);padding:14px 0 18px}
+.nl h3{font-size:21px}
+.nl ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.op{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 180px;gap:4px 20px;align-items:start}
+.op-n{display:block;font-size:22px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+.op-c{font-size:14px;color:var(--ink2)}
+.op-a{font-size:16px;font-weight:600;line-height:1.35}
+.op-l{display:flex;flex-wrap:wrap;gap:6px}
+.lk{display:inline-flex;align-items:center;gap:6px;min-height:36px;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--rule);border-radius:8px;padding:3px 8px 3px 4px;background:var(--card)}
+.lk:hover,.lk:focus-visible{border-color:var(--ink);outline:none}
+.nl.sin{border-top-width:1px}
+.nl.sin p{font-size:15px;color:var(--ink2)}
+.nl.sin .op-l{margin-top:8px}
+/* cómo leer */
+.steps{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.steps li{border-top:2px solid var(--ink);padding-top:8px}
+.steps b{display:block;font-size:18px;margin-bottom:2px}
+.steps p{font-size:15px;color:var(--ink2)}
+.ruled{border-top:1px solid var(--rule)}
 #tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;max-width:260px;line-height:1.3}
 #tip b{font-size:15px}
 footer .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:14px;font-size:15px}
 footer ul{margin:0;padding-left:18px}
 footer li{margin-bottom:6px}
-@media (max-width:900px){.head,.grid2,.short .grid2{grid-template-columns:minmax(0,1fr)}.trio{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:600px){.mx{grid-template-columns:minmax(0,1fr)}.mx .ax{display:none}.mx .q{order:var(--o)}.boxes,.vs,.det,.sm,footer .cols{grid-template-columns:minmax(0,1fr)}.vs>div+div{border-left:0;border-top:1px solid var(--rule)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.fig1 b{font-size:32px}.hb-r,.pr,.db-r,.db-ax{grid-template-columns:minmax(5.5em,34%) minmax(0,1fr) auto}.pr,.db-r,.db-ax{grid-template-columns:minmax(5.5em,34%) minmax(0,1fr)}table{font-size:13px}th,td{padding:5px 4px}}
+@media (max-width:900px){.head,.grid2,.short .grid2{grid-template-columns:minmax(0,1fr)}.trio{grid-template-columns:minmax(0,1fr)}.neg-h{display:none}.nl{grid-template-columns:minmax(0,1fr)}.op{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.op-l{grid-column:1/-1}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.op,.steps{grid-template-columns:minmax(0,1fr)}.mx{grid-template-columns:minmax(0,1fr)}.mx .ax{display:none}.mx .q{order:var(--o)}.boxes,.vs,.det,.sm,footer .cols{grid-template-columns:minmax(0,1fr)}.vs>div+div{border-left:0;border-top:1px solid var(--rule)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.fig1 b{font-size:32px}.hb-r,.pr,.db-r,.db-ax{grid-template-columns:minmax(5.5em,34%) minmax(0,1fr) auto}.pr,.db-r,.db-ax{grid-template-columns:minmax(5.5em,34%) minmax(0,1fr)}table{font-size:13px}th,td{padding:5px 4px}}
 @media print{nav.top{display:none}}
 </style>
 
 <nav class="top" aria-label="Secciones"><div class="wrap">
-<a href="#matriz">Matriz</a><a href="#lentes">Lentes</a><a href="#f-pre">Previsión</a><a href="#f-pro">Protección</a><a href="#f-tra">Transversal</a><a href="#f-nue">Nuevas</a><a href="#f-rec">Recuperadas</a><a href="#fuentes">Fuentes</a>
+<a href="#negocio">Para Santalucía</a><a href="#leer">Cómo leer</a><a href="#lentes">Lentes</a><a href="#f-pre">Previsión</a><a href="#f-pro">Protección</a><a href="#f-tra">Transversal</a><a href="#f-nue">Nuevas</a><a href="#f-rec">Recuperadas</a><a href="#matriz">Matriz</a><a href="#fuentes">Fuentes</a>
 </div></nav>
 
 <header class="band"><div class="wrap">
 <div class="head">
 <div>
-<h1>En 14 de las 15 lentes los datos matizan el relato; el diferencial está en 12 nichos con giro</h1>
-<p class="dek">Enfoque B, paso 4: de macrotendencia a microtendencia. Cada giro es un nicho que da un diferencial en la conversación, no el centro de la lente. Datos a 10 de diciembre de 2026.</p>
+<h1>Los datos matizan el relato en 14 de las 15 lentes; lo que puede servir a Santalucía está en 12 giros concretos</h1>
+<p class="dek"><b>Para qué sirve.</b> Las 10 lentes del paso 3 traían un relato de tendencia (diapositivas 13 y 14); sumamos 2 lentes nuevas y 3 recuperadas. Contrastamos con datos públicos lo que se dice en cada una y buscamos un nicho, la microtendencia, que dé a Santalucía algo distinto que decir o hacer: el giro. Datos consultados entre el 26 de noviembre y el 10 de diciembre de 2026.</p>
 </div>
 <div class="figs" aria-label="Cifras clave">
 <div class="fig1"><b>15</b><span>lentes revisadas con datos</span></div>
+<div class="fig1"><b>14</b><span>con el relato matizado por los datos</span></div>
 <div class="fig1"><b>12</b><span>con giro verificable</span></div>
-<div class="fig1"><b>3</b><span>sin twist verificable</span></div>
-<div class="fig1"><b>124</b><span>cifras con fuente en el Excel</span></div>
+<div class="fig1"><b>123</b><span>cifras con fuente en el Excel</span></div>
 </div>
 </div>
+</div></header>
+
+<section id="negocio" class="band tint"><div class="wrap">
+<h2>Qué significa para Santalucía: los 12 giros, área por área</h2>
+<p class="dek" style="margin-top:8px">Cada fila: el dato que sostiene el giro, lo que Santalucía podría hacer y la lente con el detalle. Todas las propuestas son hipótesis por validar.</p>
+<div class="neg" id="neg"></div>
+</div></section>
+
+<section id="leer" class="band"><div class="wrap">
+<h2>Cada lente se lee igual: del relato al giro en cuatro pasos</h2>
+<ol class="steps">
+<li><b>1 · Relato</b><p>«Lo que se dice»: el relato de partida de la lente y su ficha, si la tiene.</p></li>
+<li><b>2 · Datos</b><p>«Lo que dicen los datos»: cifra con la fuente al lado y veredicto.</p></li>
+<li><b>3 · Nicho</b><p>«Microtendencia»: el grupo o el dato que se mueve distinto de la media.</p></li>
+<li><b>4 · Giro</b><p>«Giro»: lo que daría a Santalucía algo distinto que decir o hacer. Exige serie temporal, fuente primaria abierta y una decisión concreta para Santalucía; si falta alguna, «sin twist verificable».</p></li>
+</ol>
+<p class="dek" style="margin-top:14px">Las lentes con giro cierran con lo que podría pasar hacia 2028-2030, qué nos haría equivocarnos (con un indicador a vigilar) y por qué importa a Santalucía; las que no lo tienen, con el dato que faltaría. La microtendencia, el giro y la previsión llevan su etiqueta: hecho, interpretación, previsión o especulación.</p>
 <div class="legend" aria-label="Cómo leer">
 <span><i class="sw f-pre"></i>Previsión</span><span><i class="sw f-pro"></i>Protección</span><span><i class="sw f-tra"></i>Transversal</span><span><i class="sw f-nue"></i>Nuevas y recuperadas</span>
 <span class="verd" style="font-weight:400"><i class="vi m"></i>Matizada: los datos corrigen parte del relato</span><span class="verd" style="font-weight:400"><i class="vi"></i>Sin datos suficientes</span><span><b class="hasdet" style="border-color:var(--ink2)">⊕ Hay detalle</b> fuentes y matices desplegables</span>
 </div>
-</div></header>
-
-<section id="matriz" class="band tint"><div class="wrap">
-<h2>Lo que sabemos, lo que no y lo que nadie mira</h2>
-<p class="dek" style="margin-top:8px">Matriz global aprobada: tres puntos por cuadrante, cada uno con su lente. Pulsa un punto para ir a su sección.</p>
-<div class="mx" id="mx"></div>
 </div></section>
 
-<section id="lentes" class="band"><div class="wrap">
+<section id="lentes" class="band tint"><div class="wrap">
 <h2>Las 15 lentes de un vistazo</h2>
 <div class="filters" id="filters"></div>
 <p class="count" id="count" aria-live="polite"></p>
@@ -213,18 +247,24 @@ footer li{margin-bottom:6px}
 
 <main id="secs"></main>
 
-<footer id="fuentes" class="band tint"><div class="wrap">
+<section id="matriz" class="band tint"><div class="wrap">
+<h2>Para cerrar: lo que sabemos, lo que no y lo que nadie mira</h2>
+<p class="dek" style="margin-top:8px">Tres puntos por cuadrante, cada uno con su lente. Los cuadrantes «No somos conscientes» recogen lo que la conversación habitual no usa: datos que ya existen y señales débiles que vigilar. Pulsa un punto para volver a su lente.</p>
+<div class="mx" id="mx"></div>
+</div></section>
+
+<footer id="fuentes" class="band ruled"><div class="wrap">
 <h2>Fuentes y método</h2>
 <div class="cols">
 <ul>
 <li>Documento de trabajo elaborado con fuentes públicas; no es una publicación de Santalucía.</li>
-<li>Cada cifra lleva su fuente al lado. URL, fechas de publicación y de consulta y nivel de confianza de las 124 cifras: <b>dataset_tendencias_enfoqueB_paso4.xlsx</b>.</li>
+<li>Cada cifra lleva su fuente al lado. URL, fechas de publicación y de consulta y nivel de confianza de las 123 cifras: <b>dataset_tendencias_enfoqueB_paso4.xlsx</b>.</li>
 <li>«Ficha»: dato que acompaña al relato en las diapositivas 13 y 14 del paso 3.</li>
 <li>«Solo buscador» o «a confirmar»: cifra vista en un buscador sin abrir la fuente; nunca es el dato principal.</li>
 <li>Los cálculos propios van marcados. Cada hallazgo pasó una revisión independiente de abogado del diablo antes de aprobarse.</li>
 </ul>
 <ul>
-<li>Hecho, interpretación y especulación van separados y etiquetados. Las propuestas para Santalucía son hipótesis.</li>
+<li>Hecho, interpretación y especulación van separados; la microtendencia, el giro y la previsión llevan su etiqueta. Las propuestas para Santalucía son hipótesis.</li>
 <li>Confianza en el filtro: el nivel más bajo de la etiqueta aprobada. Ninguna lente llega a «alta» en conjunto.</li>
 <li>Fuera de alcance: lentes 4 (Wellness burnout) y 5 (Synthetic care). Confianza y Asequibilidad son condiciones transversales (lentes 10 y B).</li>
 </ul>
@@ -449,6 +489,31 @@ const MX=[
 const byId=Object.fromEntries(L.map(l=>[l.id,l]));
 const lname=l=>(l.n?`Lente ${l.n} · `:'')+l.nm;
 const tagF=l=>`<span class="tag f-${l.fam}">${FAM[l.fam][0]}</span>`;
+
+/* qué significa para Santalucía: [línea, [[lentes], cifra, qué mide, fuente, oportunidad]] */
+const NEG=[
+['Decesos',[
+ [['l3'],'27,4 % → 21,9 %','hogares con hijos menores de 16 y sustentador español que pagan decesos (2021-2025); los de nuevos residentes, del 8 % al 12 % de los hogares, lo pagan mucho menos (~14 %)','INE, EPF, cálculo propio','Servicios en vida para familias jóvenes y oferta para nuevos residentes'],
+ [['lb'],'+6,6 %','precio de decesos y accidentes, variación interanual; zona euro, +1,9 %','Eurostat e INE, oct. 2026','Vigilar la asequibilidad en las renovaciones de decesos']]],
+['Vida y ahorro',[
+ [['la'],'97 → 1.291 M€','pagos por liquidez de planes, 2024 → 2025, primer año del rescate a 10 años; 2025 es estimación, sin desglose por causa','DGSFP; Inverco','Retener o pasar a rentas vitalicias los derechos rescatables'],
+ [['lft'],'72 %','usuarios de GLP-1 que no lo declaran ante la pregunta estándar (EE. UU. y R. U.)','Swiss Re, nov. 2025; fuente única','Preguntar por GLP-1 en el cuestionario de salud de vida y probar la sensibilidad de las rentas']]],
+['Salud',[
+ [['lb'],'+8,9 %','precio del seguro de salud, variación interanual; zona euro, +4,6 %','Eurostat e INE, oct. 2026','Vigilar la asequibilidad en las renovaciones de salud']]],
+['Mayores y dependencia',[
+ [['l1'],'293 días','de media de la solicitud a la resolución de dependencia','Ministerio de Derechos Sociales, sept. 2026','«Puente de dependencia» mientras se espera; la reforma (máx. 3 meses) puede estrecharlo'],
+ [['l7'],'4.450','muertes por caídas en 2024, 2,4 veces las de tráfico; el 86 %, de 65 años o más','INE','Prevenir caídas de clientes mayores: valor en retrasar la dependencia y en el vínculo, no en decesos']]],
+['Hogar',[
+ [['l8'],'88 %','del ciberdelito registrado es estafa informática: 430.493 casos en 2025; no distingue particulares de empresas','Interior, 2025 provisional','Pasar de la asistencia digital a indemnizar estafa y suplantación, a contrastar con condicionados'],
+ [['l6'],'4.955 M€','pagó el CCS por inundaciones en 2024, año de la DANA: 6,4 veces su máximo previo desde 1987, en euros de 2025','CCS','Acompañar al cliente ante el CCS en los picos y vigilar el clima ordinario que paga su póliza'],
+ [['lcb'],'Incógnita','el precio del seguro de hogar no tiene índice oficial desde diciembre de 2021','Eurostat, IPCA; INE, IPC','No reservar respuesta al ciclo blando en el núcleo; vigilar la prima media de hogar y el ratio combinado del ramo']]],
+['Canal y tecnología',[
+ [['l10'],'27,5 %','de los internautas que no usan IA generativa da como motivo principal no saber usarla; UE, 13,8 %','Eurostat, 2025','Entrada asistida por personas (agentes, red comercial, teléfono) más que mensajes de seguridad'],
+ [['l12'],'25-44 años','los dos únicos tramos de edad (25-34 y 35-44) por encima de la media en contratar o renovar seguros por internet y en usar IA generativa','Eurostat, 2025','Empezar por ahí: productos comparables y legibles para asistentes de IA'],
+ [['l11'],'≈13 veces','cae al año desde 2023 el coste de un mismo rendimiento de IA; el ahorro exige cambiar de modelo','Epoch AI, 2026','Diseñar la IA para poder cambiar de modelo y prever el gasto']]]
+];
+const lk=id=>{const l=byId[id];return `<a class="lk" href="#${id}" data-go="${id}"><span class="tag f-${l.fam}">${l.n||l.nm}</span>${l.n?l.nm:''} ›</a>`};
+document.getElementById('neg').innerHTML=`<div class="neg-h" aria-hidden="true"><span>Área</span><div><span>Dato</span><span>Qué podría hacer Santalucía · hipótesis</span><span>Lente</span></div></div>`+NEG.map(([t,its])=>`<div class="nl"><h3>${t}</h3><ul>${its.map(([ids,n,c,s,a])=>`<li class="op"><div><span class="op-n">${n}</span><span class="op-c">${c}${s?' '+S(s):''}</span></div><div class="op-a">${a}</div><div class="op-l">${ids.map(lk).join('')}</div></li>`).join('')}</ul></div>`).join('')+`<div class="nl sin"><h3>Sin giro</h3><div><p>Tres lentes no tienen giro verificable; en su sección se explica qué dato faltaría.</p><div class="op-l">${['l2','l9','lgeo'].map(lk).join('')}</div></div></div>`;
 
 /* matriz */
 const mx=document.getElementById('mx');
