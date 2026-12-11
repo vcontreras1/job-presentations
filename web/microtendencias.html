@@ -1,4 +1,4 @@
-<title>Microtendencias Enfoque B</title>
+<title>Microtendencias para Santalucía</title>
 <meta name="claude:search" content="Informe interactivo de una sola página con quince lentes de tendencias para una aseguradora española: matriz de conocimiento 2x2 pulsable, tarjetas filtrables por familia, veredicto y confianza, y una sección por lente con su gráfico, microtendencia, giro y fuentes. Parecido a un informe de tendencias o a un radar de innovación con datos verificados.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -6,9 +6,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: informe de tendencias para colegas, tono de mesa de gráficos de prensa económica
-   IDEA la diapositiva del paso 3 de Santalucía Impulsa: fondo claro, tinta marino, titulares que afirman
+   IDEA fondo claro, tinta marino, titulares que afirman
    PICTURE la matriz 2x2 de conocimiento, pulsable, con cada punto etiquetado por lente
-   COLOUR blanco, marino #14234b, familias: azul Previsión, verde Protección, morado Transversal, gris nuevas y recuperadas
+   COLOUR blanco, marino #14234b, familias: azul Previsión, verde Protección, morado Transversal, gris Entorno
    TYPE Source Sans 3 en todo (un solo tipo)
    LAYOUT titular y cifras arriba, matriz a todo el ancho; en móvil, titular, matriz apilada, tarjetas */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1522);--band:light-dark(#f3f5f9,#131c2c);--card:light-dark(#ffffff,#121a29);--ink:light-dark(#14234b,#e7ecf6);--ink2:light-dark(#4b5778,#a7b2c8);--rule:light-dark(#dde2ec,#28334a);--ctx:light-dark(#c3c9d5,#4c5870);--pre:light-dark(#1d5fc4,#4f8fe8);--pro:light-dark(#157a43,#2fa56b);--tra:light-dark(#6d3fd1,#8c6fe8);--nue:light-dark(#5f6877,#8a93a3);--hi:light-dark(#fff4c2,#3a3416)}
@@ -53,6 +53,8 @@ p{margin:0}
 .q .qd{font-size:14px;color:var(--ink2);margin-bottom:10px}
 .q ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .q li a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;text-decoration:none;padding:8px 10px;border-radius:8px;border:1px solid transparent;min-height:44px}
+.q li a .tag{white-space:normal;max-width:9.5em;line-height:1.2}
+.lk .tag{white-space:normal;line-height:1.2}
 .q li a:hover,.q li a:focus-visible{border-color:var(--rule);background:var(--band);outline:none}
 .q.dd{border-style:solid;border-width:1px 1px 1px 1px;background:repeating-linear-gradient(135deg,transparent 0 9px,color-mix(in srgb,var(--ink) 4%,transparent) 9px 10px),var(--card)}
 .weak{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--ink2);border-radius:999px;padding:0 7px;margin-left:4px;color:var(--ink2);white-space:nowrap}
@@ -199,14 +201,14 @@ footer li{margin-bottom:6px}
 </style>
 
 <nav class="top" aria-label="Secciones"><div class="wrap">
-<a href="#negocio">Para Santalucía</a><a href="#leer">Cómo leer</a><a href="#lentes">Lentes</a><a href="#f-pre">Previsión</a><a href="#f-pro">Protección</a><a href="#f-tra">Transversal</a><a href="#f-nue">Nuevas</a><a href="#f-rec">Recuperadas</a><a href="#matriz">Matriz</a><a href="#fuentes">Fuentes</a>
+<a href="#negocio">Para Santalucía</a><a href="#leer">Cómo leer</a><a href="#lentes">Lentes</a><a href="#f-pre">Previsión</a><a href="#f-pro">Protección</a><a href="#f-tra">Transversal</a><a href="#f-nue">Entorno</a><a href="#matriz">Matriz</a><a href="#fuentes">Fuentes</a>
 </div></nav>
 
 <header class="band"><div class="wrap">
 <div class="head">
 <div>
 <h1>Los datos matizan el relato en 14 de las 15 lentes; lo que puede servir a Santalucía está en 12 giros concretos</h1>
-<p class="dek"><b>Para qué sirve.</b> Las 10 lentes del paso 3 traían un relato de tendencia (diapositivas 13 y 14); sumamos 2 lentes nuevas y 3 recuperadas. Contrastamos con datos públicos lo que se dice en cada una y buscamos un nicho, la microtendencia, que dé a Santalucía algo distinto que decir o hacer: el giro. Datos consultados entre el 26 de noviembre y el 10 de diciembre de 2026.</p>
+<p class="dek"><b>Para qué sirve.</b> Contrastamos con datos públicos lo que se dice de 15 tendencias (las «lentes») y buscamos en cada una un nicho, la microtendencia, que dé a Santalucía algo distinto que decir o hacer: el giro. Datos consultados entre el 26 de noviembre y el 10 de diciembre de 2026.</p>
 </div>
 <div class="figs" aria-label="Cifras clave">
 <div class="fig1"><b>15</b><span>lentes revisadas con datos</span></div>
@@ -226,14 +228,14 @@ footer li{margin-bottom:6px}
 <section id="leer" class="band"><div class="wrap">
 <h2>Cada lente se lee igual: del relato al giro en cuatro pasos</h2>
 <ol class="steps">
-<li><b>1 · Relato</b><p>«Lo que se dice»: el relato de partida de la lente y su ficha, si la tiene.</p></li>
+<li><b>1 · Relato</b><p>«Lo que se dice»: la idea que circula sobre la tendencia o, si no la hay, nuestra hipótesis de partida; y la cifra que la acompaña, si existe.</p></li>
 <li><b>2 · Datos</b><p>«Lo que dicen los datos»: cifra con la fuente al lado y veredicto.</p></li>
 <li><b>3 · Nicho</b><p>«Microtendencia»: el grupo o el dato que se mueve distinto de la media.</p></li>
-<li><b>4 · Giro</b><p>«Giro»: lo que daría a Santalucía algo distinto que decir o hacer. Exige serie temporal, fuente primaria abierta y una decisión concreta para Santalucía; si falta alguna, «sin twist verificable».</p></li>
+<li><b>4 · Giro</b><p>«Giro»: lo que daría a Santalucía algo distinto que decir o hacer. Exige serie temporal, fuente primaria abierta y una decisión concreta para Santalucía; si falta alguna, «sin giro verificable».</p></li>
 </ol>
 <p class="dek" style="margin-top:14px">Las lentes con giro cierran con lo que podría pasar hacia 2028-2030, qué nos haría equivocarnos (con un indicador a vigilar) y por qué importa a Santalucía; las que no lo tienen, con el dato que faltaría. La microtendencia, el giro y la previsión llevan su etiqueta: hecho, interpretación, previsión o especulación.</p>
 <div class="legend" aria-label="Cómo leer">
-<span><i class="sw f-pre"></i>Previsión</span><span><i class="sw f-pro"></i>Protección</span><span><i class="sw f-tra"></i>Transversal</span><span><i class="sw f-nue"></i>Nuevas y recuperadas</span>
+<span><i class="sw f-pre"></i>Previsión</span><span><i class="sw f-pro"></i>Protección</span><span><i class="sw f-tra"></i>Transversal</span><span><i class="sw f-nue"></i>Entorno</span>
 <span class="verd" style="font-weight:400"><i class="vi m"></i>Matizada: los datos corrigen parte del relato</span><span class="verd" style="font-weight:400"><i class="vi"></i>Sin datos suficientes</span><span><b class="hasdet" style="border-color:var(--ink2)">⊕ Hay detalle</b> fuentes y matices desplegables</span>
 </div>
 </div></section>
@@ -258,15 +260,14 @@ footer li{margin-bottom:6px}
 <div class="cols">
 <ul>
 <li>Documento de trabajo elaborado con fuentes públicas; no es una publicación de Santalucía.</li>
-<li>Cada cifra lleva su fuente al lado. URL, fechas de publicación y de consulta y nivel de confianza de las 123 cifras: <b>dataset_tendencias_enfoqueB_paso4.xlsx</b>.</li>
-<li>«Ficha»: dato que acompaña al relato en las diapositivas 13 y 14 del paso 3.</li>
+<li>Cada cifra lleva su fuente al lado. URL, fechas de publicación y de consulta y nivel de confianza de las 123 cifras: <b>dataset_microtendencias.xlsx</b>.</li>
 <li>«Solo buscador» o «a confirmar»: cifra vista en un buscador sin abrir la fuente; nunca es el dato principal.</li>
-<li>Los cálculos propios van marcados. Cada hallazgo pasó una revisión independiente de abogado del diablo antes de aprobarse.</li>
+<li>Los cálculos propios van marcados. Cada hallazgo pasó una revisión independiente y escéptica antes de incluirse.</li>
 </ul>
 <ul>
 <li>Hecho, interpretación y especulación van separados; la microtendencia, el giro y la previsión llevan su etiqueta. Las propuestas para Santalucía son hipótesis.</li>
-<li>Confianza en el filtro: el nivel más bajo de la etiqueta aprobada. Ninguna lente llega a «alta» en conjunto.</li>
-<li>Fuera de alcance: lentes 4 (Wellness burnout) y 5 (Synthetic care). Confianza y Asequibilidad son condiciones transversales (lentes 10 y B).</li>
+<li>Filtro de confianza: cada lente cuenta con el nivel más bajo de su etiqueta («media-baja» cuenta como baja). Ninguna lente llega a «alta» en conjunto.</li>
+<li>La numeración salta del 3 al 6: las lentes 4 (Wellness burnout) y 5 (Synthetic care) no se analizan en este documento.</li>
 </ul>
 </div>
 </div></footer>
@@ -276,14 +277,14 @@ footer li{margin-bottom:6px}
 {
 const fmt=(v,d=0)=>{const p=Math.abs(v).toFixed(d).split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.');return (v<0?'−':'')+p.join(',')};
 const S=(t)=>`<span class="src">${t}</span>`;
-const FAM={pre:['Previsión','var(--pre)'],pro:['Protección','var(--pro)'],tra:['Transversal','var(--tra)'],nue:['Nueva','var(--nue)'],rec:['Recuperada','var(--nue)']};
+const FAM={pre:['Previsión','var(--pre)'],pro:['Protección','var(--pro)'],tra:['Transversal','var(--tra)'],nue:['Entorno','var(--nue)'],rec:['Entorno','var(--nue)']};
 const VERD={m:'<i class="vi m" aria-hidden="true"></i>Matizada',s:'<i class="vi" aria-hidden="true"></i>Sin datos suficientes'};
 
 const L=[
 {id:'l1',n:'1',nm:'Longevity planning',fam:'pre',v:'m',cf:'media',cfl:'alta en el tiempo de espera; media en la transferencia',
 card:'El hueco no es el ahorro, es la espera: 293 días de media de la solicitud a la resolución.',
 claim:'El hueco no es el ahorro, es la espera: 293 días de media de la solicitud a la resolución de dependencia',
-dice:'«La jubilación depende más del ahorro propio y el cuidado se desplaza al domicilio». Ficha: 54 % de cuentas de planes de empleo sin aportaciones (OCDE), a confirmar.',
+dice:'«La jubilación depende más del ahorro propio y el cuidado se desplaza al domicilio». Cifra que se cita: 54 % de cuentas de planes de empleo sin aportaciones (OCDE), a confirmar.',
 datos:`El cuidado va a casa con dinero público: 93 % del aumento del gasto a domicilio ${S('Eurostat, 2014-2024, cálculo propio')}.`,
 micro:`Teleasistencia +21,8 % y ayuda a domicilio +13,6 % en el año a junio; transferencia estatal por persona: ≈151 → ≈295 €/mes (jun.-sept.) ${S('Ministerio de Derechos Sociales, 2026')}.`,
 giro:`El cuello de botella es el tiempo: 293 días hasta resolver → «puente de dependencia» ${S('Ministerio, sept. 2026')}.`,giroK:'Interpretación e hipótesis',
@@ -291,13 +292,13 @@ hacia:`Objetivo: espera cero en 2028 ${S('Ministerio')} o 20 años hasta la plen
 error:'Que el plazo baje a 3 meses en todas las comunidades.',ind:'tiempo medio de tramitación (SAAD, trimestral).',
 importa:'«Puente de dependencia» mientras se espera; la reforma (máx. 3 meses) puede estrecharlo (hipótesis).',
 chart:{t:'hbar',title:'Días de media de la solicitud a la resolución, sept. 2026',unit:'días',rows:[['Región de Murcia',529],['Asturias',413],['Andalucía',402],['España (media)',293,1],['Castilla y León',120],['Aragón',109],['Ceuta',75]],note:'Los tres territorios más lentos y los tres más rápidos que cita el Ministerio.',src:'Ministerio de Derechos Sociales, Panel del SAAD, 3.er trimestre de 2026'},
-det:[`Domicilio y centros de día +72 % frente a internamiento +38 % en gasto de cuidados de larga duración, 2014-2024 ${S('Eurostat, cuentas de salud')}.`,`Pago de los hogares a domicilio: 285 → 426 M€, pero su peso baja del 15 % al 11 % ${S('Eurostat')}.`,`Detallamos ambos: 341 días a dic. 2025 ${S('Observatorio de la Dependencia')} y 293 a sept. 2026 ${S('Ministerio')}; −48 días en 2026.`,`148.907 personas con derecho esperan su prestación (8,3 %); con plan aprobado y sin prestación efectiva, 24.113 → 41.580 ${S('Observatorio, dic. 2025, una sola fuente')}.`,`Peso del bolsillo, perímetros distintos: hogares 13,0 % del gasto sanitario en cuidados de larga duración ${S('Eurostat, 2024')}; copago 20 % del coste del sistema ${S('Observatorio, 2025')}.`,'La reforma de 2026 baja el plazo legal a 3 meses (vista en notas del Ministerio, no en el BOE).','El 54 % de la OCDE solo se ha visto en prensa; los datos de aportaciones se trabajan en la lente A.'],
+det:[`Domicilio y centros de día +72 % frente a internamiento +38 % en gasto de cuidados de larga duración, 2014-2024 ${S('Eurostat, cuentas de salud')}.`,`Pago de los hogares a domicilio: 285 → 426 M€, pero su peso baja del 15 % al 11 % ${S('Eurostat')}.`,`Detallamos ambos: 341 días a dic. 2025 ${S('Observatorio de la Dependencia')} y 293 a sept. 2026 ${S('Ministerio')}; −48 días en 2026.`,`148.907 personas con derecho esperan su prestación (8,3 %); con plan aprobado y sin prestación efectiva, 24.113 → 41.580 ${S('Observatorio, dic. 2025, una sola fuente')}.`,`Peso del bolsillo, perímetros distintos: hogares 13,0 % del gasto sanitario en cuidados de larga duración ${S('Eurostat, 2024')}; copago 20 % del coste del sistema ${S('Observatorio, 2025')}.`,'La reforma de 2026 baja el plazo legal a 3 meses (vista en notas del Ministerio, no en el BOE).','El 54 % de la OCDE solo se ha visto en prensa; los datos de aportaciones se trabajan en la lente Ciclo y disciplina del capital.'],
 links:[['Ministerio, Panel del SAAD 3T 2026','https://www.dsca.gob.es/es/comunicacion/notas-prensa/gobiernos-autonomicos-recibieron-mas-700-millones-euros-adicionales'],['Observatorio de la Dependencia, XXVI Dictamen','https://blogs.uned.es/catedraunedfuenlabrada/wp-content/uploads/sites/313/2026/07/XXVI-DICTAMEN-OBSERVATORIO-DE-LA-DEPENDENCIA.pdf'],['Eurostat, cuentas de salud (hlth_sha11_hc)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hc?geo=ES&geo=EU27_2020&icha11_hc=HC3&icha11_hc=HC31&icha11_hc=HC34&unit=MIO_EUR&sinceTimePeriod=2014']]},
 
 {id:'l2',n:'2',nm:'Agentic workforce',fam:'pre',v:'m',cf:'media',cfl:'media',short:1,
-card:'Sin twist verificable: el pluriempleo apenas gana peso (2,2 % → 2,6 % de los ocupados).',
-claim:'Sin twist verificable: el pluriempleo apenas gana peso (del 2,2 % al 2,6 % de los ocupados, 2014-2025)',
-dice:'«Los puestos pasan a supervisar agentes y las rentas se diversifican». Ficha: 30 % de puestos supervisará agentes en 2029 (IDC), previsión no verificable.',
+card:'Sin giro verificable: el pluriempleo apenas gana peso (2,2 % → 2,6 % de los ocupados).',
+claim:'Sin giro verificable: el pluriempleo apenas gana peso (del 2,2 % al 2,6 % de los ocupados, 2014-2025)',
+dice:'«Los puestos pasan a supervisar agentes y las rentas se diversifican». Cifra que se cita: 30 % de los puestos junior y medios supervisará agentes en 2029 (IDC), previsión no verificable.',
 datos:`El segundo empleo sube un 51 % desde 2014 (577.800 personas en 2025), pero solo del 2,2 % al 2,6 % de los ocupados ${S('Eurostat, EPA')}. El 33,6 % de las empresas de 10 o más empleados usa IA ${S('INE, 1T 2026')}.`,
 notw:'Ningún dato publicado une la IA con puestos que supervisan agentes ni con rentas más diversas.',
 falta:'Uso de IA por puesto de trabajo; serie de pluriempleo del registro de la Seguridad Social.',
@@ -307,13 +308,13 @@ links:[['Eurostat, segundo empleo (lfsa_e2ged)','https://ec.europa.eu/eurostat/a
 {id:'l3',n:'3',nm:'Living benefits',fam:'pre',v:'m',cf:'media',cfl:'alta en la serie; media en los desgloses',
 card:'Decesos no pierde al hogar tradicional (42,6 %): pierde a las familias con hijos (27,4 % → 21,9 %).',
 claim:'Decesos no pierde al hogar tradicional (42,6 %): pierde a las familias con hijos menores de 16, del 27,4 % al 21,9 %',
-dice:'«El cliente descuenta las promesas a largo plazo». Ficha: 25 % de menores de 40 descarta Vida sin beneficios inmediatos (Capgemini-LIMRA), no verificado.',
+dice:'«El cliente descuenta las promesas a largo plazo». Cifra que se cita: 25 % de menores de 40 descarta Vida sin beneficios inmediatos (Capgemini-LIMRA), no verificado.',
 datos:`Hogares que pagan decesos: 40,5 % → 38,4 % (2021-2025); con sustentador español, 43,3 % → 42,6 % ${S('INE, EPF, cálculo propio')}.`,
 micro:`Crecen los hogares de nuevos residentes (8 % → 12 %), que lo pagan mucho menos (~14 %) ${S('INE, EPF, cálculo propio')}.`,
 giro:'El hogar tradicional sigue fiel; la erosión está en dos nichos: familias jóvenes con hijos y nuevos residentes.',giroK:'Interpretación',
 hacia:'Si los nuevos residentes siguen ganando peso, la media seguirá bajando aunque el hogar tradicional no cambie.',haciaK:'Especulación',
 error:'Que caiga también en hogares sin hijos con sustentador español.',ind:'decesos por nacionalidad y tipo de hogar (EPF, anual).',
-importa:'Su núcleo: servicios en vida para familias jóvenes y oferta para nuevos residentes (hipótesis).',
+importa:'En decesos: servicios en vida para familias jóvenes y oferta para nuevos residentes (hipótesis).',
 chart:{t:'db',title:'Hogares que pagan un seguro de decesos, % (2021 → 2025)',dom:[10,50],a:'2021',b:'2025',rows:[['Todos los hogares',40.5,38.4],['Sustentador español',43.3,42.6],['Familias con hijos menores de 16, sustentador español',27.4,21.9,1],['Sustentador extranjero',15.8,13.9]],note:'Eje desde el 10 %. Margen aproximado de ±2 puntos por grupo; cambio en la encuesta en 2024.',src:'INE, microdatos de la Encuesta de Presupuestos Familiares, ponderados (cálculo propio)'},
 det:[`Serie publicada: hogares con gasto en seguro de enterramiento, 41,12 % (2016) → 37,82 % (2025) ${S('INE, tabla 73827')}; con microdatos ponderados (cálculo propio), 38,4 % en 2025.`,`Detallamos ambos: personas aseguradas ~21,3 M (2016) → 22,27 M (2024) → 21,80 M (2025), 44,4 % ${S('UNESPA')}; las dos fuentes solo coinciden en la bajada desde 2022.`,`Gasto medio del hogar que paga: 321,77 → 392,41 € (+22 % nominal, −4 % real) ${S('INE; real con IPC, cálculo propio')}.`,'Las tablas por tipo de hogar de UNESPA son la EPF sin ponderar; aquí se usa el cálculo ponderado.'],
 links:[['INE, EPF (tabla 73827)','https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/73827'],['UNESPA, el seguro de decesos 2025','https://www.unespa.es/main-files/uploads/2026/10/2026-10-NdP-El-seguro-de-decesos-Datos-2025-FINAL.pdf']]},
@@ -321,7 +322,7 @@ links:[['INE, EPF (tabla 73827)','https://servicios.ine.es/wstempus/js/ES/DATOS_
 {id:'l6',n:'6',nm:'Protection gap',fam:'pro',v:'m',cf:'media',cfl:'media',
 card:'Las inundaciones de 2024, año de la DANA, costaron al CCS 4.955 M€: 6,4 veces su máximo desde 1987.',
 claim:'El CCS pagó 4.955 M€ por inundaciones en 2024, año de la DANA: 6,4 veces el máximo previo desde 1987',
-dice:'«El clima entra en la rutina del seguro». Ficha: 60 % de pérdidas sin asegurar, sin fuente.',
+dice:'«El clima entra en la rutina del seguro». Cifra que se cita: 60 % de las pérdidas por catástrofes hasta junio de 2026 sin asegurar, sin fuente.',
 datos:`Ya es rutina: el CCS cubre la inundación con recargo en pólizas de daños y automóvil ${S('CCS')}.`,
 micro:`Picos sobre una base que crece: mediana anual de 130 a 280 M€; expedientes, de ~9.500 a 40.300 al año ${S('CCS, 1987-2023, cálculo propio')}.`,
 giro:`En la DANA los coches fueron el 63 % de los expedientes, pero solo el 24 % del dinero ${S('CCS, a 31-12-2025')}.`,giroK:'Hecho e interpretación',
@@ -335,7 +336,7 @@ links:[['CCS, estadística de riesgos extraordinarios (Excel)','https://www.cons
 {id:'l7',n:'7',nm:'Predict & prevent',fam:'pro',v:'m',cf:'media',cfl:'alta en recuentos; media en la magnitud de la tasa',
 card:'Las caídas ya causan 2,4 veces las muertes de tráfico; el 86 %, de 65 años o más.',
 claim:'Las caídas ya causan 2,4 veces las muertes de tráfico: 4.450 en 2024',
-dice:'«El seguro pasa del producto al sistema». Ficha: 95 % cree que sus riesgos se pueden prevenir; no localizado.',
+dice:'«El seguro pasa del producto al sistema». Cifra que se cita: 95 % cree que sus riesgos se pueden prevenir al menos en parte; no localizado.',
 datos:`Las muertes por caídas casi se triplicaron desde 2000; las de tráfico, estancadas desde 2013 ${S('INE')}.`,
 micro:`El 86 % tiene 65 años o más; la tasa ajustada por edad sube un 38 % (2012-2023) ${S('INE; Eurostat')}.`,
 giro:`Las caídas son ya la primera causa externa de muerte; no consta dónde ocurren ${S('INE, 2024')}.`,giroK:'Hecho',
@@ -349,9 +350,9 @@ links:[['INE, defunciones según la causa de muerte (tabla 9936)','https://servi
 {id:'l8',n:'8',nm:'Zero-day era',fam:'pro',v:'m',cf:'media',cfl:'alta en cifras; media en la comparación',
 card:'La estafa informática es el 88 % del ciberdelito: 5,8 veces los robos en casa.',
 claim:'La estafa informática es el 88 % del ciberdelito: 430.493 casos en 2025, 5,8 veces los robos en domicilios',
-dice:'«El riesgo digital se vuelve sistémico». La ficha no da dato.',
+dice:'«El riesgo digital se vuelve sistémico».',
 datos:`Seis veces las de 2016, aunque casi estables desde 2023; el robo con fuerza en domicilios baja un 8,3 % ${S('Interior, 2025 provisional')}.`,
-micro:`El fraude online es ≈4 de cada 10 incidentes gestionados por INCIBE (45.445; +19 %) ${S('INCIBE, 2025')}.`,
+micro:`El fraude por internet es ≈4 de cada 10 incidentes gestionados por INCIBE (45.445; +19 %) ${S('INCIBE, 2025')}.`,
 giro:'El riesgo digital más frecuente no es el ataque masivo sino la estafa individual, mientras baja el robo en casa.',giroK:'Interpretación',
 hacia:'Si la estafa se mantiene y el robo sigue bajando, el riesgo digital del hogar pesará más que el físico.',haciaK:'Especulación',
 error:'Que las estafas informáticas caigan en 2026.',ind:'estafas informáticas del Balance de Criminalidad (trimestral).',
@@ -363,7 +364,7 @@ links:[['Interior, Balance de Criminalidad 4T 2025','https://estadisticasdecrimi
 {id:'l9',n:'9',nm:'AI liability',fam:'pro',v:'s',cf:'baja',cfl:'baja',short:1,
 card:'Sin datos suficientes: no hay series públicas de siniestros ni primas por IA.',
 claim:'Sin datos suficientes: no hay series públicas de siniestros ni de primas por IA',
-dice:'«La IA pasa a ser un riesgo asegurable». La ficha no da dato.',
+dice:'«La IA pasa a ser un riesgo asegurable».',
 datos:`El monitor de la OCDE cuenta incidentes de IA publicados en medios, no siniestros ${S('OECD.AI')}.`,
 notw:'En España y la UE no hay datos públicos de siniestralidad ni de primas de responsabilidad por IA.',
 falta:'Siniestros y primas de responsabilidad civil ligados a la IA.',
@@ -373,7 +374,7 @@ links:[['OECD.AI, monitor de incidentes','https://oecd.ai']]},
 {id:'l10',n:'10',nm:'Trusted autonomy',fam:'tra',v:'m',cf:'baja',cfl:'media-baja',
 card:'No saber usarla frena la IA el doble que en la UE (27,5 % frente a 13,8 %); la privacidad, poco (6,4 %).',
 claim:'Entre quienes no usan IA, la privacidad pesa poco (6,4 %) y no saber usarla, el doble que en la UE (27,5 %)',
-dice:'«La IA opera bajo control». La ficha no da dato.',
+dice:'«La IA opera bajo control».',
 datos:`Entre internautas que no usan IA generativa, la privacidad es el motivo principal de muy pocos ${S('Eurostat, 2025')}.`,
 micro:`En la empresa sí pesa la confianza: entre las que se plantean la IA y no la usan, 54 % cita privacidad y 51 % claridad legal ${S('Eurostat, 2025, cálculo propio')}.`,
 giro:'Para el particular, más que la confianza, frena no saber usarla.',giroK:'Interpretación',
@@ -387,7 +388,7 @@ links:[['Eurostat, motivos para no usar IA (isoc_ai_iaiuxr)','https://ec.europa.
 {id:'l11',n:'11',nm:'Tokenomics',fam:'tra',v:'m',cf:'baja',cfl:'media-baja',
 card:'El coste de un mismo rendimiento de IA cae unas 13 veces al año, pero el ahorro exige cambiar de modelo.',
 claim:'El coste de un mismo rendimiento de IA cae unas 13 veces al año desde 2023, pero el ahorro exige cambiar de modelo',
-dice:'«La IA se gestiona por coste y por retorno». La ficha no da dato.',
+dice:'«La IA se gestiona por coste y por retorno».',
 datos:`Entre empresas que se plantean la IA y no la usan, el coste ya es el quinto freno: 47 %, frente al 62-67 % de 2021-2023 ${S('Eurostat, cálculo propio')}.`,
 micro:`Cae 75 veces al año cuando el nivel es nuevo y solo 4,7 dos años después ${S('Epoch AI, 2026')}.`,
 giro:`El ahorro exige cambiar de modelo; las aseguradoras dependen de terceros y a algunas les cuesta prever la factura ${S('EIOPA, cualitativo')}.`,giroK:'Interpretación',
@@ -399,20 +400,20 @@ det:[`Coste como freno: 62 % (2021), 67 % (2023), 47 % (2024 y 2025) ${S('Eur
 links:[['Epoch AI, The plunging price of thought (2026)','https://epoch.ai/publications/the-plunging-price-of-thought'],['Eurostat, IA en empresas (isoc_eb_ai)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=ES&geo=EU27_2020&unit=PC_ENT&size_emp=GE10']]},
 
 {id:'l12',n:'12',nm:'Agentic commerce',fam:'tra',v:'m',cf:'baja',cfl:'baja',
-card:'Quien contrata o renueva seguros online no es el más joven: 16,2 % de 35-44 frente a 6,8 % de 16-24.',
+card:'Quien contrata o renueva seguros por internet no es el más joven: 16,2 % de 35-44 frente a 6,8 % de 16-24.',
 claim:'Quien contrata o renueva seguros por internet no es el más joven: 16,2 % de los de 35-44 frente al 6,8 % de los de 16-24',
-dice:'«El asistente de IA media la compra». Ficha: 51 % usaría IA para comparar seguros de Vida; sin fuente.',
+dice:'«El asistente de IA media la compra». Cifra que se cita: 51 % usaría IA para comparar seguros de Vida; sin fuente.',
 datos:`El 38 % de 16 a 74 años usó IA generativa, pero la encuesta mide crear contenido, no comparar ni comprar ${S('Eurostat, 2025')}.`,
-micro:`Los de 65 a 74 duplicaron la contratación online desde 2022 (4,1 % → 8,2 %), aunque apenas usan IA ${S('Eurostat')}.`,
+micro:`Los de 65 a 74 duplicaron la contratación por internet desde 2022 (4,1 % → 8,2 %), aunque apenas usan IA ${S('Eurostat')}.`,
 giro:'Solo los de 25 a 44 superan la media en las dos cosas: ahí podría empezar el asistente.',giroK:'Interpretación',
 hacia:'Si ese grupo compara con asistentes, el producto que una IA no pueda leer quedará fuera.',haciaK:'Especulación',
-error:'El frenazo de 2025 (35-44: 19,7 % → 16,2 %) si continúa.',ind:'compra online de pólizas por edad (Eurostat, anual).',
+error:'El frenazo de 2025 (35-44: 19,7 % → 16,2 %) si continúa.',ind:'compra de pólizas por internet por edad (Eurostat, anual).',
 importa:'Empezar por 25-44: productos comparables y legibles para asistentes de IA (hipótesis).',
 chart:{t:'sm',title:'Por edad, 2025: % que usó IA generativa y % que contrató o renovó un seguro por internet (últimos 3 meses)',labels:['16-24','25-34','35-44','45-54','55-64','65-74'],p:[['Usó IA generativa',[75.6,57.5,43.7,32.7,19.3,7.3],[1,2]],['Contrató o renovó un seguro',[6.8,15.6,16.2,14.1,12.3,8.2],[1,2]]],unit:'%',d:1,note:'Resaltados: 25-34 y 35-44, los únicos por encima de la media en las dos cosas (IA 38 %; seguro 12,6 %).',src:'Eurostat, isoc_ai_iaiu e isoc_ec_ifi20'},
-det:['Una sola encuesta oficial (TIC-H): confianza baja por la regla de las dos fuentes.','«Seguro» incluye renovar y pólizas en paquete, como el seguro de viaje con el billete.','Total que contrató o renovó por internet: 13,36 % (2024) → 12,58 % (2025).'],
+det:['Una sola encuesta oficial (uso de TIC en los hogares): confianza baja porque no hay segunda fuente.','«Seguro» incluye renovar y pólizas en paquete, como el seguro de viaje con el billete.','Total que contrató o renovó por internet: 13,36 % (2024) → 12,58 % (2025).'],
 links:[['Eurostat, uso de IA generativa (isoc_ai_iaiu)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ai_iaiu?geo=ES&geo=EU27_2020&unit=PC_IND'],['Eurostat, compras por internet (isoc_ec_ifi20)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ifi20?geo=ES&geo=EU27_2020&unit=PC_IND']]},
 
-{id:'la',n:'A',nm:'Ciclo y disciplina del capital',fam:'nue',v:'m',cf:'media',cfl:'media-alta',
+{id:'la',n:'',nm:'Ciclo y disciplina del capital',fam:'nue',v:'m',cf:'media',cfl:'media-alta',
 card:'Cae el envase, no el ahorro: a fondos va 5,7 veces lo que va a vida y pensiones.',
 claim:'Cae el envase, no el ahorro: 52.899 M€ a fondos en 2025, 5,7 veces lo que fue a vida y pensiones',
 dice:'Hipótesis de partida: «las aportaciones voluntarias están en mínimos históricos».',
@@ -426,7 +427,7 @@ chart:{t:'col',title:'Adquisición neta de activos financieros de los hogares, M
 det:[`Detallamos ambos: solvencia agregada 237 % frente a 253 % del EEE; en mediana, 244 % frente a 226 % ${S('EIOPA, 2025')}.`,`Detallamos ambos: aportaciones según la OCDE +9 / +10,9 / +3,3 % (2023-2025) con provisiones internas; solo fondos +3,4 / +8,6 / +2,3 % ${S('OCDE')}.`,'Liquidez 2024: 97 M€ (DGSFP) o 138 M€ (estimación de Inverco).','La cara de las aseguradoras no muestra ruptura de ciclo: solvencia estable cerca del 237 % en diez años.'],
 links:[['Inverco, Informe anual 2025','https://www.inverco.es/wp-content/uploads/2025/09/INFORME-ANUAL-2025-def.pdf'],['BCE, cuentas sectoriales (QSA)','https://data-api.ecb.europa.eu/service/data/QSA/Q.N.ES.W0.S1M.S1.N.A.F.F52._Z._Z.XDC._T.S.V.N._T'],['UNESPA, seguro de vida sept. 2026','https://www.unespa.es/notasdeprensa/evolucion-seguro-vida-septiembre-2026/']]},
 
-{id:'lb',n:'B',nm:'Tendencias de consumo (monitor)',fam:'nue',v:'m',cf:'baja',cfl:'media-baja',
+{id:'lb',n:'',nm:'Tendencias de consumo',fam:'nue',v:'m',cf:'baja',cfl:'media-baja',
 card:'El consumo real cae un 3 %, pero seguros y servicios financieros crecen más de un 9 % real.',
 claim:'El consumo real cae un 3,0 %, pero seguros y servicios financieros crecen entre un 9,1 % y un 9,6 % real en noviembre',
 dice:'Hipótesis de partida: con el consumo a la baja, el hogar recorta gasto.',
@@ -440,31 +441,31 @@ chart:{t:'col',title:'«Seguros y servicios financieros»: consumo real, variaci
 det:[`Detallamos ambos: BBVA −3,0 % real (27 nov.) e INE consumo privado +3,1 % (3T 2026).`,'«Real»: deflactado con el IPC por categoría (Funcas, 2023).',`Precio del seguro de salud: índice 202,2 en España frente a 143,7 en la zona euro (2015 = 100) ${S('Eurostat')}.`,'El monitor de CaixaBank (segunda fuente) no tiene categoría de seguros y su última entrega es de septiembre de 2026.'],
 links:[['BBVA Research, monitor 3 dic. 2026','https://www.bbvaresearch.com/wp-content/uploads/2026/12/bbva-2.pdf'],['Eurostat, IPCA (prc_hicp_minr)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=ES&geo=EA&unit=RCH_A&coicop18=CP121'],['CaixaBank Research, monitor de consumo','https://www.caixabankresearch.com/es/publications/monitor-consumo']]},
 
-{id:'lcb',n:'',nm:'Ciclo blando',fam:'rec',v:'m',cf:'media',cfl:'media',
+{id:'lcb',n:'',nm:'Ciclo blando',fam:'nue',v:'m',cf:'media',cfl:'media',
 card:'En España el ciclo blando es selectivo: el coche se modera (+4,5 %), la salud sigue alta (+8,9 %).',
 claim:'En España el ciclo blando es selectivo: el coche se modera (+4,5 %), la salud sigue alta (+8,9 %)',
-dice:'Contexto 2027 de la ficha: ciclo blando, precios y apetito de suscripción a la baja.',
+dice:'En 2027, ciclo blando: precios a la baja y más competencia por suscribir.',
 datos:`El seguro del coche pasa de +8,8 % a +4,5 % (junio de 2026) ${S('Eurostat e INE')}; primas reales de coche −0,9 % en 2027 en la Europa avanzada ${S('Swiss Re, previsión')}.`,
 micro:`Decesos y accidentes acelera: de +6,0 % en 2025 a +6,6 % ${S('INE, oct. 2026')}.`,
-giro:'El bajo encaje con Santalucía se sostiene para decesos, vida y salud; hogar es la incógnita.',giroK:'Interpretación',
+giro:'Para Santalucía, el ciclo blando apenas llega a decesos, vida y salud; hogar es la incógnita.',giroK:'Interpretación',
 hacia:`No vida crecería solo +1,1 % real en 2027 y la salud privada seguiría al alza (+2,3 %) ${S('Swiss Re, Europa avanzada')}.`,haciaK:'Previsión',
 error:'Que hogar se abarate mientras su siniestralidad sube.',ind:'prima media de hogar (ICEA) y ratio combinado del ramo.',
-importa:'No reservar respuesta al ciclo blando en el núcleo; vigilar hogar (hipótesis).',
+importa:'No preparar respuesta al ciclo blando en decesos, vida y salud; vigilar hogar (hipótesis).',
 chart:{t:'pair',title:'Precio de los seguros, variación interanual, octubre de 2026 (%)',a:'España',b:'Zona euro',rows:[['Seguro del coche',4.5,3.4],['Seguro de salud',8.9,4.6],['Decesos y accidentes',6.6,1.9],['Inflación general (IPCA)',4.9,4.0]],d:1,unit:'%',note:'«Decesos y accidentes» es el nombre del INE; Eurostat lo llama «Life and accident insurance». Con el avance de noviembre (4,1 %), el coche quedaría por encima de la inflación si mantiene su +4,5 %.',src:'Eurostat (IPCA) e INE (IPC)'},
 det:['Seguro de hogar: sin índice de precios desde diciembre de 2021; según prensa, primas aún al alza (a confirmar).','Swiss Re no publica cifras de España; su perímetro es la Europa avanzada.',`Ratio combinado no vida de España 93,6 % en 2025, fuera del texto por su perímetro (neto, con reaseguro aceptado y salud) ${S('EIOPA, cálculo propio')}.`],
 links:[['Swiss Re Institute, sigma Europa (jul. 2026)','https://www.swissre.com/dam/jcr:7c2c92d2-8d17-43fc-aac1-e3f1111276dc/2026-07-sri-world-insurance-sigma-europe-en.pdf'],['INE, IPC seguro de vehículo personal (serie IPC292166)','https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC292166']]},
 
-{id:'lgeo',n:'',nm:'Geopolítica y soberanía',fam:'rec',v:'m',cf:'media',cfl:'media',short:1,
-card:'Sin twist verificable: con datos hasta 2024, el rearme aún no recorta el gasto en vejez.',
-claim:'Sin twist verificable: con datos hasta 2024, el rearme aún no recorta el gasto en vejez (10,4 % del PIB)',
-dice:'Definición propia: cómo la fragmentación geopolítica y la autonomía europea cambian el contexto fiscal y financiero de Santalucía.',
+{id:'lgeo',n:'',nm:'Geopolítica y soberanía',fam:'nue',v:'m',cf:'media',cfl:'media',short:1,
+card:'Sin giro verificable: con datos hasta 2024, el rearme aún no recorta el gasto en vejez.',
+claim:'Sin giro verificable: con datos hasta 2024, el rearme aún no recorta el gasto en vejez (10,4 % del PIB)',
+dice:'Hipótesis de partida: la fragmentación geopolítica y la autonomía europea (defensa, energía, ahorro) cambian el contexto fiscal y financiero de Santalucía.',
 datos:`Según la OTAN, España habría llegado al 2 % del PIB en defensa en 2025 ${S('BBVA Research')}; con el criterio de Eurostat, 0,9 % en 2024, frente al 10,4 % en vejez ${S('Eurostat')}.`,
-notw:'Los caminos hacia Santalucía pasan por otras lentes (A, Ciclo blando, 8 y B); «cañones o mantequilla» es hoy especulación.',
+notw:'Los caminos hacia Santalucía pasan por otras lentes (Ciclo y disciplina del capital, Ciclo blando, Zero-day era y Tendencias de consumo); que más gasto en defensa recorte el gasto en vejez («cañones o mantequilla») es hoy especulación.',
 falta:'Un recorte medible del gasto en vejez o dependencia ligado a defensa, o la adscripción automática a planes en España.',
 det:[`Acuerdos del Consejo de Ministros en defensa: ~4.750 M€ al año en 2025 frente a 730 M€ de media en 2013-2024 ${S('BBVA Research')}.`,`Gasto en vejez: 7,4 % del PIB en 2010 → 10,4 % en 2024 (provisional) ${S('Eurostat')}.`],
 links:[['Eurostat, gasto público por función (gov_10a_exp)','https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?unit=PC_GDP&sector=S13&na_item=TE&cofog99=GF02&cofog99=GF1002&geo=ES&geo=EU27_2020'],['BBVA Research, gasto en defensa (2026)','https://www.bbvaresearch.com/publicaciones/espana-asi-esta-cambiando-el-gasto-en-defensa/']]},
 
-{id:'lft',n:'',nm:'Frontera tecnológica',fam:'rec',v:'m',cf:'baja',cfl:'baja',
+{id:'lft',n:'',nm:'Frontera tecnológica',fam:'nue',v:'m',cf:'baja',cfl:'baja',
 card:'El riesgo cercano de los GLP-1 es de información: el 72 % no lo declara ante la pregunta estándar.',
 claim:'El riesgo cercano de los GLP-1 es de información: en EE. UU. y R. U., el 72 % de los usuarios no lo declara ante la pregunta estándar',
 dice:`Biotecnología y mortalidad: los GLP-1 podrían bajar la mortalidad hasta un 6,4 % en EE. UU. en 2045 ${S('Swiss Re')}.`,
@@ -483,7 +484,7 @@ const MX=[
 ['CC','Sabemos que lo sabemos','Los datos confirman lo que el sector ya cuenta.',[['l6','El CCS pagó 4.955 M€ por inundación en 2024: 6,4 veces el máximo previo.'],['lcb','El precio del seguro del coche se modera: de +8,8 % a +4,5 %.'],['l8','La estafa informática es el 88 % del ciberdelito: 430.493 casos (2025, prov.).']]],
 ['CD','Sabemos que no lo sabemos','Preguntas abiertas sin dato público.',[['l9','No hay series públicas de siniestros ni primas de responsabilidad por IA.'],['lcb','Hogar: sin índice de precios desde 2021; ¿se ablanda o sigue subiendo?'],['l1','¿Acortará la reforma (máx. 3 meses) los 293 días de espera de dependencia?']]],
 ['DC','No sabemos que lo sabemos','El dato existe, pero la conversación no lo usa.',[['l7','Las muertes por caídas ya son 2,4 veces las de tráfico (86 %, mayores).'],['l3','La erosión de decesos está en familias con hijos y nuevos residentes.'],['la','Cae el envase, no el ahorro: fondos ×5,7 frente a vida y pensiones.']]],
-['DD','No sabemos que no lo sabemos','Señales débiles: pistas que vigilar, no conclusiones.',[['l12','Contratación online de seguros frena en 2025 (35-44: de 19,7 % a 16,2 %).'],['lft','Obesidad declarada sube al 17,2 % en 2025 (solo buscador, a confirmar).'],['la','Rescates de planes por liquidez: de 97 a 1.291 M€ en 2025, sin causa.']]]
+['DD','No sabemos que no lo sabemos','Señales débiles: pistas que vigilar, no conclusiones.',[['l12','La contratación de seguros por internet frena en 2025 (35-44: de 19,7 % a 16,2 %).'],['lft','Obesidad declarada sube al 17,2 % en 2025 (solo buscador, a confirmar).'],['la','Rescates de planes por liquidez: de 97 a 1.291 M€ en 2025, sin causa.']]]
 ];
 
 const byId=Object.fromEntries(L.map(l=>[l.id,l]));
@@ -506,7 +507,7 @@ const NEG=[
 ['Hogar',[
  [['l8'],'88 %','del ciberdelito registrado es estafa informática: 430.493 casos en 2025; no distingue particulares de empresas','Interior, 2025 provisional','Pasar de la asistencia digital a indemnizar estafa y suplantación, a contrastar con condicionados'],
  [['l6'],'4.955 M€','pagó el CCS por inundaciones en 2024, año de la DANA: 6,4 veces su máximo previo desde 1987, en euros de 2025','CCS','Acompañar al cliente ante el CCS en los picos y vigilar el clima ordinario que paga su póliza'],
- [['lcb'],'Incógnita','el precio del seguro de hogar no tiene índice oficial desde diciembre de 2021','Eurostat, IPCA; INE, IPC','No reservar respuesta al ciclo blando en el núcleo; vigilar la prima media de hogar y el ratio combinado del ramo']]],
+ [['lcb'],'Incógnita','el precio del seguro de hogar no tiene índice oficial desde diciembre de 2021','Eurostat, IPCA; INE, IPC','No preparar respuesta al ciclo blando en decesos, vida y salud; vigilar la prima media de hogar y el ratio combinado del ramo']]],
 ['Canal y tecnología',[
  [['l10'],'27,5 %','de los internautas que no usan IA generativa da como motivo principal no saber usarla; UE, 13,8 %','Eurostat, 2025','Entrada asistida por personas (agentes, red comercial, teléfono) más que mensajes de seguridad'],
  [['l12'],'25-44 años','los dos únicos tramos de edad (25-34 y 35-44) por encima de la media en contratar o renovar seguros por internet y en usar IA generativa','Eurostat, 2025','Empezar por ahí: productos comparables y legibles para asistentes de IA'],
@@ -517,17 +518,17 @@ document.getElementById('neg').innerHTML=`<div class="neg-h" aria-hidden="true">
 
 /* matriz */
 const mx=document.getElementById('mx');
-const q=(m,i)=>`<div class="q ${m[0]==='DD'?'dd':''}" style="--o:${i}"><h4>${m[0]} · ${m[1]}</h4><p class="qd">${m[2]}</p><ul>${m[3].map(([id,t])=>{const l=byId[id];return `<li><a href="#${id}" data-go="${id}"><span class="tag f-${l.fam}">${l.n?l.n:l.nm}</span><span>${t}${m[0]==='DD'?' <span class="weak">señal débil, no conclusión</span>':''}</span></a></li>`}).join('')}</ul></div>`;
+const q=(m,i)=>`<div class="q ${m[0]==='DD'?'dd':''}" style="--o:${i}"><h4>${m[1]}</h4><p class="qd">${m[2]}</p><ul>${m[3].map(([id,t])=>{const l=byId[id];return `<li><a href="#${id}" data-go="${id}"><span class="tag f-${l.fam}">${l.n?l.n:l.nm}</span><span>${t}${m[0]==='DD'?' <span class="weak">señal débil, no conclusión</span>':''}</span></a></li>`}).join('')}</ul></div>`;
 mx.innerHTML=`<span></span><span class="ax axc">Lo sabemos</span><span class="ax axc">No lo sabemos</span><span class="ax axr">Somos conscientes</span>${q(MX[0],1)}${q(MX[1],2)}<span class="ax axr">No somos conscientes</span>${q(MX[2],3)}${q(MX[3],4)}`;
 
 /* filtros y tarjetas */
-const groups=[['fam','Familia',[['pre','Previsión'],['pro','Protección'],['tra','Transversal'],['nue','Nuevas'],['rec','Recuperadas']]],['v','Veredicto',[['m',VERD.m],['s',VERD.s]]],['cf','Confianza',[['alta','Alta'],['media','Media'],['baja','Baja']]]];
+const groups=[['fam','Familia',[['pre','Previsión'],['pro','Protección'],['tra','Transversal'],['nue','Entorno']]],['v','Veredicto',[['m',VERD.m],['s',VERD.s]]],['cf','Confianza',[['alta','Alta'],['media','Media'],['baja','Baja']]]];
 const sel={fam:new Set(),v:new Set(),cf:new Set()};
 const fk=(l,k)=>k==='fam'?l.fam:l[k];
 document.getElementById('filters').innerHTML=groups.map(([k,t,opts])=>`<div class="fg" role="group" aria-label="${t}"><span>${t}</span>${opts.map(([v,lab])=>{const n=L.filter(l=>fk(l,k)===v).length;return `<button class="chip" type="button" id="f-${k}-${v}" data-k="${k}" data-v="${v}" aria-pressed="false" ${n?'':'disabled'}>${lab} · ${n}</button>`}).join('')}</div>`).join('');
 const cardsEl=document.getElementById('cards'),countEl=document.getElementById('count');
 const renderCards=()=>{const vis=L.filter(l=>Object.keys(sel).every(k=>!sel[k].size||sel[k].has(fk(l,k))));
-cardsEl.innerHTML=vis.length?vis.map(l=>`<a class="card" href="#${l.id}" data-go="${l.id}"><div class="meta">${tagF(l)}<span>${l.short?'Sin twist':'Con giro'}</span></div><div class="nm">${lname(l)}</div><p class="cl">${l.card}</p><div class="meta"><span>${VERD[l.v]}</span><span>Confianza: ${l.cfl}</span></div><span class="more">⊕ Hay detalle</span></a>`).join(''):'<p class="empty">Ninguna lente cumple esos filtros. Quita alguno para volver a verlas.</p>';
+cardsEl.innerHTML=vis.length?vis.map(l=>`<a class="card" href="#${l.id}" data-go="${l.id}"><div class="meta">${tagF(l)}<span>${l.short?'Sin giro':'Con giro'}</span></div><div class="nm">${lname(l)}</div><p class="cl">${l.card}</p><div class="meta"><span>${VERD[l.v]}</span><span>Confianza: ${l.cfl}</span></div><span class="more">⊕ Hay detalle</span></a>`).join(''):'<p class="empty">Ninguna lente cumple esos filtros. Quita alguno para volver a verlas.</p>';
 countEl.textContent=`Mostrando ${vis.length} de ${L.length} lentes`;};
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b||b.disabled)return;const s=sel[b.dataset.k];s.has(b.dataset.v)?s.delete(b.dataset.v):s.add(b.dataset.v);b.setAttribute('aria-pressed',s.has(b.dataset.v));renderCards();});
 renderCards();
@@ -553,11 +554,11 @@ else if(c.t==='col'){h=`<tr><th></th>${c.series.map(s=>`<th class="n">${s[0]}</t
 return `<div class="scroll"><table><thead>${h}</thead><tbody>${rows}</tbody></table></div>`};
 
 /* secciones */
-const famHead={pre:['Previsión','Cómo se financia y se protege una vida más larga.'],pro:['Protección','Riesgos que cambian de forma y de tamaño.'],tra:['Transversal','La IA como palanca y como condición de confianza.'],nue:['Lentes nuevas','Capital, ahorro y consumo: el contexto del hogar y de la aseguradora.'],rec:['Lentes recuperadas','Contexto 2027 y frontera que conviene vigilar.']};
+const famHead={pre:['Previsión','Cómo se financia y se protege una vida más larga.'],pro:['Protección','Riesgos que cambian de forma y de tamaño.'],tra:['Transversal','La IA como palanca y como condición de confianza.'],nue:['Entorno','Capital y ahorro, consumo, precio del seguro, geopolítica y frontera tecnológica: lo que rodea al hogar y a la aseguradora.']};
 const sec=(l)=>{const det=`<details id="d-${l.id}"><summary>Hay detalle: fuentes, cifras de verificación y matices</summary><div class="det"><div><h5>Matices y cifras de verificación</h5><ul>${l.det.map(x=>`<li>${x}</li>`).join('')}</ul><h5 style="margin-top:12px">Fuentes abiertas</h5><ul>${l.links.map(([t,u])=>`<li><a href="${u}">${t}</a></li>`).join('')}</ul></div>${l.chart?`<div><h5>Datos del gráfico</h5>${table(l.chart)}</div>`:''}</div></details>`;
 const head=`<div class="lh">${tagF(l)}<span class="nm">${lname(l)}</span><span class="verd">${VERD[l.v]}</span><span class="conf">Confianza: ${l.cfl}</span><a class="hasdet" href="#d-${l.id}" data-open="d-${l.id}">⊕ Hay detalle</a></div><h3>${l.claim}</h3>`;
 const vs=`<div class="vs"><div><div class="vh">Lo que se dice</div><p>${l.dice}</p></div><div><div class="vh">Lo que dicen los datos</div><p>${l.datos}</p></div><div class="vfoot"><span class="verd">Veredicto: ${VERD[l.v]}</span><span class="conf">Confianza: ${l.cfl}</span></div></div>`;
-if(l.short)return `<section class="lens band short" id="${l.id}"><div class="wrap">${head}<div class="grid2">${vs}<div class="boxes" style="margin-top:0"><div class="box tw"><div class="bh">Por qué no hay twist</div><p>${l.notw}</p></div><div class="box"><div class="bh">Dato que faltaría</div><p>${l.falta}</p></div></div></div>${det}</div></section>`;
+if(l.short)return `<section class="lens band short" id="${l.id}"><div class="wrap">${head}<div class="grid2">${vs}<div class="boxes" style="margin-top:0"><div class="box tw"><div class="bh">Por qué no hay giro</div><p>${l.notw}</p></div><div class="box"><div class="bh">Dato que faltaría</div><p>${l.falta}</p></div></div></div>${det}</div></section>`;
 return `<section class="lens band" id="${l.id}"><div class="wrap">${head}<div class="grid2"><div>${vs}<div class="boxes"><div class="box"><div class="bh"><span>Microtendencia</span><span class="kind">Hecho</span></div><p>${l.micro}</p></div><div class="box tw"><div class="bh"><span>Giro</span><span class="kind">${l.giroK}</span></div><p>${l.giro}</p></div></div></div>${chartHTML(l)}</div><div class="trio"><div><h4>Hacia 2028-2030 <span class="kind">· ${l.haciaK||'Previsión y especulación'}</span></h4><p>${l.hacia}</p></div><div><h4>Qué nos haría equivocarnos</h4><p>${l.error}</p><span class="ind"><b>Indicador a vigilar:</b> ${l.ind}</span></div><div><h4>Por qué importa a Santalucía</h4><p>${l.importa}</p></div></div>${det}</div></section>`};
 let out='',last='';
 L.forEach(l=>{if(l.fam!==last){out+=`<div class="band fam" id="f-${l.fam}"><div class="wrap"><h2><i style="background:${FAM[l.fam][1]}"></i>${famHead[l.fam][0]}</h2><p>${famHead[l.fam][1]}</p></div></div>`;last=l.fam;}out+=sec(l);});

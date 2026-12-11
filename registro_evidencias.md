@@ -6,8 +6,8 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Fase 5: web publicada en privado (10/12/2026) y reestructurada con «Resumen arriba» (11/12/2026), revisada por abogado del diablo y republicada en el mismo enlace. PDF A4 generado (11/12/2026): informe_tendencias_enfoqueB_paso4.pdf.
-- Fase 3: dataset Excel completo, 15 lentes y 124 cifras (dataset_tendencias_enfoqueB_paso4.xlsx, 10/12/2026). Fase 2 cerrada.
+- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Fase 5: web publicada en privado (10/12/2026) y reestructurada con «Resumen arriba» (11/12/2026), revisada por abogado del diablo y republicada en el mismo enlace. PDF A4 generado (11/12/2026). Contexto de método retirado de web, PDF y Excel (11/12/2026): archivos renombrados a informe_microtendencias.pdf y dataset_microtendencias.xlsx; web republicada (versión 3).
+- Fase 3: dataset Excel completo, 15 lentes y 124 filas, 123 con valor (hoy dataset_microtendencias.xlsx; 10/12/2026). Fase 2 cerrada.
 - Fase 2: lente recuperada Frontera tecnológica (definición: biotecnología y mortalidad) → L-FT-H1 APROBADO (10/12/2026).
 - Fase 2: lente recuperada Geopolítica y soberanía → SIN TWIST VERIFICABLE aprobado (10/12/2026).
 - Fase 2: lente recuperada Ciclo blando → L-CB-H1 APROBADO (10/12/2026).
@@ -574,3 +574,15 @@ Señal a vigilar: obesidad declarada en la ESdE 2025 (17,2 %, a confirmar) y uso
 - Estructura: p. 1-3 para qué sirve, qué significa para Santalucía, cómo leer y las 15 lentes de un vistazo; p. 4-18 una lente por página; p. 19 matriz y fuentes; p. 20-25 anexo con el detalle de cada lente (matices, cifras de verificación, fuentes abiertas con su dirección escrita y datos de cada gráfico).
 - En cada lente, «⊕ Hay detalle en el anexo» enlaza con su bloque del anexo, y cada bloque enlaza de vuelta. Índice de marcadores por sección, familia y lente. Pie con número de página y la mención «documento de trabajo con fuentes públicas».
 - Comprobado: sin desbordes ni encabezados huérfanos (cada bloque del anexo entero en su página) y legible en escala de grises.
+
+### DECISIÓN DE VALERIA · quitar el contexto de método (11/12/2026)
+- Petición: «no entiendo el contexto, solo déjalo con la información, borra ese contexto si está ahí y simplifica, tampoco no pongas lo que es paso 4».
+- Retirado de la web, el PDF y el Excel: Enfoque B, paso 3 y paso 4, diapositivas 13 y 14, «ficha», cribado y encaje, lentes «nuevas» y «recuperadas», letras A y B, «(monitor)», códigos CC/CD/DC/DD de la matriz, «twist» (ahora «giro»), «online» (ahora «por internet») y menciones a Valeria y al revisor en el Excel.
+- Las cinco lentes grises (Ciclo y disciplina del capital, Tendencias de consumo, Ciclo blando, Geopolítica y soberanía, Frontera tecnológica) forman una sola familia: «Entorno». Mismo color gris.
+- «Ficha: X» pasa a «Cifra que se cita: X»; la entradilla define «lente»; el pie explica el salto de numeración del 3 al 6.
+- Archivos renombrados: informe_microtendencias.pdf y dataset_microtendencias.xlsx. Título de la web y del PDF: «Microtendencias para Santalucía». Excel en orden 1-2-3 y hoja «resumen» con 123 cifras (cuenta solo filas con valor).
+- Revisión independiente (scratchpad/rev_web/revision_contexto.md): ningún valor, fuente, veredicto ni confianza cambia. Aplicadas sus correcciones de calidad.
+- Contradicciones decididas por Valeria:
+  - Ciclo blando, «Lo que se dice»: CORREGIR → «En 2027, ciclo blando: precios a la baja y más competencia por suscribir» (en un ciclo blando el apetito sube; Swiss Re, sigma Europa jul. 2026 y sigma 2/2026).
+  - Cifras citadas de las lentes 2, 6 y 7: AÑADIR EL ÁMBITO del origen (puestos junior y medios; pérdidas por catástrofes hasta junio de 2026; prevenibles al menos en parte).
+- Web republicada en el mismo enlace (versión 3). Sigue compartida como «cualquiera con el enlace»; solo Valeria puede cambiarlo.
