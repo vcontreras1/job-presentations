@@ -6,7 +6,7 @@ Verificación: "fuente abierta" = cifra vista en la propia página o fichero; "s
 
 ## Estado de la misión
 - Fase 0: lente B resuelta → Valeria elige combinación 2 + 1 (26/11/2026): BBVA Research Monitor Big Data de Consumo como serie principal + CaixaBank Research Monitor de Consumo como segunda fuente. Euromonitor solo para narrativa dominante.
-- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Fase 5: web publicada en privado (10/12/2026) y reestructurada con «Resumen arriba» (11/12/2026), revisada por abogado del diablo y republicada en el mismo enlace. Siguiente: PDF A4 (preguntar antes por los desplegables).
+- Fase 4: matriz global 2x2 APROBADA (10/12/2026). Fase 5: web publicada en privado (10/12/2026) y reestructurada con «Resumen arriba» (11/12/2026), revisada por abogado del diablo y republicada en el mismo enlace. PDF A4 generado (11/12/2026): informe_tendencias_enfoqueB_paso4.pdf.
 - Fase 3: dataset Excel completo, 15 lentes y 124 cifras (dataset_tendencias_enfoqueB_paso4.xlsx, 10/12/2026). Fase 2 cerrada.
 - Fase 2: lente recuperada Frontera tecnológica (definición: biotecnología y mortalidad) → L-FT-H1 APROBADO (10/12/2026).
 - Fase 2: lente recuperada Geopolítica y soberanía → SIN TWIST VERIFICABLE aprobado (10/12/2026).
@@ -568,3 +568,9 @@ Señal a vigilar: obesidad declarada en la ESdE 2025 (17,2 %, a confirmar) y uso
 - Observación del revisor, no aplicada: la lente 6 tiene confianza «media» con todas sus cifras del CCS (una sola fuente). Es una etiqueta aprobada; se señala a Valeria.
 - Republicada en el mismo enlace (versión 2, 11/12/2026). El resultado de la publicación indica que la página está compartida como «cualquiera con el enlace»; Claude no puede cambiarlo. Se avisa a Valeria.
 
+### DECISIÓN DE VALERIA · PDF A4 (11/12/2026)
+- Pregunta: qué hacer en papel con los desplegables «Hay detalle». Respuesta: «Anexo al final».
+- Archivo: informe_tendencias_enfoqueB_paso4.pdf (A4, 25 páginas). Mismo contenido y orden que la web (versión 2); no se cambia ningún texto ni cifra.
+- Estructura: p. 1-3 para qué sirve, qué significa para Santalucía, cómo leer y las 15 lentes de un vistazo; p. 4-18 una lente por página; p. 19 matriz y fuentes; p. 20-25 anexo con el detalle de cada lente (matices, cifras de verificación, fuentes abiertas con su dirección escrita y datos de cada gráfico).
+- En cada lente, «⊕ Hay detalle en el anexo» enlaza con su bloque del anexo, y cada bloque enlaza de vuelta. Índice de marcadores por sección, familia y lente. Pie con número de página y la mención «documento de trabajo con fuentes públicas».
+- Comprobado: sin desbordes ni encabezados huérfanos (cada bloque del anexo entero en su página) y legible en escala de grises.
