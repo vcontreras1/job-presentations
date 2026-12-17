@@ -10,6 +10,11 @@ GRADE = ("eq=contrast=1.03:saturation=0.96,"
          "noise=alls=4:allf=t")
 NORM = "scale=1920:1080:flags=lanczos,fps=25,format=rgb24,setsar=1"
 
+# ---------- tramo app: grabación con las fotos del salón del anuncio, a 482×1048 ----------
+# (tramo_app.py ... app_full.mkv 884 1920  →  fotos_app.py ... app_full_fotos.mkv)
+run(["ffmpeg","-y","-v","error","-i",T+"app_full_fotos.mkv","-vf","scale=482:1048:flags=lanczos,format=rgb24,setsar=1",
+     "-c:v","ffv1","-pix_fmt","rgb24",T+"app_vertical.mkv"])
+
 # ---------- cartela: fondo con el último fotograma del plano 4 ----------
 run(["ffmpeg","-y","-v","error","-sseof","-0.1","-i",R+"04_clips/clip4_sofa_taza_magi2.mp4","-frames:v","1",T+"ultimo_clip4.png"])
 run(["python3",S+"cartela.py",T+"ultimo_clip4.png",T+"cartela_fondo.png",T+"cartela_texto.png"])

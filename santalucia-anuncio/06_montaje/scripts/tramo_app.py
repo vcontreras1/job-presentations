@@ -1,7 +1,7 @@
 import subprocess, sys
 base = "/home/user/job-presentations/santalucia-anuncio/02_grabacion_app/original/"
 out = sys.argv[1]
-W, H = 482, 1048
+W, H = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (482, 1048)
 # (input index, src start, src end, speed, extra freeze seconds)
 edl = [
     (0,  9.75, 11.75, 1.0, 0),   # inicio, «Valorar protección de mi hogar»
