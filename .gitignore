@@ -1,2 +1,5 @@
 # Grabaciones originales del prototipo: se quedan fuera del repositorio
 santalucia-anuncio/02_grabacion_app/original/
+# Contienen la grabación real de la app: se entregan aparte, no van al repositorio
+santalucia-anuncio/06_montaje/tmp/
+santalucia-anuncio/07_entrega/*.mp4
