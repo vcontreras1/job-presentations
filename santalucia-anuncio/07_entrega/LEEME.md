@@ -1,10 +1,33 @@
 # Anuncio «Asistente de Protección del Hogar» — entrega
 
+## Versión actual: opción B, con la web en el portátil
+
+**Vídeo:** `Santalucia_Asistente_Proteccion_Hogar_30s_16x9_1080p_opcionB.mp4`
+(30,000 s · 1920×1080 · H.264 25 fps · AAC 48 kHz · −14,3 LUFS / −1,4 dBTP).
+No está en el repositorio porque contiene las grabaciones reales (web y app).
+Guion elegido: `Opciones_guion_portatil.docx`, opción B.
+
+| Tiempo | Plano | Voz |
+|---|---|---|
+| 0:00–0:04 | POV: las manos dejan la taza en la mesa | «¿Tu seguro de hogar sigue encajando con lo que tienes en casa?» |
+| 0:04–0:16 | Grabación de la web en el portátil, a tamaño real (1846×922, sin recortar ni retocar, sin su audio): portada, «3 sencillos pasos» y bajada hasta «No se trata de saber cuánto vale tu sofá» con sus seis tarjetas | «Con el Asistente de Protección del Hogar, puedes empezar con una foto de tu salón. En unos minutos tendrás una estimación de cuánto te costaría reponer lo que hay en él, sin hacer listas ni buscar precios.» |
+| 0:16–0:19,5 | De espaldas, levanta el móvil para hacer la foto | «Así puedes comparar esa cifra con la cobertura de tu seguro» |
+| 0:19,5–0:22,5 | Pantalla del móvil (grabación real de la cámara de la app) delante del salón nítido, sin desenfocar; hace la foto (obturador y destello a 21,56 s) y sale «Repetir / Usar foto» | «y decidir si te conviene revisarla.» |
+| 0:22,5–0:27 | POV en el sofá: deja el móvil y coge el café | «Empieza con una foto. Pruébalo gratis.» |
+| 0:27–0:30 | Cartela final | (sin voz) |
+
+- Voz nueva: `05_audio/voz/locucion_lulu_propuesta_valor.mp3` (texto exacto del cliente; misma voz y modelo; 403 caracteres, una toma). Solo se reparte en el tiempo por las pausas; no se cambia ninguna palabra.
+- En el plano del móvil, lo que ve la cámara y la foto hecha son el salón del anuncio (`03_fotogramas_clave/fotos_app/foto_disparo_opcionB.png`); textos, botones y zoom son los píxeles originales.
+- Scripts: `movil_disparo.py`, `fondo_portatil.py` y `montaje_b.py` (en `06_montaje/scripts/`).
+- Coste de esta versión: 403 caracteres de ElevenLabs; sin créditos de Higgsfield (se reutilizan clips, música y efectos).
+
+## Versión anterior (app en el móvil, sin portátil)
+
 **Vídeo final:** `Santalucia_Asistente_Proteccion_Hogar_30s_16x9_1080p.mp4`
 (30,000 s · 1920×1080 · H.264 25 fps · AAC 48 kHz · −14,5 LUFS / −1,4 dBTP).
 No está en el repositorio porque contiene la grabación real de la app.
 
-## Estructura
+### Estructura
 
 | Tiempo | Plano | Sonido |
 |---|---|---|
