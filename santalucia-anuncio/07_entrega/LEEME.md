@@ -10,16 +10,17 @@ Guion elegido: `Opciones_guion_portatil.docx`, opción B.
 | Tiempo | Plano | Voz |
 |---|---|---|
 | 0:00–0:04 | POV: las manos dejan la taza en la mesa | «¿Tu seguro de hogar sigue encajando con lo que tienes en casa?» |
-| 0:04–0:16 | Grabación de la web en el portátil, a tamaño real (1846×922, sin recortar ni retocar, sin su audio): portada, «3 sencillos pasos» y bajada hasta «No se trata de saber cuánto vale tu sofá» con sus seis tarjetas | «Con el Asistente de Protección del Hogar, puedes empezar con una foto de tu salón. En unos minutos tendrás una estimación de cuánto te costaría reponer lo que hay en él, sin hacer listas ni buscar precios.» |
+| 0:04–0:16 | Grabación de la web en el portátil, a tamaño real (1846×922, sin recortar ni retocar, sin su audio). Se ve el recorrido completo, de la portada a la llamada final: formulario, fotos de estancias, «Tu casa cambia», antes/después, «3 sencillos pasos», las seis ventajas, «Hacer un inventario a mano sería eterno», preguntas frecuentes y «Comprobar mi hogar gratis». Cada desplazamiento se ve entero, al doble de velocidad, y las pausas se acortan | «Con el Asistente de Protección del Hogar, puedes empezar con una foto de tu salón. En unos minutos tendrás una estimación de cuánto te costaría reponer lo que hay en él, sin hacer listas ni buscar precios.» |
 | 0:16–0:19,5 | De espaldas, levanta el móvil para hacer la foto | «Así puedes comparar esa cifra con la cobertura de tu seguro» |
-| 0:19,5–0:22,5 | Pantalla del móvil (grabación real de la cámara de la app) delante del salón nítido, sin desenfocar; hace la foto (obturador y destello a 21,56 s) y sale «Repetir / Usar foto» | «y decidir si te conviene revisarla.» |
+| 0:19,5–0:22,5 | POV: su mano (manga de punto crema) sujeta el móvil delante del salón nítido, sin desenfocar. En la pantalla va la grabación real de la cámara de la app; hace la foto (obturador y destello a 21,56 s) y sale «Repetir / Usar foto» | «y decidir si te conviene revisarla.» |
 | 0:22,5–0:27 | POV en el sofá: deja el móvil y coge el café | «Empieza con una foto. Pruébalo gratis.» |
 | 0:27–0:30 | Cartela final | (sin voz) |
 
 - Voz nueva: `05_audio/voz/locucion_lulu_propuesta_valor.mp3` (texto exacto del cliente; misma voz y modelo; 403 caracteres, una toma). Solo se reparte en el tiempo por las pausas; no se cambia ninguna palabra.
 - En el plano del móvil, lo que ve la cámara y la foto hecha son el salón del anuncio (`03_fotogramas_clave/fotos_app/foto_disparo_opcionB.png`); textos, botones y zoom son los píxeles originales.
-- Scripts: `movil_disparo.py`, `fondo_portatil.py` y `montaje_b.py` (en `06_montaje/scripts/`).
-- Coste de esta versión: 403 caracteres de ElevenLabs; sin créditos de Higgsfield (se reutilizan clips, música y efectos).
+- La mano con el móvil sale de una imagen en primera persona del mismo salón, con la pantalla en verde (`03_fotogramas_clave/K5_mano_movil_pantalla_verde.png`, Nano Banana 3). La grabación se mete en ese verde. La cámara se mueve como a pulso (acercamiento lento, vaivén suave y un pequeño golpe al disparar). El móvil es negro y no lleva marca.
+- Scripts (en `06_montaje/scripts/`): `web_portatil.py` (recorrido de la web), `movil_mano.py` (plano de la mano), `fondo_portatil.py` y `montaje_b.py`. `movil_disparo.py` es el plano anterior, con el móvil sin mano.
+- Coste de esta versión: 403 caracteres de ElevenLabs y 1,5 créditos de Higgsfield (las dos variantes de la imagen de la mano); se reutilizan clips, música y efectos.
 
 ## Versión anterior (app en el móvil, sin portátil)
 

@@ -3,17 +3,20 @@
 Planos (25 fps, 750 fotogramas):
   0,00–4,00  taza (clip1a)                     «¿Tu seguro de hogar sigue encajando…?»
   4,00–16,00 web en el portátil (grabación)    «Con el Asistente… sin hacer listas ni buscar precios.»
+            recorrido completo, de la portada a la llamada final
  16,00–19,48 ella levanta el móvil (clip2)     «Así puedes comparar esa cifra con la cobertura de tu seguro»
- 19,48–22,48 móvil haciendo la foto            «y decidir si te conviene revisarla.» + obturador
+ 19,48–22,48 su mano con el móvil haciendo     «y decidir si te conviene revisarla.» + obturador
+            la foto del salón
  22,48–27,00 sofá y café (clip4)               «Empieza con una foto. Pruébalo gratis.»
  27,00–30,00 cartela
-Requiere antes: movil_disparo.py → tmp/b_movil_fondo.mkv y tmp/b_movil_capa.mkv
+Requiere antes:
+  web_portatil.py → tmp/b_web_recorrido.mkv
+  movil_mano.py   → tmp/b_movil_fondo.mkv y tmp/b_movil_capa.mkv
 """
 import subprocess, json, os
 R = "/home/user/job-presentations/santalucia-anuncio/"
 T = R + "06_montaje/tmp/"
 S = os.path.dirname(os.path.abspath(__file__)) + "/"
-G = R + "02_grabacion_app/original/"
 def run(cmd):
     subprocess.run(cmd, check=True)
 
@@ -21,7 +24,6 @@ GRADE = ("eq=contrast=1.03:saturation=0.96,"
          "colorbalance=rs=0.015:bs=-0.02:rm=0.01:bm=-0.015,"
          "noise=alls=4:allf=t")
 NORM = "scale=1920:1080:flags=lanczos,fps=25,format=rgb24,setsar=1"
-WEB = "scale=in_range=tv:in_color_matrix=bt709,format=rgb24,fps=25"
 
 # ---------- fondos y cartela ----------
 run(["ffmpeg","-y","-v","error","-sseof","-0.05","-i",R+"04_clips/clip1a_taza_magi2.mp4","-frames:v","1",T+"b_ultimo_clip1a.png"])
@@ -32,14 +34,11 @@ run(["python3",S+"cartela.py",T+"b_clip4_4s76.png",T+"b_cartela_fondo.png",T+"b_
 # ---------- vídeo ----------
 fc = []
 fc.append(f"[0:v]trim=start=0.24:end=4.24,setpts=PTS-STARTPTS,{NORM},{GRADE}[v1]")
-# web: portada (se sostiene) → fundido corto → «3 sencillos pasos» y bajada real hasta las tarjetas
-fc.append("[1:v]split=2[la][lb]")
-fc.append(f"[la]trim=start=0:end=1.2,setpts=PTS-STARTPTS,{WEB},tpad=start=45:start_mode=clone[wa]")
-fc.append(f"[lb]trim=start=12.1:end=18.9,setpts=PTS-STARTPTS,{WEB},tpad=start=11:stop=50:start_mode=clone:stop_mode=clone[wb]")
-fc.append("[wa][wb]xfade=transition=fade:duration=0.24:offset=2.76,format=rgba[web];[3:v]format=gray[wm];[web][wm]alphamerge[webm]")
+# web: el recorrido completo de la grabación (web_portatil.py), en la ventana del portátil
+fc.append("[1:v]fps=25,format=rgba[web];[3:v]format=gray[wm];[web][wm]alphamerge[webm]")
 fc.append("[2:v]fps=25,format=rgb24[wbg];[wbg][webm]overlay=37:79:shortest=1,format=rgb24,trim=end_frame=300,setpts=PTS-STARTPTS,setsar=1[vweb]")
 fc.append(f"[4:v]trim=start=0.20,setpts=PTS-STARTPTS,{NORM},{GRADE},trim=end_frame=87[v3]")
-# móvil: salón etalonado como los demás planos; la pantalla, sin tocar; destello al disparar
+# móvil en su mano: mano y salón etalonados como los demás planos; la pantalla, sin tocar; destello al disparar
 fc.append(f"[5:v]format=rgb24,fps=25,setsar=1,{GRADE}[mbg];[6:v]format=rgba[mph];"
           "[mbg][mph]overlay=0:0,format=rgb24,"
           "drawbox=x=0:y=0:w=iw:h=ih:color=white@0.40:t=fill:enable='eq(n,52)',"
@@ -53,7 +52,7 @@ fc.append("[v4][card]xfade=transition=fade:duration=0.28:offset=4.52[v45]")
 fc.append("[v1][vweb][v3][vmov][v45]concat=n=5:v=1:a=0,"
           "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[vout]")
 inputs = ["-i",R+"04_clips/clip1a_taza_magi2.mp4",
-          "-i",G+"portatil.mp4",
+          "-i",T+"b_web_recorrido.mkv",
           "-loop","1","-t","12","-i",T+"b_fondo_portatil.png",
           "-loop","1","-t","12","-i",T+"b_mascara_portatil.png",
           "-i",R+"04_clips/clip2_espalda_movil_magi2.mp4",
