@@ -26,8 +26,16 @@
     box-shadow: 0 2px 8px rgba(10, 30, 90, .25);
   }
   .btn:hover { background: #e8f6fb; }
-  .logo { width: 116px; height: 116px; flex: none; border-radius: 50%;
-          box-shadow: 0 0 0 2px rgba(255,255,255,.85), 0 0 18px 4px rgba(255,255,255,.45); }
+  .logo {
+    width: 116px; height: 116px; flex: none; border-radius: 50%;
+    background: radial-gradient(circle at 50% 50%, #1d4fa8 0%, #2267b4 40%, #2fa3cc 72%, #5fe0ea 100%);
+    box-shadow: 0 0 0 2px rgba(255,255,255,.9), 0 0 20px 4px rgba(255,255,255,.5), inset 0 0 18px rgba(255,255,255,.35);
+    display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+    padding-left: 24px; color: #fff; line-height: 1;
+  }
+  .logo small { font-size: 8px; font-weight: 800; letter-spacing: -.1px; margin-bottom: 3px; }
+  .logo b { font-size: 15px; font-weight: 500; letter-spacing: .3px; line-height: 1.05; }
+  .btn svg { width: 16px; height: 16px; flex: none; }
 </style>
 </head>
 <body>
@@ -35,9 +43,9 @@
     <div class="text">
       <h1>Vota tu ganador</h1>
       <p>Os invitamos a elegir al ganador de cada categoría de los premios Espacio Futuro 2026</p>
-      <span class="btn">👉 Pincha aquí para acceder al formulario</span>
+      <span class="btn"><svg viewBox="0 0 24 24"><path d="M5 2.5v17.2l4.4-4.2 2.9 6.6 3-1.3-2.9-6.5h6.1z" fill="#1f3a93" stroke="#1f3a93" stroke-width="1.2" stroke-linejoin="round"/></svg>Pincha aquí para acceder al formulario</span>
     </div>
-    <img class="logo" src="logo-espacio-futuro.png" alt="santalucía Espacio Futuro">
+    <div class="logo" aria-label="santalucía Espacio Futuro"><small>santalucía</small><b>ESPACIO<br>FUTURO</b></div>
   </a>
 </body>
 </html>
