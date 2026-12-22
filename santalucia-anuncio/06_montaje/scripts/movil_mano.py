@@ -12,15 +12,19 @@ golpe al disparar. El móvil y el salón se mueven juntos.
 
 Salidas: fondo.mkv (mano y salón, sin pantalla, para etalonar en el montaje) y
 pantalla.mkv (la grabación con alfa, sin etalonar).
-Uso: python3 movil_mano.py parte3.mov ref_salon.png K5.png fondo.mkv pantalla.mkv [foto.png]
+Uso: python3 movil_mano.py parte3.mov ref_salon.png K5.png fondo.mkv pantalla.mkv [foto.png] [--t0=6.20] [--n=75]
+  --t0 y --n: segundo de la grabación en que empieza el plano y número de fotogramas
+  (por defecto, 3 s desde 6,20: el disparo cae en el fotograma 52; con --t0=6.80 --n=60, en el 37).
 """
 import subprocess, sys, math
 import numpy as np
 from PIL import Image, ImageFilter
 
-src, ref_path, mano_path, out_bg, out_scr = sys.argv[1:6]
-out_foto = sys.argv[6] if len(sys.argv) > 6 else None
-T0, N, FPS = 6.20, 75, 25          # 3 s de grabación; el disparo cae en el fotograma ~52
+opts = {a[2:].split("=")[0]: a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--")}
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+src, ref_path, mano_path, out_bg, out_scr = args[:5]
+out_foto = args[5] if len(args) > 5 else None
+T0, N, FPS = float(opts.get("t0", 6.20)), int(opts.get("n", 75)), 25
 W, H = 884, 1920                   # pantalla a resolución de trabajo
 CW, CH = 1920, 1080
 PW, PH = 884, 1180                 # zona de foto 3:4 a todo el ancho
