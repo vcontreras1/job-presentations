@@ -1,6 +1,31 @@
 # Anuncio «Asistente de Protección del Hogar» — entrega
 
-## Versión actual: opción B2 (opción B con la corrección del jefe)
+## Versión actual: opción B3 (sin la web; la foto del salón con etiquetas)
+
+**Vídeo:** `Santalucia_Asistente_Proteccion_Hogar_30s_16x9_1080p_opcionB3.mp4`
+(30,000 s · 1920×1080 · H.264 25 fps · AAC 48 kHz · −14,3 LUFS / −1,4 dBTP).
+No está en el repositorio porque contiene la grabación real de la app.
+
+La propuesta de valor se cuenta con el gesto de hacer la foto, sin la web del portátil. El guion es el mismo, palabra por palabra.
+
+| Tiempo | Plano | Voz |
+|---|---|---|
+| 0:00–4,24 | POV: la cámara recorre el salón, de principio a fin: sofá → tele → aparador | «¿Tu seguro de hogar sigue encajando con lo que tienes en casa?» |
+| 4,24–6,32 | De espaldas, levanta el móvil | «Con el Asistente de Protección del Hogar,» |
+| 6,32–18,00 | POV: su mano con el móvil, en un solo plano. La cámara se acerca poco a poco al móvil hasta que la pantalla ocupa casi todo el alto | |
+| · 6,32–7,40 | Visor de la cámara apuntando al salón | «puedes empezar» |
+| · 7,40–13,20 | Aparecen las etiquetas, una cada 0,76 s: Televisión, Mueble de TV, Lámpara, Planta, Aparador, Mesa de centro y Alfombra. Abajo a la izquierda, «Recreación» | «con una foto de tu salón. En unos minutos tendrás una estimación de cuánto te costaría reponer lo que hay en él,» |
+| · 13,20–14,40 | Disparo (obturador y destello) y «Repetir / Usar foto» | «sin hacer listas…» |
+| · 14,40–18,00 | Pantalla real de la app: «Estancias documentadas · 1 foto añadida», con la foto en «Salón #1» y «Ver mi orientación» | «…ni buscar precios. Así puedes comparar esa cifra…» |
+| 18,00–25,12 | POV en el sofá: deja el móvil y coge el café | «…con la cobertura de tu seguro y decidir si te conviene revisarla.» «Empieza con una foto.» |
+| 24,84–30,00 | Cartela con el botón «Pruébalo gratis» (aparece a 25,60 s) | «Pruébalo gratis.» |
+
+- **Etiquetas:** son una recreación. La app real no las muestra en la cámara. Se dibujan en el montaje sobre la imagen del visor (recuadro con esquinas y pastilla blanca con icono turquesa y nombre), siguen a los objetos y quedan por debajo de los botones de la app. No llevan precios ni cifras. Mientras se ven, aparece «Recreación» abajo a la izquierda.
+- **App:** visor, disparo, revisión y «1 foto añadida» son la grabación real. Solo cambia lo fotográfico: lo que ve la cámara, la foto hecha y la miniatura «Salón #1», que ahora muestran el salón del anuncio (`03_fotogramas_clave/fotos_app/foto_disparo_opcionB3.png`). La grabación termina en «Ver mi orientación»: no se muestra ningún resultado ni cifra.
+- Scripts (en `06_montaje/scripts/`): `movil_etiquetas.py` (plano largo de la mano con etiquetas), `cartela_b2.py` (cartela con botón: `b3_clip4_7s.png b3_cartela.mkv 129 19`) y `montaje_b3.py`.
+- Coste: 0. Se reutilizan clips, imagen de la mano, voz, música y efectos.
+
+## Versión anterior: opción B2 (opción B con la corrección del jefe)
 
 **Vídeo:** `Santalucia_Asistente_Proteccion_Hogar_30s_16x9_1080p_opcionB2.mp4`
 (30,000 s · 1920×1080 · H.264 25 fps · AAC 48 kHz · −14,3 LUFS / −1,4 dBTP).
