@@ -7,17 +7,14 @@
 No está en el repositorio porque contiene las grabaciones reales (web y app).
 
 Cambios respecto a la opción B:
-1. Arranque en el salón: mientras suena la pregunta, el plano del café se alterna con un corte al sofá y otro a la tele.
+1. Arranque en el salón: mientras suena la pregunta se ve, entero, el recorrido de la cámara por el salón (sofá → tele → aparador). Se quitó el plano de las manos dejando el café (primero se alternó con cortes al sofá y la tele; luego, a petición del cliente, se dejó solo el recorrido).
 2. El plano del móvil se adelanta a «puedes empezar con una foto de tu salón» (disparo a 8,60 s). Después, la web se detiene en dos momentos legibles: «3 sencillos pasos» y las seis ventajas (entre ellas «Detecta posibles desajustes»), siempre entera y sin acercamientos. La web ya no hace el recorrido completo.
 3. Cartela con botón «Pruébalo gratis» (verde azulado, texto blanco) que aparece al oírlo, debajo del título y de la frase «Revisa si tu seguro encaja con lo que tienes en casa.».
 
 | Tiempo | Plano | Voz |
 |---|---|---|
-| 0:00–1,80 | POV: las manos dejan la taza en la mesa (taza a 1,16 s) | «¿Tu seguro de hogar sigue…» |
-| 1,80–2,56 | Corte al sofá | «…encajando» |
-| 2,56–3,16 | Vuelta al café, donde iba la acción | «con lo que tienes» |
-| 3,16–4,00 | Corte a la tele | «en casa?» |
-| 4,00–6,32 | Web en el portátil: portada, quieta | «Con el Asistente de Protección del Hogar,» |
+| 0:00–4,24 | POV: la cámara recorre el salón, de principio a fin: sofá → tele → aparador | «¿Tu seguro de hogar sigue encajando con lo que tienes en casa?» |
+| 4,24–6,32 | Web en el portátil: portada, quieta | «Con el Asistente de Protección del Hogar,» |
 | 6,32–7,12 | De espaldas, levanta el móvil | «puedes empezar» |
 | 7,12–9,52 | POV: su mano sujeta el móvil; visor, disparo (8,60 s, obturador y destello) y «Repetir / Usar foto» | «con una foto de tu salón.» |
 | 9,52–12,00 | Web: «3 sencillos pasos», quieta | «En unos minutos tendrás una estimación de cuánto te costaría…» |
@@ -26,7 +23,7 @@ Cambios respecto a la opción B:
 | 19,52–25,60 | POV en el sofá: deja el móvil y coge el café | «y decidir si te conviene revisarla.» «Empieza con una foto.» |
 | 25,32–30,00 | Cartela; el botón «Pruébalo gratis» aparece a 25,60 s | «Pruébalo gratis.» |
 
-- Los cortes al sofá y a la tele salen del clip de la mirada al salón (`04_clips/clip1b_salon_pov_magi2.mp4`). No se ha generado nada nuevo: coste 0.
+- El recorrido del salón es el clip `04_clips/clip1b_salon_pov_magi2.mp4` entero (4,24 s). Ya no suena el golpe de la taza. No se ha generado nada nuevo: coste 0.
 - Las paradas de la web son fotogramas reales de la grabación, sin tocar ni recortar. Se probó un acercamiento a «Detecta posibles desajustes» y se quitó a petición del cliente.
 - Scripts (en `06_montaje/scripts/`): `web_b2.py` (portada y paradas de la web), `movil_mano.py --t0=6.80 --n=60` (plano de la mano, más corto), `cartela_b2.py` (cartela con el botón) y `montaje_b2.py`.
 

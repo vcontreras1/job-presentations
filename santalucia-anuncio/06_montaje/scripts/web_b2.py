@@ -3,7 +3,7 @@
 Dos tramos, ya compuestos en 1920×1080 (web a tamaño real en su ventana, sobre
 el fondo desenfocado de fondo_portatil.py):
 
-  portada.mkv  (2,32 s)  la portada, quieta
+  portada.mkv  (2,08 s)  la portada, quieta
   ventajas.mkv (10,0 s)  «3 sencillos pasos», quieta (2,48 s)
                          → desplazamiento real hasta las seis ventajas (1,92 s)
                          → las seis ventajas, quietas y enteras (5,6 s)
@@ -51,7 +51,7 @@ def enc(path):
 
 # ---------- tiempos de la grabación para cada fotograma ----------
 PORTADA_T, PASOS_T, VENTAJAS_T = 0.50, 12.80, 18.00       # paradas (fotograma fijo)
-N_PORTADA = 58
+N_PORTADA = 52
 N_PASOS, N_BAJADA, N_VENTAJAS = 62, 48, 140
 
 # bajada real 13,50 → 17,40: desplazamientos a la misma velocidad, pausas cortas

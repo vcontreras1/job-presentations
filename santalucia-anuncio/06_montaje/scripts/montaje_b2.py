@@ -1,11 +1,9 @@
 """Montaje de la versión B2 (30 s): opción B con la corrección del jefe.
 
 Planos (25 fps, 750 fotogramas):
-  0,00–1,80  café (clip1a)                      «¿Tu seguro de hogar sigue…»
-  1,80–2,56  corte al sofá (clip1b)             «…encajando»
-  2,56–3,16  café, sigue la acción (clip1a)     «con lo que tienes»
-  3,16–4,00  corte a la tele (clip1b)           «en casa?»
-  4,00–6,32  web: portada, quieta               «Con el Asistente de Protección del Hogar,»
+  0,00–4,24  recorrido de la cámara por el salón, entero (clip1b):
+             sofá → tele → aparador             «¿Tu seguro de hogar sigue encajando con lo que tienes en casa?»
+  4,24–6,32  web: portada, quieta               «Con el Asistente de Protección del Hogar,»
   6,32–7,12  ella levanta el móvil (clip2)      «puedes empezar»
   7,12–9,52  su mano con el móvil; disparo a 8,60
                                                 «con una foto de tu salón.»
@@ -39,27 +37,22 @@ def clip(i, start, n, label, grade=True):
 
 # ---------- vídeo ----------
 fc = []
-fc.append("[0:v]split=2[c0][c1];[1:v]split=2[s0][s1]")
-fc.append(clip("c0", 0.24, 45, "cafe1"))          # 0,00–1,80
-fc.append(clip("s0", 0.00, 19, "sofa"))           # 1,80–2,56
-fc.append(clip("c1", 2.80, 15, "cafe2"))          # 2,56–3,16 (la acción sigue donde iba)
-fc.append(clip("s1", 1.50, 21, "tele"))           # 3,16–4,00
-fc.append("[2:v]fps=25,format=rgb24,setsar=1,trim=end_frame=58,setpts=PTS-STARTPTS[web1]")
-fc.append(clip("3:v", 0.50, 20, "ella"))          # 6,32–7,12
-fc.append(f"[4:v]format=rgb24,fps=25,setsar=1,{GRADE}[mbg];[5:v]format=rgba[mph];"
+fc.append(clip("0:v", 0.00, 106, "salon"))        # 0,00–4,24 (el clip entero)
+fc.append("[1:v]fps=25,format=rgb24,setsar=1,trim=end_frame=52,setpts=PTS-STARTPTS[web1]")
+fc.append(clip("2:v", 0.50, 20, "ella"))          # 6,32–7,12
+fc.append(f"[3:v]format=rgb24,fps=25,setsar=1,{GRADE}[mbg];[4:v]format=rgba[mph];"
           "[mbg][mph]overlay=0:0,format=rgb24,"
           "drawbox=x=0:y=0:w=iw:h=ih:color=white@0.40:t=fill:enable='eq(n,37)',"
           "drawbox=x=0:y=0:w=iw:h=ih:color=white@0.22:t=fill:enable='eq(n,38)',"
           "drawbox=x=0:y=0:w=iw:h=ih:color=white@0.10:t=fill:enable='eq(n,39)',"
           "trim=end_frame=60,setpts=PTS-STARTPTS,setsar=1[movil]")
-fc.append("[6:v]fps=25,format=rgb24,setsar=1,trim=end_frame=250,setpts=PTS-STARTPTS[web2]")
-fc.append(clip("7:v", 0.00, 152, "sofa_cafe"))    # 19,52–25,60 (0,28 s de fundido con la cartela)
-fc.append("[8:v]fps=25,format=rgb24,setsar=1,trim=end_frame=117,setpts=PTS-STARTPTS[card]")
+fc.append("[5:v]fps=25,format=rgb24,setsar=1,trim=end_frame=250,setpts=PTS-STARTPTS[web2]")
+fc.append(clip("6:v", 0.00, 152, "sofa_cafe"))    # 19,52–25,60 (0,28 s de fundido con la cartela)
+fc.append("[7:v]fps=25,format=rgb24,setsar=1,trim=end_frame=117,setpts=PTS-STARTPTS[card]")
 fc.append("[sofa_cafe][card]xfade=transition=fade:duration=0.28:offset=5.80[final]")
-fc.append("[cafe1][sofa][cafe2][tele][web1][ella][movil][web2][final]concat=n=9:v=1:a=0,"
+fc.append("[salon][web1][ella][movil][web2][final]concat=n=6:v=1:a=0,"
           "trim=end_frame=750,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[vout]")
-inputs = ["-i", R + "04_clips/clip1a_taza_magi2.mp4",
-          "-i", R + "04_clips/clip1b_salon_pov_magi2.mp4",
+inputs = ["-i", R + "04_clips/clip1b_salon_pov_magi2.mp4",
           "-i", T + "b2_web_portada.mkv",
           "-i", R + "04_clips/clip2_espalda_movil_magi2.mp4",
           "-i", T + "b2_movil_fondo.mkv",
@@ -85,12 +78,11 @@ afc.append("[4:a]atrim=start=21.60,asetpts=PTS-STARTPTS,afade=t=in:d=0.02,adelay
 afc.append("[s1][s2][s3][s4][s5]amix=inputs=5:normalize=0,apad=whole_dur=30,asplit=2[vo][vosc]")
 afc.append("[5:a]atrim=0:30,asetpts=PTS-STARTPTS,volume=-16dB,afade=t=in:d=1.0,afade=t=out:st=28.3:d=1.7[mus]")
 afc.append("[mus][vosc]sidechaincompress=threshold=0.02:ratio=4:attack=30:release=450:makeup=1[musd]")
-afc.append("[6:a]volume=-21dB,adelay=1160:all=1[taza]")
-afc.append("[7:a]atrim=0.80:1.30,asetpts=PTS-STARTPTS,volume=-9dB,afade=t=out:st=0.4:d=0.1,adelay=8605:all=1[obt]")
-afc.append("[8:a]atrim=30:60,asetpts=PTS-STARTPTS,volume=4dB,afade=t=in:d=0.5,afade=t=out:st=26.5:d=1.5,atrim=0:30[amb]")
-afc.append("[vo][musd][taza][obt][amb]amix=inputs=5:normalize=0,atrim=0:30,aformat=sample_rates=48000:channel_layouts=stereo[mix]")
+afc.append("[6:a]atrim=0.80:1.30,asetpts=PTS-STARTPTS,volume=-9dB,afade=t=out:st=0.4:d=0.1,adelay=8605:all=1[obt]")
+afc.append("[7:a]atrim=30:60,asetpts=PTS-STARTPTS,volume=4dB,afade=t=in:d=0.5,afade=t=out:st=26.5:d=1.5,atrim=0:30[amb]")
+afc.append("[vo][musd][obt][amb]amix=inputs=4:normalize=0,atrim=0:30,aformat=sample_rates=48000:channel_layouts=stereo[mix]")
 ain = ["-i", VO, "-i", VO, "-i", VO, "-i", VO, "-i", VO, "-i", A + "musica/musica_piano_guitarra_32s.mp3",
-       "-i", A + "efectos/sfx_taza_mesa.mp3", "-i", A + "efectos/sfx_obturador.mp3", "-i", A + "efectos/sfx_ambiente_salon.mp3"]
+       "-i", A + "efectos/sfx_obturador.mp3", "-i", A + "efectos/sfx_ambiente_salon.mp3"]
 run(["ffmpeg", "-y", "-v", "error", *ain, "-filter_complex", ";".join(afc), "-map", "[mix]", "-c:a", "pcm_s24le",
      T + "b2_mezcla_previa.wav"])
 p = subprocess.run(["ffmpeg", "-v", "info", "-nostats", "-i", T + "b2_mezcla_previa.wav", "-af",
