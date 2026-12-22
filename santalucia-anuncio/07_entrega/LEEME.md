@@ -8,7 +8,7 @@ No está en el repositorio porque contiene las grabaciones reales (web y app).
 
 Cambios respecto a la opción B:
 1. Arranque en el salón: mientras suena la pregunta, el plano del café se alterna con un corte al sofá y otro a la tele.
-2. El plano del móvil se adelanta a «puedes empezar con una foto de tu salón» (disparo a 8,60 s). Después, la web se detiene en dos momentos legibles: «3 sencillos pasos» y las seis ventajas, con un acercamiento lento a «Detecta posibles desajustes». La web ya no hace el recorrido completo.
+2. El plano del móvil se adelanta a «puedes empezar con una foto de tu salón» (disparo a 8,60 s). Después, la web se detiene en dos momentos legibles: «3 sencillos pasos» y las seis ventajas (entre ellas «Detecta posibles desajustes»), siempre entera y sin acercamientos. La web ya no hace el recorrido completo.
 3. Cartela con botón «Pruébalo gratis» (verde azulado, texto blanco) que aparece al oírlo, debajo del título y de la frase «Revisa si tu seguro encaja con lo que tienes en casa.».
 
 | Tiempo | Plano | Voz |
@@ -22,12 +22,12 @@ Cambios respecto a la opción B:
 | 7,12–9,52 | POV: su mano sujeta el móvil; visor, disparo (8,60 s, obturador y destello) y «Repetir / Usar foto» | «con una foto de tu salón.» |
 | 9,52–12,00 | Web: «3 sencillos pasos», quieta | «En unos minutos tendrás una estimación de cuánto te costaría…» |
 | 12,00–13,92 | Web: desplazamiento real hasta las ventajas | «…reponer lo que hay en él,» |
-| 13,92–19,52 | Web: las seis ventajas, quietas; desde 16,35 s, acercamiento lento a «Detecta posibles desajustes» | «sin hacer listas ni buscar precios. Así puedes comparar esa cifra con la cobertura de tu seguro» |
+| 13,92–19,52 | Web: las seis ventajas, quietas y enteras («Detecta posibles desajustes» arriba en el centro) | «sin hacer listas ni buscar precios. Así puedes comparar esa cifra con la cobertura de tu seguro» |
 | 19,52–25,60 | POV en el sofá: deja el móvil y coge el café | «y decidir si te conviene revisarla.» «Empieza con una foto.» |
 | 25,32–30,00 | Cartela; el botón «Pruébalo gratis» aparece a 25,60 s | «Pruébalo gratis.» |
 
 - Los cortes al sofá y a la tele salen del clip de la mirada al salón (`04_clips/clip1b_salon_pov_magi2.mp4`). No se ha generado nada nuevo: coste 0.
-- Las paradas de la web son fotogramas reales de la grabación, sin tocar. Durante el acercamiento (unos 3 s) el resto de la web queda fuera de cuadro; la interfaz no se retoca.
+- Las paradas de la web son fotogramas reales de la grabación, sin tocar ni recortar. Se probó un acercamiento a «Detecta posibles desajustes» y se quitó a petición del cliente.
 - Scripts (en `06_montaje/scripts/`): `web_b2.py` (portada y paradas de la web), `movil_mano.py --t0=6.80 --n=60` (plano de la mano, más corto), `cartela_b2.py` (cartela con el botón) y `montaje_b2.py`.
 
 ## Versión anterior: opción B, con la web en el portátil

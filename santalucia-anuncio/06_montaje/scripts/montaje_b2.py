@@ -9,8 +9,8 @@ Planos (25 fps, 750 fotogramas):
   6,32–7,12  ella levanta el móvil (clip2)      «puedes empezar»
   7,12–9,52  su mano con el móvil; disparo a 8,60
                                                 «con una foto de tu salón.»
-  9,52–19,52 web: «3 sencillos pasos» quieta → bajada → las ventajas quietas
-             y acercamiento a «Detecta posibles desajustes»
+  9,52–19,52 web: «3 sencillos pasos» quieta → bajada → las seis ventajas quietas
+             (con «Detecta posibles desajustes»), sin acercamiento
                                                 «En unos minutos… sin hacer listas ni buscar precios.
                                                  Así puedes comparar esa cifra con la cobertura de tu seguro»
  19,52–25,60 sofá y café (clip4)                «y decidir si te conviene revisarla.» «Empieza con una foto.»

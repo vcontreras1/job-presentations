@@ -6,11 +6,10 @@ el fondo desenfocado de fondo_portatil.py):
   portada.mkv  (2,32 s)  la portada, quieta
   ventajas.mkv (10,0 s)  «3 sencillos pasos», quieta (2,48 s)
                          → desplazamiento real hasta las seis ventajas (1,92 s)
-                         → las ventajas, quietas (5,6 s); con «Así puedes comparar…»
-                           la cámara se acerca despacio a «Detecta posibles desajustes»
+                         → las seis ventajas, quietas y enteras (5,6 s)
 
-Las paradas son un fotograma real de la grabación, sin tocar. El acercamiento
-mueve la cámara sobre la ventana; la interfaz no se recorta ni se retoca.
+Las paradas son un fotograma real de la grabación, sin tocar. Sin acercamientos:
+la web se ve siempre entera, sin recortar ni retocar.
 Uso: python3 web_b2.py portatil.mp4 fondo.png mascara.png portada.mkv ventajas.mkv
 """
 import subprocess, sys, math
@@ -77,32 +76,15 @@ for _ in range(N_PORTADA):
     e.stdin.write(p)
 e.stdin.close(); e.wait()
 
-# ---------- pasos → bajada → ventajas con acercamiento ----------
-CARD = (X + 912, Y + 415)          # centro de «Detecta posibles desajustes» en la salida
-ZMAX = 1.6
-Z0, Z1 = 6.83, 9.20                # el acercamiento, en segundos del tramo (voz «Así puedes comparar…»)
-
-def zoom(img, t):
-    u = min(max((t - Z0) / (Z1 - Z0), 0), 1)
-    u = u * u * (3 - 2 * u)                       # suave al empezar y al acabar
-    if u == 0:
-        return img
-    z = 1 + (ZMAX - 1) * u
-    cx = CW / 2 + (CARD[0] - CW / 2) * u
-    cy = CH / 2 + (CARD[1] - CH / 2) * u
-    a = 1 / z
-    return img.transform((CW, CH), Image.AFFINE, (a, 0, cx - a * CW / 2, 0, a, cy - a * CH / 2),
-                         resample=Image.BICUBIC)
-
+# ---------- pasos → bajada → ventajas ----------
 e = enc(out_ventajas)
 pasos = componer(frames[PASOS_T]).tobytes()
 for _ in range(N_PASOS):
     e.stdin.write(pasos)
 for t in t_bajada:
     e.stdin.write(componer(frames[t]).tobytes())
-ventajas = componer(frames[VENTAJAS_T])
-t0 = (N_PASOS + N_BAJADA) / FPS
-for k in range(N_VENTAJAS):
-    e.stdin.write(zoom(ventajas, t0 + k / FPS).tobytes())
+ventajas = componer(frames[VENTAJAS_T]).tobytes()
+for _ in range(N_VENTAJAS):
+    e.stdin.write(ventajas)
 e.stdin.close(); e.wait()
 print("portada:", N_PORTADA, " ventajas:", N_PASOS + N_BAJADA + N_VENTAJAS)
